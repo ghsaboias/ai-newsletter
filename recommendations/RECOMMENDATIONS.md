@@ -1757,3 +1757,9 @@ https://www.youtube.com/watch?v=o6KIjtkRdOI
 **The strongest objections to RSI**
 Dwarkesh Patel, apresentador do podcast, e Max Farrens, gerente-geral de sua equipe, analisam e respondem sistematicamente às principais críticas e objeções feitas ao ensaio de Dwarkesh sobre Autoaperfeiçoamento Recursivo (RSI, na sigla em inglês) e a tese de que a superinteligência artificial (ASI) deve ser alcançada até 2030. A tese central sustenta que o ano mediano para a automação completa dos melhores pesquisadores de aprendizado de máquina (ML) humanos é 2028, desencadeando uma explosão de inteligência e superinteligência por volta de 2029 ou 2030
 https://www.youtube.com/watch?v=Em6tbhj9o6A
+
+## 2026-11-27
+
+**Why OpenAI Acquired a Biotech Startup**
+Joy Jiao (da equipe de ciências da vida da OpenAI, com doutorado em biologia de sistemas) e Ashoka Rajendra (fundador da Orchestra Bio, recentemente adquirida pela OpenAI) discutem com os sócios da a16z Jay Rughani e Jorge Conde como a inteligência artificial generativa, modelos de raciocínio e sistemas multiagentes estão sendo integrados à pesquisa biológica e ao desenvolvimento de medicamentos
+https://www.youtube.com/watch?v=RwYz8XhZiu0
