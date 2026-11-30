@@ -1763,3 +1763,13 @@ https://www.youtube.com/watch?v=Em6tbhj9o6A
 **Why OpenAI Acquired a Biotech Startup**
 Joy Jiao (da equipe de ciências da vida da OpenAI, com doutorado em biologia de sistemas) e Ashoka Rajendra (fundador da Orchestra Bio, recentemente adquirida pela OpenAI) discutem com os sócios da a16z Jay Rughani e Jorge Conde como a inteligência artificial generativa, modelos de raciocínio e sistemas multiagentes estão sendo integrados à pesquisa biológica e ao desenvolvimento de medicamentos
 https://www.youtube.com/watch?v=RwYz8XhZiu0
+
+## 2026-11-30
+
+**An honest conversation about what's happening in AI**
+Discussão entre Ege Erdil, pesquisador na Google DeepMind, e Daniel Kokotajlo, coautor no AI Futures Project (responsável pelos relatórios AI 2027 e AI 2040), mediada por Dwarkesh Patel. A conversa analisa os prazos para a superinteligência, a viabilidade de uma singularidade acelerada por software, a eficácia de pausas regulatórias, o risco existencial e as dinâmicas geopolíticas com a China
+https://www.youtube.com/watch?v=TbKkN1cesTo
+
+**Taking On Apple & Building a Cult Following | Carl Pei, Nothing**
+Carl Pei, cofundador e CEO da Nothing e cofundador da OnePlus, relata sua trajetória na indústria de hardware ao longo de quase duas décadas. Pei detalha as táticas não convencionais de marketing de guerrilha, os desafios de fabricação na cadeia de suprimentos asiática, a disciplina operacional extrema necessária para manter uma startup de dispositivos físicos viva e a estratégia para competir em um mercado dominado por gigantes como Apple e Samsung
+https://www.youtube.com/watch?v=pm3fH88zpMQ
