@@ -17,7 +17,8 @@ Sessions are read from this checkout's Claude project dir; add more with
 --sessions (e.g. a copy of the other machine's).
 
 With no dates: every edition since FIRST_DATE that has no log yet and has been
-sent. --force rewrites logs that exist and pulls the post again.
+sent. --force rewrites the logs that exist. The sent post is cached in the
+day's published-post.json; delete it to pull again.
 """
 import datetime
 import difflib
@@ -521,7 +522,8 @@ def unescape(s):
 
 
 SKIP_HUMAN = ("Base directory for this skill", "<task-notification", "<system-reminder", "[Image",
-              "<local-command", "<command-", "Caveat:", "This session is being continued")
+              "<local-command", "<command-", "Caveat:", "This session is being continued",
+              "[Request interrupted")
 WRITE_HINTS = ("replace", "push", "sed -i", "re.sub", "edit")
 
 
@@ -598,10 +600,10 @@ def draft_id(day_dir):
     return open(idf, encoding="utf-8").read().strip() if os.path.exists(idf) else None
 
 
-def pull(day_dir, creds, force):
+def pull(day_dir, creds):
     """The sent post, cached as published-post.json."""
     cache = os.path.join(day_dir, "published-post.json")
-    if os.path.exists(cache) and not force:
+    if os.path.exists(cache):
         return json.load(open(cache, encoding="utf-8"))
     sid, host = creds
     d = substack_mirror.get_draft(host, sid, draft_id(day_dir))
@@ -657,9 +659,9 @@ def brt(ts):
     return parse_ts(ts).astimezone(BRT).strftime("%d/%m %H:%M")
 
 
-def log_day(date, creds, sessions, force):
+def log_day(date, creds, sessions):
     day_dir = os.path.join(OUTPUT, date)
-    post = pull(day_dir, creds, force)
+    post = pull(day_dir, creds)
     if not post["is_published"]:
         return "not sent yet"
     pushed, basis = pushed_text(day_dir, parse_ts(post["draft_created_at"]))
@@ -718,7 +720,7 @@ def main():
             print(f"{date}: skipped (no edition-final.md or draft id)", file=sys.stderr)
             continue
         try:
-            print(f"{date}: {log_day(date, creds, sessions, force)}", file=sys.stderr)
+            print(f"{date}: {log_day(date, creds, sessions)}", file=sys.stderr)
         except Exception as e:  # noqa: BLE001 — one bad day doesn't stop the rest
             print(f"{date}: failed ({type(e).__name__}: {e})", file=sys.stderr)
 
