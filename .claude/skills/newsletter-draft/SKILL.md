@@ -458,7 +458,8 @@ jq -r '.dropped_facts[] | "[\(.severity)] dropped em \"\(.story)\": \(.fact)"' "
 
 `apply-lexicon.py` handles the lexicon findings. Fix each remaining finding by
 editing `edition.md` yourself, following its `suggestion`: rewrite the repeated
-phrasing/framing, mark continuity for a repeated story, cut or correct the claim
+phrasing/framing, open a repeated story with what's new and cut what the reader
+already read (never add a callback to earlier coverage), cut or correct the claim
 the fact-check flagged (against `research.json`), put back the dropped fact.
 Keep every link as it is. The roll-up lists what was fixed.
 

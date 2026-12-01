@@ -47,13 +47,10 @@ Partner insertions: source = the comercial CRM (`~/comercial`, https://dj-comerc
 ## Editorial Principles
 
 1. **Freshness honesty** — never imply simultaneity between stories from different dates. Use "Separadamente" or acknowledge timing explicitly.
-2. **No political editorializing** — don't frame political positions as deficiencies. Present facts neutrally.
-3. **Explain jargon inline** — acronyms get brief parenthetical explainers on first use (RLHF, ARR, TCEQ). Technical terms like "yield" need plain-language rewrites.
+2. **No political editorializing** — don't frame political positions as deficiencies, and don't label a party, a government or a territory by ideology or legitimacy ("extrema direita", "anexadas ilegalmente"): name it. Present facts neutrally.
+3. **Explain what this reader doesn't know** — a term the reader of tech and business news wouldn't know gets a short explainer on first use (CoWoS, *ransomware*); one they know doesn't (*token*, GW, AWS). Technical terms like "yield" need plain-language rewrites.
 4. **Clarity of reference** — vague terms need specifics ("plataformas" → "redes sociais"). Pronouns and verbs must be unambiguous about who does what to whom.
 5. **Say what the company does** — don't assume the reader knows. One clause is enough.
-7. **Repetition = reframe, not repeat** — if a number or narrative ran in recent editions, convey continuity or find the genuinely new angle. Don't present stale facts as fresh.
-8. **Paragraph coherence** — stories live with their thematic neighbors. China trade investigations go with US-China tech friction, not the Iran thread.
-9. **Kill low-signal items** — cut quotes and stories that add noise, not signal. No guilt.
 
 ## Adding a New Topic
 

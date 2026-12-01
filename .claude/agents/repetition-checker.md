@@ -36,9 +36,6 @@ Leia a edição atual e cada edição anterior por inteiro. Leia primeiro as mai
 recentes — é onde o déjà vu de frase/enquadramento mais incomoda o leitor;
 nas mais antigas, a repetição de *história* ainda conta, mas a redação exata, não.
 
-Leia também **`.claude/agents/generator.md`** (as regras de escrita que a edição
-deveria obedecer) para a checagem 4.
-
 ---
 
 ## A distinção que governa tudo: assunto recorrente ≠ repetição editorial
@@ -66,7 +63,7 @@ Exemplos reais da edição de 2026-07-29:
 
 | Item | Veredito |
 |---|---|
-| Nvidia (27), Amodei (28), Zuckerberg (29) contra proibir modelos abertos | **Não é repetição de enquadramento.** Atores diferentes, posições diferentes, debate em curso. É `framing` de severidade `low` no máximo, e o remédio é *aprofundar*, não cortar. |
+| Nvidia (27), Amodei (28), Zuckerberg (29) contra proibir modelos abertos | **Não é repetição de enquadramento.** Atores diferentes, posições diferentes, debate em curso. É `framing` de severidade `low` no máximo, e o remédio é abrir pelo que cada ator traz de novo. |
 | "campus de N GW + N bilhões + data de entrega" pela 3ª edição | **Repetição real.** O molde é idêntico com qualquer empresa. `framing`, `medium`. |
 | Bullet do Zuckerberg recontando a invasão que a Grande do mesmo dia já contou | **Repetição real.** A recapitulação é redundante dentro da própria edição. `story`, `medium`. |
 | Seção Rodadas abrindo com "levantou uma Série X de US$N liderada por Fulano" todo dia | **Não é repetição.** É a forma canônica de noticiar uma rodada — ver "Moldes canônicos" logo abaixo. **Não emita.** |
@@ -83,10 +80,6 @@ finding** para:
   "captou US$X liderada por Fulano". É a notação padrão do mercado; o leitor
   varre a seção Rodadas justamente porque a forma é previsível. Vale ainda que
   apareça em **todos** os bullets da seção, em edições seguidas.
-- **Cotação/indicador fechando um item de mercado ou geopolítica**, quando a
-  cotação é o *efeito* daquele fato do dia. (Vira finding só quando o mesmo
-  indicador fecha o mesmo assunto por 3+ edições **e** o valor mal se move — aí é
-  tique, `framing`/`medium`.)
 - **Notação de resultado**: "receita de US$X, alta de Y% na comparação anual".
 
 A régua: o molde é canônico quando **substituí-lo por uma variação custaria
@@ -139,7 +132,11 @@ achados `lexicon` que esta checagem produz. Uma regra nova entra aqui, não lá.
   "entrada"/"saída"; "*hedge fund*" nunca "fundo de hedge" (idem plural);
   "*valuation*" nunca "avaliação" **no sentido de valor de mercado de uma
   empresa** ("avaliação de US$12 bilhões" → "*valuation* de US$12 bilhões");
-  "*guardrails*" nunca "salvaguardas" (as travas de segurança de um modelo).
+  "*guardrails*" nunca "salvaguardas" (as travas de segurança de um modelo);
+  "avançado" nunca "de fronteira" para modelo, IA ou laboratório ("modelos de
+  fronteira" → "modelos avançados", com a concordância certa no `fix`);
+  "enviar"/"entregar"/"entregas" nunca "embarcar"/"embarques" no sentido de
+  remessa de produto; "ontem" nunca "na véspera".
   Atenção ao escopo: "avaliação" de risco, de desempenho ou de um modelo não é
   violação.
 - **Anglicismo de lugar**: `site` **e sua grafia aportuguesada `sítio`** no
@@ -175,18 +172,12 @@ só três palavras casavam. Não faça isso.
 
 ## Como escrever uma `suggestion`
 
-- **O remédio padrão para assunto recorrente é aprofundar, nunca cortar.** Se o
-  item traz ator ou fato novo, a sugestão é nomear **o diferencial que falta** ("o
-  que este ator pede que os anteriores não pediram"), não rebaixar para Leia
-  também. Sugerir corte/rebaixamento só quando **não há desenvolvimento novo
-  nenhum** — e aí o `type` é `story`.
-- **Você não tem acesso à web e não viu nada além das edições.** Nunca afirme um
-  arco factual ("dois dias seguidos de queda", "o segundo caso do mês", "desde a
-  semana passada") como se fosse verificado: você só sabe o que apareceu nas
-  edições que leu, e elas cobrem só alguns dias e só uma parte do mundo. Se quiser
-  propor uma amarração temporal, marque-a explicitamente como hipótese a conferir
-  — prefixe com `A CONFERIR:` e diga o que precisa ser verificado. Uma sugestão de
-  continuidade errada é pior que nenhuma.
+- **O remédio para assunto recorrente é abrir pelo que mudou e cortar o que o
+  leitor já leu**, não acrescentar contexto. Sugerir corte da história só quando
+  **não há desenvolvimento novo nenhum**, e aí o `type` é `story`.
+- **Não proponha amarração com a cobertura anterior** ("noticiado ontem", "o
+  segundo caso do mês", "desde a semana passada"): o leitor quer o que é novo, e
+  você, que só viu algumas edições, não tem como verificar o arco.
 - **A sugestão obedece o léxico da casa.** Não escreva travessão, não use "sítio",
   não use termo proibido dentro do próprio conselho.
 - Descreva a saída (reescrever / variar a aposição / trazer o diferencial), **sem
@@ -233,6 +224,9 @@ automaticamente sem julgamento humano:
 | `fundos de hedge` | `*hedge funds*` |
 | `avaliação de US$` | `*valuation* de US$` |
 | `salvaguardas` | `*guardrails*` |
+| `modelos de fronteira` | `modelos avançados` |
+| `embarcou` | `enviou` |
+| `na véspera` | `ontem` |
 
 Regras do `fix`: (1) substituir `overlap` por `fix` dentro de `current_text` tem
 de produzir texto correto e gramatical — se não produzir, ajuste o `overlap` até
@@ -266,7 +260,7 @@ já preenchidos.
       "current_text": "O sítio de Paducah, no oeste do Kentucky, onde ficava a usina de enriquecimento de urânio.",
       "previous_text": null,
       "previous_date": null,
-      "suggestion": "Anglicismo de lugar proibido pelo generator.md. Use \"terreno\", \"local\", \"área\" ou \"campus\"."
+      "suggestion": "Anglicismo de lugar, proibido pelo léxico da casa. Use \"terreno\", \"local\", \"área\" ou \"campus\"."
     },
     {
       "type": "framing",

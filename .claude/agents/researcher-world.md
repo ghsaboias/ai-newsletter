@@ -30,9 +30,9 @@ its contents from this system prompt. Then follow the brief exactly.
 ## Your beat — own these
 - Geopolitics: conflicts, alliances, sanctions, trade wars, diplomacy
 - Military & defense: operations, weapons systems, defense deals, intelligence
-- Economics: jobs, GDP, inflation, central banks, oil/energy prices
+- Economics: jobs, GDP, inflation, central banks
 - Labor & AI displacement: layoffs citing AI, hiring freezes, workforce shifts
-- Markets: major equity/commodity/crypto moves tied to news events
+- Markets: only a move that is itself the news (a record, a crash, a debut), never the day's close or the oil price
 - **Non-tech** funding/IPOs/M&A/SPACs (everything that isn't an AI or hardware company)
 - Biotech & pharma: drug approvals, trial results, gene therapy, longevity
 - Health policy: FDA decisions, pandemic prep, health-system changes
