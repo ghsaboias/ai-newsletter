@@ -95,9 +95,10 @@ const waitEvent = (name, ms = 30000) => new Promise((resolve, reject) => {
   })();
 });
 
-// 3) DSF=2 ANTES do load, depois navega e espera o Chart.js desenhar
+const DSF = Number(process.env.RENDER_SCALE) || 2;  // 2× por padrão; render-banner.sh pede 4×
+// 3) DSF (2 por padrão) ANTES do load, depois navega e espera o Chart.js desenhar
 await cdp('Page.enable');
-await cdp('Emulation.setDeviceMetricsOverride', { width: 800, height: 1000, deviceScaleFactor: 2, mobile: false });
+await cdp('Emulation.setDeviceMetricsOverride', { width: 800, height: 1000, deviceScaleFactor: DSF, mobile: false });
 await cdp('Page.navigate', { url });
 await waitEvent('Page.loadEventFired').catch((e) => die(e.message));
 await evalJS('document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))))');
@@ -112,16 +113,16 @@ if (mode === 'eval') {
 // 4) viewport na altura do card (+76 = padding do body), re-layout, rect final
 const H = await evalJS("Math.ceil(document.getElementById('capture').getBoundingClientRect().height)+76");
 if (!Number.isInteger(H) || H <= 0) die(`altura inválida (${H}) — chart não renderizou? rode de novo`);
-await cdp('Emulation.setDeviceMetricsOverride', { width: 800, height: H, deviceScaleFactor: 2, mobile: false });
+await cdp('Emulation.setDeviceMetricsOverride', { width: 800, height: H, deviceScaleFactor: DSF, mobile: false });
 await evalJS('new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))');
 
 // guarda anti-borrão (mesma do render.sh macOS)
-const crisp = await evalJS("(function(){var c=document.querySelector('canvas');return (window.devicePixelRatio===2 && (!c || c.width===c.clientWidth*2)) ? 'ok' :('dpr='+window.devicePixelRatio+' buf='+(c?c.width+'x'+c.height:'?')+' css='+(c?c.clientWidth+'x'+c.clientHeight:'?'));})()");
+const crisp = await evalJS("(function(){var c=document.querySelector('canvas');return (window.devicePixelRatio==="+DSF+" && (!c || c.width===c.clientWidth*"+DSF+")) ? 'ok' :('dpr='+window.devicePixelRatio+' buf='+(c?c.width+'x'+c.height:'?')+' css='+(c?c.clientWidth+'x'+c.clientHeight:'?'));})()");
 if (crisp !== 'ok') console.error(`aviso: render não-retina (${crisp}) — a região do gráfico pode sair pixelada`);
 
 const rect = await evalJS("(function(){var r=document.getElementById('capture').getBoundingClientRect();return {x:Math.round(r.left),y:Math.round(r.top),w:Math.round(r.width),h:Math.round(r.height)};})()");
 
-// 5) screenshot recortado no #capture (clip em px CSS; DSF=2 dá o 2× físico)
+// 5) screenshot recortado no #capture (clip em px CSS; o DSF dá a escala física)
 const shot = await cdp('Page.captureScreenshot', {
   format: 'png',
   clip: { x: rect.x, y: rect.y, width: rect.w, height: rect.h, scale: 1 },
@@ -131,6 +132,6 @@ writeFileSync(extra, png);
 
 // dimensões reais do PNG (IHDR: width/height em big-endian nos offsets 16/20)
 const outW = png.readUInt32BE(16), outH = png.readUInt32BE(20);
-if (outW !== rect.w * 2) console.error(`aviso: PNG saiu ${outW}px de largura (esperado ${rect.w * 2})`);
+if (outW !== rect.w * DSF) console.error(`aviso: PNG saiu ${outW}px de largura (esperado ${rect.w * DSF})`);
 console.log(`ok: ${extra}  (card recortado: ${outW}×${outH}px)`);
 process.exit(0);

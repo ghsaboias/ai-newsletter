@@ -18,7 +18,7 @@ Anúncio pago que vai **só para não-assinantes e assinantes free**: um nó
 `dynamicContent` (audiences `non_sub` + `free_sub`) logo depois da `horizontal_rule`
 que fecha as Grandes, antes do nó `paywall`. Em dia de inserção o anúncio **ocupa o
 lugar do teaser** "Abaixo, apenas para assinantes:" (que sai). Anatomia do modelo:
-banner 1272×312 com `href` → parágrafos centralizados (dado em negrito + complemento)
+banner 2544×624 com `href` → parágrafos centralizados (dado em negrito + complemento)
 → botão → `horizontal_rule`.
 
 O modelo de cada Cliente é um **post template do Substack** (menu Templates do

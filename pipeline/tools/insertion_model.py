@@ -9,7 +9,7 @@ Spec (newsletters/ai/insertions/<slug>.spec.json):
     "slug": "praso-trainee",
     "template_name": "Inserção Praso (trainee)",
     "link": "https://...?...utm...",          # the card's tracked link: banner href + button url
-    "banner_png": "praso-trainee-banner.png", # relative to the insertions dir; 1272×312
+    "banner_png": "praso-trainee-banner.png", # relative to the insertions dir; 2544×624
     "banner_alt": "Programa de trainee da Praso",
     "paragraphs": ["A **Praso** ...", "**Salário de R$ 10 mil** e R$ 1.800 em benefícios", ...],
     "button": "Conhecer mais"
@@ -88,7 +88,7 @@ def cmd_create(args):
         sys.exit(f"Error: banner não encontrado: {png}")
 
     if args.dry_run:
-        doc = build_doc(spec, {"src": "<upload>", "width": 1272, "height": 312, "type": "image/png"})
+        doc = build_doc(spec, {"src": "<upload>", "width": 2544, "height": 624, "type": "image/png"})
         print(json.dumps(doc, ensure_ascii=False, indent=1))
         return
 

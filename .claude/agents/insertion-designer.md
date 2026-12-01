@@ -3,7 +3,7 @@ name: insertion-designer
 description: >-
   Cria o modelo de inserção de um parceiro (anúncio no bloco só-para-free da
   newsletter de AI/Tech) a partir da entrega no CRM comercial: identidade visual do
-  parceiro tirada do site dele, banner 1272×312 em HTML renderizado a PNG, copy em
+  parceiro tirada do site dele, banner 2544×624 em HTML renderizado a PNG, copy em
   pt-BR no molde das inserções existentes (Locaweb, Superteam), e publica tudo como
   post template do Substack registrado no registry.json pelo Cliente. Chamado pela
   skill newsletter-insertion quando o dia tem inserção e o Cliente não tem modelo.
@@ -53,7 +53,7 @@ em kebab-case, ex.: `praso-trainee`.
 ## 3. Banner
 
 `INS/<slug>-banner.html`, autocontido (logo e fonte embutidos em base64, nada
-remoto), um `<div id="capture">` de **636×156 px** (vira 1272×312 no PNG 2×).
+remoto), um `<div id="capture">` de **636×156 px** (vira 2544×624 no PNG 4×). Logo do parceiro em SVG; raster só se tiver pelo menos 4× o tamanho em que aparece, senão sai borrado.
 Layout das referências: logo do parceiro pequena no topo à esquerda, headline curta em
 2 linhas (o gancho da campanha, em pt-BR), e à direita 2-3 tags curtas com os dados
 mais fortes, a última sendo o CTA com seta (→). Cores do parceiro; fundo sólido ou com

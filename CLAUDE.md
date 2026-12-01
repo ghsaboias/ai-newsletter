@@ -39,7 +39,7 @@ One in-session agent chain, orchestrated by the `newsletter-draft` skill (`/news
 
 The artifact is a complete Substack draft: DJ-linked, paywalled, with images, recs and the day's insertion. "Run newsletter draft" is the whole daily job.
 
-Partner insertions: source = the comercial CRM (`~/comercial`, https://dj-comercial.vercel.app/entregas), `deal_deliveries` rows with format `newsletter` and `due_date` = the edition date; the Cliente is the deal's company name. The GitHub board (Project #5) went out of use on 04/11/2026. Model = Substack post template, mapped by Cliente in `newsletters/ai/insertions/registry.json`. Tools: `pipeline/tools/insertions.py` (list/insert), `insertion_model.py` (spec → template), `render-banner.sh` (1272×312 PNG).
+Partner insertions: source = the comercial CRM (`~/comercial`, https://dj-comercial.vercel.app/entregas), `deal_deliveries` rows with format `newsletter` and `due_date` = the edition date; the Cliente is the deal's company name. The GitHub board (Project #5) went out of use on 04/11/2026. Model = Substack post template, mapped by Cliente in `newsletters/ai/insertions/registry.json`. Tools: `pipeline/tools/insertions.py` (list/insert), `insertion_model.py` (spec → template), `render-banner.sh` (2544×624 PNG, 4×).
 
 **Human review happens in the Substack editor** — approving/adjusting tiering, swapping images/video by hand. After the first push the Substack draft is source of truth; the skill never re-pushes. **Read memory first**: `~/.claude/projects/<project-dir>/memory/`, where the project dir is this checkout's path with slashes turned into dashes (`-Users-guilherme-ai-newsletter` on the Mac, `-home-guilhermesaboia-ai-newsletter` on the Pi)
 
