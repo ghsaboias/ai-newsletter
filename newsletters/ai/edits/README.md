@@ -16,8 +16,8 @@ Written by `pipeline/tools/edit-log.py` (see its docstring for options). The dai
 - `before`: which local file stands for the pushed text. Some review sessions
   copied the editor's changes back into `edition-final.md` after the push; then
   `edition.md` is used, and the line says so
-- `teaser`: present when the paywall teasers weren't compared (the partner
-  insertion takes their place on insertion days)
+- `teaser`: present when the paywall teasers weren't compared (until 2026-12-01
+  the partner insertion took their place on insertion days)
 - `Messages to Claude ...`: the messages sent, verbatim, to the sessions that made
   any `(via Claude)` edit, between push and send
 

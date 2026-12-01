@@ -23,9 +23,11 @@ Valuation; resumo; link "Notícia no Daily Journal" e a data do anúncio. Fica a
 do paywall que já existe (o Substack aceita um só). O `build.mjs` reproduz nó a nó a
 seção publicada em 2026-10-19.
 
-O teaser do paywall ganha uma última linha, "**Funding Rounds da Semana:** todos os
-investimentos em startups no mundo.", posta pelo mesmo `append.py`. Em dia de
-inserção o anúncio ocupa o lugar do teaser e a linha não entra.
+Logo antes do paywall, depois do teaser (e do anúncio, se houver), o mesmo
+`append.py` põe o aviso que o Gui fez à mão em 30/11: duas linhas centralizadas,
+"**Conteúdo extra de toda segunda-feira, ao final da edição:**" e "**Funding Rounds
+da Semana:** todos os funding rounds que aconteceram no mundo na última semana.",
+seguidas de uma régua.
 
 A fonte é a tabela `deals` do DJ, a mesma que alimenta o post do job no Slack, e a
 janela é a dele: os 7 dias antes de segunda 12:00 UTC. Por isso os itens e a
@@ -149,10 +151,10 @@ cd "$REPO" && python3 pipeline/tools/substack_mirror.py pull --dir "$D" \
   && python3 pipeline/tools/substack_mirror.py pull --dir "$D" --file "$R/after.json"
 ```
 
-Em `after.json`: a seção existe uma vez, a linha das rodadas fecha o teaser (se há
-teaser), há um só nó `paywall`, e a contagem de
-`captionedImage` é a mesma de antes do push. O `append.py` troca a seção se ela já
-existe e não repete a linha do teaser, então rodar de novo não duplica.
+Em `after.json`: a seção existe uma vez, o aviso aparece uma vez logo antes do
+`paywall`, há um só nó `paywall`, e a contagem de `captionedImage` é a mesma de antes
+do push. O `append.py` troca a seção e o aviso se já existem, então rodar de novo não
+duplica.
 
 Sem `.substack-draft-id` (rodada sozinha num dia sem draft) → pare depois do
 `build.mjs` e entregue o `preview.md`.

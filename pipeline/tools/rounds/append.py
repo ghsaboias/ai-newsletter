@@ -1,18 +1,23 @@
 """Put the Funding Rounds section at the end of a pulled Substack mirror (substack-body.json),
-and announce it as the last line of the paywall teaser ("Abaixo, apenas para assinantes:").
-Idempotent: an existing section (rule + heading + its centered paragraphs) is replaced in place,
-and the teaser line is never added twice. On an ad day the insertion has replaced the teaser,
-so there is no block to add the line to.
+and announce it just before the paywall, under the teaser, as Gui did on 2026-11-30: two
+centered bold lines ("Conteúdo extra de toda segunda-feira, ao final da edição:" and
+"Funding Rounds da Semana: ...") and a rule. Idempotent: an existing section (rule + heading +
+its centered paragraphs) is replaced in place, and the announcement is never added twice.
 usage: python3 append.py <substack-body.json> <section.json>"""
 import json
 import sys
 
 HEADING = 'Funding Rounds da Semana'
 TEASER_PREFIX = 'Abaixo, apenas para assinantes'
-TEASER_LINE = {'type': 'paragraph', 'attrs': {'textAlign': None}, 'content': [
-    {'type': 'text', 'marks': [{'type': 'strong'}], 'text': f'{HEADING}:'},
-    {'type': 'text', 'text': ' todos os investimentos em startups no mundo.'},
-]}
+EXTRA = 'Conteúdo extra de toda segunda-feira'
+ANNOUNCE = [
+    {'type': 'paragraph', 'attrs': {'textAlign': 'center'}, 'content': [
+        {'type': 'text', 'marks': [{'type': 'strong'}], 'text': f'{EXTRA}, ao final da edição:'}]},
+    {'type': 'paragraph', 'attrs': {'textAlign': 'center'}, 'content': [
+        {'type': 'text', 'marks': [{'type': 'strong'}], 'text': f'{HEADING}:'},
+        {'type': 'text', 'text': ' todos os funding rounds que aconteceram no mundo na última semana.'}]},
+    {'type': 'horizontal_rule'},
+]
 
 
 def txt(n):
@@ -40,15 +45,27 @@ else:
     content.extend(section)
     print('appended at the end')
 
-teasers = [q for n in content if n['type'] == 'dynamicContent'
-           for m in n.get('content', []) for q in m.get('content', [])
-           if q['type'] == 'blockquote' and txt(q).strip().startswith(TEASER_PREFIX)]
-if teasers:
-    lines = teasers[0]['content']
-    lines[:] = [p for p in lines if not txt(p).strip().startswith(HEADING)] + [TEASER_LINE]
-    print('teaser: rounds line is the last one')
+# the line the teaser used to carry, from before the announcement moved out of it
+for n in content:
+    if n['type'] == 'dynamicContent':
+        for m in n.get('content', []):
+            for q in m.get('content', []):
+                if q['type'] == 'blockquote' and txt(q).strip().startswith(TEASER_PREFIX):
+                    q['content'] = [p for p in q['content'] if not txt(p).strip().startswith(HEADING)]
+
+pw = next((i for i, n in enumerate(content) if n['type'] == 'paywall'), None)
+if pw is None:
+    print('announcement: no paywall in the draft, not added')
 else:
-    print('teaser: none in the draft (ad day?), no rounds line')
+    old = [i for i in range(pw) if content[i]['type'] == 'paragraph'
+           and txt(content[i]).strip().startswith((EXTRA, f'{HEADING}:'))]
+    if old and old[-1] + 1 < pw and content[old[-1] + 1]['type'] == 'horizontal_rule':
+        old.append(old[-1] + 1)
+    for i in reversed(old):
+        del content[i]
+    pw -= len(old)
+    content[pw:pw] = ANNOUNCE
+    print(f'announcement: before the paywall (node {pw}), replaced {len(old)} old node(s)')
 
 mirror['body'] = json.dumps(doc, ensure_ascii=False) if isinstance(body, str) else doc
 json.dump(mirror, open(mirror_path, 'w'), ensure_ascii=False, indent=1)

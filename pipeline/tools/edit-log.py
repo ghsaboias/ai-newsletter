@@ -132,6 +132,8 @@ def parse(md):
                 ed["subtitle"] = norm(s)
             continue
         text = norm(s[2:] if s.startswith("- ") else s)
+        if zone == "medias" and not section:
+            continue  # the free area before the first theme (ad, teaser, Monday announcement)
         if zone == "grandes":
             story["bullets"].append(text)
         elif section.lower().startswith("leia"):
@@ -456,26 +458,26 @@ def teaser_items_local(day_dir):
 
 
 def teaser_items_published(body):
-    """Paragraphs after 'Abaixo, apenas para assinantes' and before the paywall,
-    at the top level, in a blockquote or in an audience block. None if absent."""
-    paras = []
-
+    """The paragraphs after 'Abaixo, apenas para assinantes' in the same block
+    (top level, a blockquote or an audience block), before the paywall. None if
+    absent."""
     def walk(nodes):
+        paras = [norm(body_to_md.inline(n.get("content", []))) for n in nodes if n["type"] == "paragraph"]
+        for k, p in enumerate(paras):
+            if "Abaixo, apenas para assinantes" in p:
+                return [x for x in paras[k + 1:] if x]
         for n in nodes:
             if n["type"] == "paywall":
-                return True
-            if n["type"] == "paragraph":
-                paras.append(norm(body_to_md.inline(n.get("content", []))))
-            elif n["type"] in ("blockquote", "dynamicContent", "dynamicContentMatch"):
-                if walk(n.get("content", [])):
-                    return True
-        return False
+                return None
+            if n["type"] in ("blockquote", "dynamicContent", "dynamicContentMatch"):
+                found = walk(n.get("content", []))
+                if found is not None:
+                    return found
+        return None
 
-    walk(body["content"])
-    for k, p in enumerate(paras):
-        if "Abaixo, apenas para assinantes" in p:
-            return [x for x in paras[k + 1:] if x]
-    return None
+    top = body["content"]
+    pw = next((i for i, n in enumerate(top) if n["type"] == "paywall"), len(top))
+    return walk(top[:pw])
 
 
 def has_insertion(body):
@@ -488,7 +490,7 @@ def diff_teasers(local, published, body, w):
         return "teaser: none pushed"
     if published is None:
         if has_insertion(body):
-            return "teaser: not compared, the partner insertion took its place (pipeline step)"
+            return "teaser: not compared, the partner insertion took its place (pipeline step until 2026-12-01)"
         w.lines += ["## Teaser", "TEASER REMOVED (whole block)", ""]
         return None
     mark = len(w.lines)

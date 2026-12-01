@@ -6,7 +6,7 @@ description: >-
   de formato newsletter com data = hoje; para cada uma, acha o modelo do Cliente (post
   template do Substack, via newsletters/ai/insertions/registry.json) ou, se não houver,
   manda o agente insertion-designer criar a partir da entrega; depois insere no bloco
-  só-para-não-assinantes+free, no lugar do teaser do paywall. Chamada pelo
+  só-para-não-assinantes+free, logo acima do teaser do paywall. Chamada pelo
   newsletter-draft; também roda sozinha. Aciona com "inserção do dia", "colocar o
   anúncio", "/newsletter-insertion". Aceita `YYYY-MM-DD` (default: hoje).
 allowed-tools: Read, Write, Bash, Agent
@@ -16,8 +16,8 @@ allowed-tools: Read, Write, Bash, Agent
 
 Anúncio pago que vai **só para não-assinantes e assinantes free**: um nó
 `dynamicContent` (audiences `non_sub` + `free_sub`) logo depois da `horizontal_rule`
-que fecha as Grandes, antes do nó `paywall`. Em dia de inserção o anúncio **ocupa o
-lugar do teaser** "Abaixo, apenas para assinantes:" (que sai). Anatomia do modelo:
+que fecha as Grandes, antes do nó `paywall`. O teaser "Abaixo, apenas para
+assinantes:" fica, logo abaixo do anúncio. Anatomia do modelo:
 banner 2544×624 com `href` → parágrafos centralizados (dado em negrito + complemento)
 → botão → `horizontal_rule`.
 
@@ -44,8 +44,7 @@ A fonte é o CRM (https://dj-comercial.vercel.app/entregas): entregas com format
 saiu de uso em 04/11/2026; não leia nem mexa nele. Trocar a inserção de dia é mudar a
 data da entrega no CRM.
 
-- `count == 0` → `SKIP insertion: nada no CRM para <DATE>` e pare. Dia comum: o
-  teaser do paywall fica.
+- `count == 0` → `SKIP insertion: nada no CRM para <DATE>` e pare.
 - `warnings` (entrega sem empresa no deal, duas entregas do mesmo Cliente no mesmo
   dia) → reporte na roll-up. Entrega duplicada é erro do CRM, não escolha uma sozinho:
   se as duas apontam pro mesmo Cliente, a inserção sai uma vez (o modelo é o mesmo) e
@@ -82,8 +81,8 @@ cd "$REPO" && git add newsletters/ai/insertions/registry.json newsletters/ai/ins
 python3 "$REPO/pipeline/tools/insertions.py" insert --date <DATE> --dir "$D"
 ```
 
-Relê o CRM, busca cada template, troca o teaser (ou uma inserção anterior) pelos
-blocos do dia e confere server-side. Idempotente: rodar de novo troca, não empilha.
+Relê o CRM, busca cada template, põe os blocos do dia acima do teaser (ou no lugar de
+uma inserção anterior) e confere server-side. Idempotente: rodar de novo troca, não empilha.
 Recusa post já publicado. Se alguma entrega ainda está sem modelo, sai com erro sem tocar
 no draft: aí a inserção do dia não entra, e isso vai em destaque na roll-up.
 

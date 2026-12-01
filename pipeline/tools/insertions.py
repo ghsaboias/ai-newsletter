@@ -9,9 +9,8 @@ Partner insertions (ads) for the day's newsletter, from the comercial CRM.
                        The GitHub board (Project #5) went out of use on 04/11/2026.
   insert --date D      Put every model of the day into the live Substack draft,
                        each in its own free-only block (dynamicContent, audiences
-                       non_sub + free_sub), in the slot after the Grandes. On an
-                       ad day the ad takes the paywall teaser's place, so the
-                       "Abaixo, apenas para assinantes:" block is removed.
+                       non_sub + free_sub), in the slot after the Grandes, above
+                       the "Abaixo, apenas para assinantes:" teaser, which stays.
                        Re-runnable: prior ad blocks are swapped, never stacked.
                        Exits non-zero, draft untouched, if any delivery lacks a model.
 
@@ -167,6 +166,22 @@ def slot_index(content):
     return None
 
 
+def place(content, blocks):
+    """The ad blocks go where a previous ad was, or else right above the teaser,
+    or else in the slot after the Grandes. The teaser stays. Returns the new
+    content, the index the blocks went in at, and how many old ads were removed."""
+    old = [i for i, n in enumerate(content) if is_ad(n)]
+    if old:
+        at = old[0]
+        content = [n for i, n in enumerate(content) if i not in old]
+    else:
+        teaser = [i for i, n in enumerate(content) if is_teaser(n)]
+        at = teaser[0] if teaser else slot_index(content)
+        if at is None:
+            return content, None, 0
+    return content[:at] + blocks + content[at:], at, len(old)
+
+
 def cmd_insert(args):
     found, warnings = day_insertions(args.date)
     for w in warnings:
@@ -200,17 +215,12 @@ def cmd_insert(args):
     doc = json.loads(live["draft_body"])
     content = doc["content"]
 
-    removed = [i for i, n in enumerate(content) if is_teaser(n) or is_ad(n)]
-    if removed:
-        at = removed[0]
-        content = [n for i, n in enumerate(content) if i not in removed]
-    else:
-        at = slot_index(content)
-        if at is None:
-            sys.exit("Error: não achei o fim das Grandes (horizontal_rule depois do 1º heading).")
-    doc["content"] = content[:at] + blocks + content[at:]
+    content, at, removed = place(content, blocks)
+    if at is None:
+        sys.exit("Error: não achei o fim das Grandes (horizontal_rule depois do 1º heading).")
+    doc["content"] = content
 
-    print(f"draft {draft_id}: removi {len(removed)} bloco(s) (teaser/inserção anterior), "
+    print(f"draft {draft_id}: removi {removed} inserção(ões) anterior(es), "
           f"inseri {len(blocks)} inserção(ões) no nó {at}: "
           + ", ".join(f"#{f['number']} {f['cliente']} (template {f['model']['template_id']})" for f in found))
     if args.dry_run:
