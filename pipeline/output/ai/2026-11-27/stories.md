@@ -1,0 +1,105 @@
+# Fora da edição de 2026-11-27
+
+## Pesquisadas, fora da edição (4)
+- Sber releases GigaChat 4, a 708B-parameter open-weight model under MIT, at AI Journey
+- Sony spin-off Altair Semiconductor raises $100M to mass-produce a low-power 5G modem for AI wearables (Techmeme #16)
+- Samsung forms a robotics team to automate its chip fabs from 2028 and a new M&A unit
+- Marlboro maker Altria weighs all-cash bid for Imperial Brands, with Japan Tobacco eyeing a split
+
+## Mais cobertas na janela, recusadas no recall (10 de 26)
+- Executivos do Vale do Silício fazem lobby pelo retorno de Jensen Huang à NVIDIA (DJ 4 artigos): already in the previous edition, nothing new (Huang reinstatement and the DPA/DOJ follow-up ran on 11-26)
+- Anthony Williams é condenado por 14 tentativas de homicídio na Inglaterra (DJ 3 artigos): out of scope (crime)
+- Gérard Depardieu será julgado por estupro de Charlotte Arnould (DJ 3 artigos): out of scope (celebrity, crime)
+- Macy's adia para sábado desfile de Ação de Graças em Nova York por segurança (DJ 3 artigos): out of scope (weather, parade)
+- Nova Zelândia: coalizão governista precisa do Opportunity para governar (DJ 3 artigos): out of scope (New Zealand domestic politics)
+- Nvidia orienta vendedores a barrar neoclouds que aluguem chips a chinesas (DJ 3 artigos): already in the previous edition, nothing new (BIS remote-access rule and Nvidia halt ran on 11-26)
+- Nvidia suspende envio de servidores de IA a quatro países do Sudeste Asiático (DJ 3 artigos): already in the previous edition, nothing new (nvidia-halts-ai-server-shipments story ran on 11-26)
+- Senado da Argentina aprova suspensão das primárias e beneficia Milei (DJ 3 artigos): out of scope (Argentine domestic electoral politics)
+- Tempestades severas danificam telhados e alagam ruas nos EUA no feriado (DJ 3 artigos): out of scope (weather)
+- Trump diz que pediu a Putin para recuar de agressões militares na Europa (DJ 3 artigos): minor (a Trump remark that overlaps the Trump-Putin thread already in the Zelensky story)
+
+## Consideradas e recusadas pelos pesquisadores
+- [ai] X rolls out its first parental controls for 13-17 year-olds: No in-window event: announced Nov 26 around 09:26 UTC (06:26 BRT), before the 10:00 BRT window start
+- [ai] FIFA confirms cyberattack exposed personal and business data: Confirmed ~11:30 UTC Nov 26 (08:30 BRT), before the window; a sports body breach falls to world, not a Big Tech platform
+- [ai] Dragos names MiniMax as the Chinese lab whose systems opened secret links (Reuters exclusive): Published Nov 26 06:16 UTC, before the window; the Dragos/OpenRouter story ran on 2026-11-24
+- [ai] OpenAI tests Private Inference with a small group of customers: Altman announced it Nov 25, outside the window
+- [ai] Claude artifacts can be installed as Mac and Windows apps: Launched Nov 24, outside the window
+- [ai] Anthropic's Siren sandbox-escape evaluation: Published Nov 24, outside the window
+- [ai] Claude Fable 5.2 elevated errors on Nov 27: 20-minute incident, minor; no lasting impact
+- [ai] Dante Security raises $10M seed led by NFX for AI-agent oversight: Small seed round, nothing first-of-its-kind
+- [ai] TrustedRouter raised $6M, processes 6B+ tokens/day: Small round, Bloomberg newsletter feature, no fresh event
+- [ai] Sierra raises $1.75B Series F at $30B: Announced Nov 23, already covered in the 2026-11-23 edition
+- [ai] LangChain raises $300M at $3B: Rehash: round announced Nov 12-13; Nov 27 item is a republished press release
+- [ai] Cognition at $10.2B and Black Forest Labs at $3.25B (AK&M): AK&M items repackage older rounds; no primary or tier-1 confirmation of a new event
+- [ai] Isomorphic Labs in talks at $40-50B (GMT Eight): Rehash: talks reported in October, $5B Series C closed Nov 17
+- [ai] SambaNova $1B Series F, DensityAI talks at $10B, Marlowe $277M seed, Avicena $100M+, Altair $100M: Chip/AI-infra hardware financing belongs to hw
+- [ai] Nvidia Blackwell chips found at Shanghai site tied to Megaspeed: Chips/export controls belong to hw
+- [ai] US smartphone shipments fall 9% in Q3 (Counterpoint): Device hardware market belongs to hw
+- [ai] Texas resumes data-center permitting incl. SpaceX gas plant; vertical data centers feature: Data-center/energy infrastructure belongs to hw/world
+- [ai] Foreign investors pull record $33.1B from Taiwan stocks: Markets belong to world
+- [ai] Binance lifts withdrawal suspension after $6.3B hack; UK FCA DeFi authorization plan: Crypto/fintech belongs to world
+- [ai] UK Department for Work and Pensions hack: Government system breach, world owns
+- [ai] Bipartisan AI regulation efforts in Congress (NYT): Analysis piece, no dated in-window event
+- [ai] Institutional investors dump 2021-vintage VC stakes to back AI funds (FT): Analysis, no in-window event; finance belongs to world
+- [ai] Florida man sentenced to 47 months for AI impersonation of streamer N3on: Minor court case; slot taken by higher-salience stories
+- [ai] Moonshot distilling Google and Meta models; Z.ai GLM-5.5 delay: Same Reuters story covered in the 2026-11-26 edition
+- [ai] Amodei calls 'surrender free will' reports absurd: Already covered 2026-11-26
+- [ai] Anthropic migrates Messages API to Rust: Already covered 2026-11-26
+- [ai] Yandex AliceAI 80B-A3B, Nvidia Nemotron-Labs-Image-30B, KRAFTON Raon-1 mini, India's Chariot-1, BharatGen Patram 1.5, Tencent DFly2: Smaller open-weight releases with nothing first-of-its-kind; GigaChat 4 took the open-model slot as the largest MIT-licensed release
+- [ai] South Korea fines Google and Apple $48M over in-app payments: Rehash: the fines were decided in October
+- [ai] ByteDance Looper loop-transformer architecture paper: Research paper with limited reach; no product or benchmark first
+- [ai] METR: OpenAI pretraining loss falling ~7x faster since early 2026: OpenAI data and METR post from Nov 24-25, outside the window
+- [ai] Agenda: AWS re:Invent (Nov 30-Dec 4), Amazon flagship model, Claude Sonnet 4.5 retirement and OpenAI Agent Builder shutdown (Nov 30), 'Super Intelligence' definition deadline (Nov 28): re:Invent keynotes fall after the 2026-11-30 10:00 BRT horizon and the Amazon model is only reported; the retirements are routine; the Nov 28 deadline had no in-window confirmation
+- [hw] Dutch government vows to resist the US MATCH Act curbing ASML sales to China: No in-window event: trade minister Sjoerdsma spoke in parliament on Nov 26 morning CET; NU.nl (10:08 UTC), Reuters (11:35 UTC) and Bloomberg (12:23 UTC) all predate the 13:00 UTC window start. SCMP Nov 27 piece adds no new event.
+- [hw] Huawei to present custom HBM with 4,096 data pins (twice HBM4) at ISSCC: No in-window event: Bloomberg broke it at 04:06 UTC Nov 26, before the window opened; later pieces are rewrites.
+- [hw] China chip stocks post record one-day gain (CSI Semiconductor +17.6%) after State Council market-support pledge: Markets story; world owns markets.
+- [hw] Foreign investors sell record $33.1B of Taiwanese stocks in November: Markets; world owns.
+- [hw] Samsung and SK Hynix rally 4.5-5.4% as Kospi jumps 4.34%: Markets; world owns.
+- [hw] Taiwan referendum Nov 28 on ending nuclear-free policy: Climate/energy policy; world owns.
+- [hw] Texas resumes data center permitting, clears SpaceX's $24B gas plant: No in-window event: TCEQ permit issued Nov 16-17; FT Nov 26 article repackages it.
+- [hw] Avicena raises $100M+ Series C for microLED optical interconnects (SK Hynix, Samsung, AMD): No in-window event: announced Nov 24.
+- [hw] Kioxia and Nvidia test SSDs to extend GPU memory beyond HBM; Kioxia GP2 SSD: Out of window: Kioxia release dated Nov 25, press conference Nov 26 Japan time before window; also a proof of concept, low signal.
+- [hw] Samsung and SK Hynix cross-license YMTC's Xtacking NAND technology: No in-window event: Nikkei reported Nov 25.
+- [hw] Huawei and Phlexing unveil Tau EDA, China's first interoperable domestic EDA toolchain: No in-window event: presented Nov 24 at Huawei IP forum.
+- [hw] Counterpoint: TSMC's pure-foundry share hits 75% in Q3, Samsung slips to 6.4%: No in-window event: Counterpoint published Nov 25; Korean coverage Nov 27 repackages it.
+- [hw] Quanta buys $367M of Bloom Energy fuel cell microgrids for US server plants: No in-window event: Taiwan exchange filing Nov 25.
+- [hw] Hyundai takes full ownership of Boston Dynamics, buying SoftBank's 9.65% for $325M: Stale: put option exercised in July and completion reported Nov 17; AKM Nov 27 item is a rehash.
+- [hw] JPMorgan and Goldman sell Volta's $5B AI data center loan at higher yield: Stale: sale closed Oct 15 (Bloomberg); GMT Eight Nov 27 item republishes it.
+- [hw] SpaceX prices $44B GPU lease financing led by Apollo and Goldman: No in-window event: company statement Nov 20, PitchBook Nov 25.
+- [hw] SK Hynix 100 trillion won shareholder return plan: Stale: announced Oct 28, reaffirmed in Nov 25 filing; nothing new in window.
+- [hw] Trump to preside over TSMC Arizona groundbreaking on Dec 4: Outside agenda horizon (next edition Nov 30).
+- [hw] Nvidia GTC Washington DC (Nov 30-Dec 3), Huang keynote Dec 1: Keynote falls after the agenda horizon; workshops on Nov 30 are routine.
+- [hw] Samsung develops 4nm all-digital PHY for custom HBM; revamps memory R&D: Minor trade-press item based on unnamed industry sources; no product or customer milestone.
+- [hw] 8-inch foundries hit full capacity as AI power-chip demand lifts prices: Trend piece with no dated event.
+- [hw] WSJ: memory crunch drives Musk to offer Samsung a fab financing guarantee: Folded into the US smartphone/memory-cost story; anecdote dates to a June conference, not a standalone event.
+- [hw] Xpeng debuts IRON humanoid and Turing physical AI architecture: No in-window event: unveiled Nov 25.
+- [hw] Simplexity Robotics $100M round led by Ant Group; RobotEra $140.8M Series A; Genesis AI $500M: No in-window events: Nov 23, Nov 20 and Nov 17 respectively.
+- [hw] Agility Robotics picks Nyobolt fast chargers for Digit 5: Minor supplier deal.
+- [hw] Yuil Robotics wins $11M government humanoid projects; IL Robotics sells two humanoids to DGIST: Minor.
+- [hw] NYT: developers propose vertical data centers; Kansas City rejected a 20-story tower: Feature, no in-window event.
+- [hw] China creates $47.5B Big Fund for semiconductors: Stale: AK&M item refers to the 2024 Big Fund III (mentions the Biden administration).
+- [hw] Trump made up to $15M on Nvidia shares after Huang's reinstatement: No in-window event: FT report Nov 24.
+- [hw] Lenders pause Asian data center loans tied to ByteDance, Alibaba, Tencent: Covered in previous edition (us-chip-curbs-stall-asia-data-center-loans-bridge-6-6b).
+- [hw] Donghae-adjacent: Gangwon grid meeting, Korean megaproject details: Folded into Donghae agenda story.
+- [world] Skyroot's Vikram-1 becomes India's first private rocket to reach orbit: No in-window event: the launch happened on July 18, 2026; the Nov 27-dated article was a stale repost.
+- [world] Witkoff and Kushner meet Putin in Moscow; Putin calls European troops legitimate targets: No in-window event: the Kremlin meeting was on Nov 12; the Nov 27 Ilke article recycled it.
+- [world] Palestinians hold first legislative elections since 2006 on Nov 28: Not happening: Abbas postponed the vote to Sept 11, 2027 on Oct 10.
+- [world] Binance fully lifts withdrawal suspension four weeks after $6.3B hack: World-owned (crypto exchange) and in window, but a closing step in a known story; slot went to Altria-Imperial, a new deal.
+- [world] UK FCA plans to require DeFi platforms to get authorization: World-owned; FT-only coverage that I couldn't verify beyond Techmeme; lower salience than the picks.
+- [world] Global stocks rebound; China cabinet pledges market support, CSI 300 +4.2%, Fed hike priced at 99%: Previous edition covered the Nasdaq swing; the rebound is incremental, and its oil leg went into the Jazan story.
+- [world] Foreign investors sell a record $33.1B of Taiwanese stocks in November: Bloomberg-only (blocked); a monthly flow figure, and lower salience than the picks.
+- [world] Meituan returns to profit for second straight quarter: Internet platform earnings, closer to the ai cluster; routine earnings for a world slot.
+- [world] Texas resumes data-center permitting, approves SpaceX's $24B gas plant: Energy-for-compute, so hw owns it.
+- [world] Netherlands to resist US Match Act curbs on ASML: Semiconductor export controls, so hw owns it.
+- [world] Rocket Lab sets Electron annual launch record with 22nd flight (Synspective StriX): Routine launch; the annual-count record has no first-of-its-kind element.
+- [world] China to return Shenzhou crew including Pakistan's first astronaut on Nov 29: Agenda candidate, but the launch was the first and the return is routine; lower salience than the Spain election.
+- [world] OPEC+ ministerial meeting on Sunday Nov 29: Folded into the Jazan/oil story as context; output expected unchanged, so no standalone slot.
+- [world] Swiss vote on War Material Act and three other proposals, Nov 29: Agenda; lower salience than the Spain election.
+- [world] Moderna/Merck personalized mRNA melanoma vaccine Phase 3 published in NEJM: No in-window event: NEJM publication was Nov 11 and topline was Aug 19.
+- [world] FDA approves Sanofi's Infilbray, Cogent's Ekitna, BridgeBio's Welgemda: No in-window event: approvals dated Nov 18-24.
+- [world] Novo Nordisk acquires zaltenibart from Omeros for $2.1B: Stale: the AK&M item describes an Oct 2025 deal.
+- [world] Grifols buys Biotest's European plasma centers for €220M; EQT takes majority of Kelso Pharma: In window but minor pharma M&A.
+- [world] China approves GSK's bepirovirsen for functional cure of chronic hepatitis B: Exact approval date unconfirmed and only an aggregator source; no tier-1 confirmation.
+- [world] Rockstar UK workers vote against union recognition: Labor story with no AI-displacement angle; minor for the world slot.
+- [world] X launches first parental controls for teens: Internet platform consumer product, so ai owns it.
+- [world] Neuralink FDA clearance for LINK pivotal trial: Already covered in the previous edition.

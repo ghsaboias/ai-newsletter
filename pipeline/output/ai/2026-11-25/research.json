@@ -1,0 +1,2954 @@
+{
+  "date": "2026-11-25",
+  "stories": [
+    {
+      "id": "openai-matrix-multiplication-exponent-nine-fourths-lower-bound",
+      "headline": "OpenAI claims an exact answer to a 57-year-old math problem: the matrix exponent is 9/4",
+      "key_facts": [
+        {
+          "fact": "OpenAI posted a preprint dated November 24, 2026 titled 'The matrix multiplication exponent is nine fourths', claiming the exponent of square matrix multiplication is exactly 9/4 (2.25) over every field — the upper bound was already known, and this paper proves the matching lower bound.",
+          "source_url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+          "excerpt": "The exponent of square matrix multiplication is $9/4$ over every field. The paper proves the matching lower bound for formal arithmetic circuits."
+        },
+        {
+          "fact": "The claim is that for every side length n of at least 2, a formal arithmetic circuit multiplying two n x n matrices needs at least ceil(n^(9/4)/2) nonscalar multiplication or division gates, even when linear operations are free.",
+          "source_url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+          "excerpt": "For each n >= 2, a formal arithmetic circuit multiplying two n x n matrices needs at least n9/4/2 multiplication or division gates."
+        },
+        {
+          "fact": "The proof works by contradiction: a faster matrix product would compress tensor networks enough to test whether the entries of several independent lists are all distinct more cheaply than a known lower bound allows.",
+          "source_url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+          "excerpt": "The proof shows that a smaller exponent would compress tensor networks enough to violate a lower bound for testing whether the entries in each of several independent lists are distinct."
+        },
+        {
+          "fact": "The paper ships with a Lean formalization that proves the 9/4 square exponent for division-free circuits over every field; the n^(9/4)/2 gate count itself is not formalized, and the result has not been peer reviewed or checked by anyone outside OpenAI.",
+          "source_url": "https://aiprovedwhat.com/episodes/107-matrix-multiplication-exponent-nine-fourths/",
+          "excerpt": "OpenAI's scope note for this result now states, over every field, omega = 9/4, dual exponent exactly 1/2 and an exact formula for rectangular exponents; the n 9/4 /2 gate count is not formalized. Not peer reviewed; not built or run by us."
+        },
+        {
+          "fact": "The question dates to 1969, when Volker Strassen showed two 2x2 matrices could be multiplied with seven multiplications instead of eight, pulling the exponent from 3 down to about 2.807; OpenAI's own October 2, 2026 paper had established the 2.25 upper bound over the complex numbers.",
+          "source_url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+          "excerpt": "In 1969, mathematician Volker Strassen showed that multiplying two 2-by-2 matrices could be accomplished using seven multiplications instead of the conventional eight. His recursive method reduced the exponent from 3 to approximately 2.807."
+        },
+        {
+          "fact": "The result counts arithmetic operations, not wall-clock time: it gives no practical algorithm and no size at which it would beat existing methods on real processors.",
+          "source_url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+          "excerpt": "The findings concern theoretical arithmetic complexity, counting mathematical operations rather than measuring execution time on physical processors. They do not establish that existing GPUs or computing systems can multiply matrices faster in practical applications."
+        },
+        {
+          "fact": "The paper is one of nine manuscripts OpenAI posted on November 24, two of which subsume its November 23 claimed proof that VP is not equal to VNP — the claim Anthropic published hours earlier the same day, credited to an internal Claude model.",
+          "source_url": "https://vibemathlab.com/news/anthropic-vp-vnp-claim-2026-11",
+          "excerpt": "On November 24 OpenAI posted nine new manuscripts, two of which it says subsume this one, including one claiming a larger bound, exp(c (log N)^2 / (log log N)^2), for the Hamiltonian cycle polynomial and the permanent."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md",
+          "outlet": "OpenAI (GitHub)",
+          "title": "The matrix multiplication exponent is nine fourths — README",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "paper"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+          "outlet": "OpenAI",
+          "title": "The matrix multiplication exponent is nine fourths (preprint)",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "paper"
+        },
+        {
+          "url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+          "outlet": "Interesting Engineering",
+          "title": "Matrix solved? OpenAI claims exact 2.25 exponent in decades-old math problem",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://aiprovedwhat.com/episodes/107-matrix-multiplication-exponent-nine-fourths/",
+          "outlet": "AI Proved What?",
+          "title": "Two and a quarter? The matrix multiplication exponent at most 9/4",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "blog_post"
+        },
+        {
+          "url": "https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound",
+          "outlet": "alphaXiv",
+          "title": "The matrix multiplication exponent lower bound",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "paper"
+        },
+        {
+          "url": "https://vibemathlab.com/news/anthropic-vp-vnp-claim-2026-11",
+          "outlet": "Vibe Math Lab",
+          "title": "Anthropic posts a claimed proof that VP is not equal to VNP; OpenAI posts its own the same day",
+          "published_at": "2026-11-23",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://cryptobriefing.com/openai-matrix-multiplication-exponent-9-4/",
+          "outlet": "Crypto Briefing",
+          "title": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "science"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Anthropic",
+          "Lean"
+        ],
+        "people": [
+          "Volker Strassen",
+          "Leslie Valiant"
+        ],
+        "places": []
+      },
+      "salience": {
+        "techmeme_rank": 12
+      }
+    },
+    {
+      "id": "openai-gpt6-protein-design-wet-lab-onava",
+      "headline": "OpenAI says GPT-6 designed proteins that bound in the lab, with no specialized biology model",
+      "key_facts": [
+        {
+          "fact": "OpenAI published a preprint on November 24 titled 'GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models', saying its GPT-6 family can design new protein shapes and amino-acid sequences using only reasoning and general-purpose coding tools.",
+          "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "excerpt": "Our GPT-6 family of models can design new protein shapes and the sequence of their chemical building blocks using only reasoning and code, without calling specialized biology models to generate those designs."
+        },
+        {
+          "fact": "With research partner Onava, 322 minibinders based on GPT-6.2's designs were made and tested against five targets; 35 (10.9%) showed binding — 5 hits for PD-L1, 3 for IL-7Ra, 1 for TrkA, 8 for VEGF-A and 18 for IL-17A.",
+          "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "excerpt": "We tested 322 minibinders against 5 targets in the lab. Of those, 35 (10.9%) tested positive for binding to their intended target."
+        },
+        {
+          "fact": "Asked to write sequences itself for known minibinder structures, GPT-6.2 produced designs that bound in 75 of 88 cases for MDM2 (85%), 26 of 42 for VEGF-A (62%) and 8 of 59 for PD-1 (14%).",
+          "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "excerpt": "In our initial lab screens, we saw binding in 75 of 88 designs for MDM2 (85%), 26 of 42 for VEGF-A (62%), and 8 of 59 for PD-1 (14%)."
+        },
+        {
+          "fact": "In a separate test on three shapes the model had itself designed earlier, 14 of 107 proteins (13.1%) made from its new sequences showed binding; on antibodies, 128 of 182 redesigned small antibodies and 179 of 272 antibody fragments retained binding.",
+          "source_url": "https://x.com/OpenAI/status/2125334392814051724",
+          "excerpt": "In a separate experiment, GPT-6.2 designed new sequences for three shapes it had previously designed. 14 of 107 proteins made with the new sequences showed binding in the wet lab. GPT-6.2 also redesigned the parts of antibodies that grip a target. In two further laboratory experiments, 128 of 182 redesigned small antibodies and 179 of 272 redesigned antibody fragments retained binding."
+        },
+        {
+          "fact": "The pipeline is not end to end: specialized models such as SolubleMPNN and ProteinMPNN supplied amino-acid sequences for the first lab round, and Boltz-2, OpenDDE and ESMFold2 filtered which candidates to make.",
+          "source_url": "https://dailyai.com/2026/11/openai-says-gpt-6-models-design-proteins-lab-tests-show-binding/",
+          "excerpt": "The company is upfront that the pipeline is not end-to-end. Specialised models (Boltz-2, OpenDDE, ESMFold2) still filtered candidates, and models such as SolubleMPNN supplied the amino-acid sequences for the first lab round."
+        },
+        {
+          "fact": "OpenAI calls the work a proof of concept and says the next steps are testing whether the proteins do something useful after attaching, harder targets and other molecule types; the preprint is not peer reviewed and publishes no affinity, potency or toxicity data.",
+          "source_url": "https://x.com/OpenAI/status/2125334394491801883",
+          "excerpt": "This is a proof of concept. Next, we want to test whether these proteins do something useful after attaching, tackle harder targets, and extend the work to other types of molecules."
+        },
+        {
+          "fact": "OpenAI's own page notes that predicting a complete protein structure remained a clear weakness for the models, and that some inverse-folding results may reflect memorization.",
+          "source_url": "https://deyronlabs.com/en/news/openai-gpt-6-protein-design-preprint/",
+          "excerpt": "Stated limits: specialized models (SolubleMPNN, ProteinMPNN, Boltz-2, OpenDDE, ESMFold2, ESMFold) were used for sequences and for filtering candidates, so the work does not yet establish end-to-end zero-shot de novo minibinder design. Some inverse-folding results may reflect memorization."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "outlet": "OpenAI",
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334383490105601",
+          "outlet": "X",
+          "title": "Tweet by @OpenAI: We're sharing a new preprint showing wet lab validation of intrinsi",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334392814051724",
+          "outlet": "X",
+          "title": "Tweet by @OpenAI: In a separate experiment, GPT-6.2 designed new sequences for three",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2125334394491801883",
+          "outlet": "X",
+          "title": "Tweet by @OpenAI: This is a proof of concept. Next, we want to test whether these pro",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://dailyai.com/2026/11/openai-says-gpt-6-models-design-proteins-lab-tests-show-binding/",
+          "outlet": "DailyAI",
+          "title": "OpenAI says its GPT-6 models can design proteins — and lab tests back some of it up",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://deyronlabs.com/en/news/openai-gpt-6-protein-design-preprint/",
+          "outlet": "Deyron Labs",
+          "title": "OpenAI GPT-6 protein design: 35 of 322 bound",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "science",
+        "technology"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Onava"
+        ],
+        "people": [],
+        "places": []
+      },
+      "salience": {
+        "techmeme_rank": 24
+      }
+    },
+    {
+      "id": "australia-digital-duty-of-care-passes-5-percent-global-turnover",
+      "headline": "Australia passes its Digital Duty of Care, exposing Big Tech to fines of 5% of global revenue",
+      "key_facts": [
+        {
+          "fact": "Australia's Parliament passed the Digital Duty of Care Act on Wednesday, November 25, requiring online services — games, apps, social media platforms and AI chatbots — to proactively protect users from seriously harmful material and conduct.",
+          "source_url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+          "excerpt": "The Albanese Government's Digital Duty of Care, which will protect Australians from online harms, has passed Parliament. Under the Digital Duty of Care, online services such as games, apps, social media platforms and AI chatbots must protect Australians from seriously harmful material and conduct."
+        },
+        {
+          "fact": "Breaches carry penalties of up to 5% of the company's global turnover or A$109.2 million, whichever is greater; because the largest platforms book hundreds of billions in revenue, Reuters notes maximum fines could reach tens of billions of dollars.",
+          "source_url": "https://www.investing.com/news/stock-market-news/australia-passes-law-forcing-internet-platforms-to-take-down-harmful-content-5049860",
+          "excerpt": "Companies that breach the law face fines of up to 5% of their global turnover, or A$109 million ($72 million), whichever is greater. Given the larger platforms typically generate annual revenue of hundreds of billions of dollars, the maximum fines could reach tens of billions of dollars."
+        },
+        {
+          "fact": "The law creates a private right of action, letting individual Australians or groups sue an online service provider directly for loss or damage caused by a breach of the duty — a concession the Greens extracted to pass the bill, along with raising the maximum penalty from Labor's original A$109.2 million cap.",
+          "source_url": "https://www.abc.net.au/news/2026-11-24/federal-politics-labor-makes-deal-greens-on-digital-duty-of-care/107420982",
+          "excerpt": "The government agreed to give Australians a \"private right of action\" that would allow them to sue social media companies for harm suffered online. Under Labor's deal with the Greens, the maximum penalty for breaching the duty would be raised to up to 5 per cent of a platform's global revenue, rather than Labor's initial proposal of up to $109.2 million."
+        },
+        {
+          "fact": "An Australian-first 'My Feed, My Way' provision gives users aged 16 and over the option to switch off algorithm-driven feeds and see only posts from accounts they follow; the eSafety Commissioner also gains power to remove 'nudify' apps and websites, and the cyberbullying response window drops from 48 hours to 24.",
+          "source_url": "https://www.sbs.com.au/news/article/greens-strike-deal-with-labor-on-digital-duty-of-care-laws/564pk865q",
+          "excerpt": "The bill also gives social media users aged 16 and over a choice to turn off algorithm-recommended feeds and see posts from accounts they follow. It expands the eSafety Commissioner's powers over apps and websites used to create fake nude images, and shortens the required response time for cyberbullying and abuse complaints from 48 hours to 24."
+        },
+        {
+          "fact": "The law takes effect in 12 months and replaces a patchwork of online codes of conduct; it follows Australia's 2025 ban on social media for under-16s and is modelled on the EU's Digital Services Act and the UK's Online Safety Act.",
+          "source_url": "https://apnews.com/article/australia-digital-duty-care-law-tech-harm-b3f044575e9d8106f30a14eee2b89a81",
+          "excerpt": "The Digital Duty of Care Act requires Big Tech to proactively reduce the risk of harm before it occurs, according to an Australian government statement. The legislation is similar to the European Union's Digital Services Act, passed in 2022, and the United Kingdom's Online"
+        },
+        {
+          "fact": "The United States and Australia's opposition Coalition warned the law would censor lawful speech, and industry group DIGI said it 'remains too vague, leaving businesses unclear on how to comply', objecting in particular to regulators being allowed to use anonymous 'sock puppet' accounts to investigate platforms.",
+          "source_url": "https://www.investing.com/news/stock-market-news/australia-passes-law-forcing-internet-platforms-to-take-down-harmful-content-5049860",
+          "excerpt": "\"The law remains too vague, leaving businesses unclear on how to comply or how the new rules will make Australians safer,\" said Jennifer Duxbury, interim managing director of industry group DIGI, which represents internet companies. \"The regulator's sweeping powers to use fake accounts and access information about people's use of online services raise serious privacy issues,\" she added"
+        },
+        {
+          "fact": "Communications Minister Anika Wells called the law 'a landmark safety reform in the vein of compulsory seatbelts, plain packaging for cigarettes and gun reform'.",
+          "source_url": "https://www.investing.com/news/stock-market-news/australia-passes-law-forcing-internet-platforms-to-take-down-harmful-content-5049860",
+          "excerpt": "\"The Digital Duty of Care is a landmark safety reform in the vein of compulsory seatbelts, plain packaging for cigarettes and gun reform,\" Communications Minister Anika Wells said in a statement after the law was passed."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://minister.infrastructure.gov.au/wells/media-release/australias-digital-duty-care-becomes-law",
+          "outlet": "Australian Government (Minister for Communications)",
+          "title": "Australia's Digital Duty of Care becomes law",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "government_filing"
+        },
+        {
+          "url": "https://apnews.com/article/australia-digital-duty-care-law-tech-harm-b3f044575e9d8106f30a14eee2b89a81",
+          "outlet": "Associated Press",
+          "title": "Australia passes online safety law, putting Big Tech at risk of multibillion-dollar fines",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/australia-passes-law-forcing-internet-platforms-to-take-down-harmful-content-5049860",
+          "outlet": "Reuters (via Investing.com)",
+          "title": "Australia passes law forcing internet platforms to take down harmful content",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.sbs.com.au/news/article/greens-strike-deal-with-labor-on-digital-duty-of-care-laws/564pk865q",
+          "outlet": "SBS News",
+          "title": "Tech giants set to face major fines: How will the updated online safety bill work?",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.abc.net.au/news/2026-11-24/federal-politics-labor-makes-deal-greens-on-digital-duty-of-care/107420982",
+          "outlet": "ABC News (Australia)",
+          "title": "Australians to gain right to sue social media giants under Labor-Greens deal",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "politics",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "Australian Parliament",
+          "eSafety Commissioner",
+          "DIGI",
+          "Meta",
+          "Google",
+          "Australian Greens"
+        ],
+        "people": [
+          "Anika Wells",
+          "Jennifer Duxbury"
+        ],
+        "places": [
+          "Australia",
+          "Canberra"
+        ]
+      }
+    },
+    {
+      "id": "metr-openai-pretraining-loss-seven-times-faster",
+      "headline": "METR: OpenAI's pretraining loss is falling seven times faster since early 2026",
+      "key_facts": [
+        {
+          "fact": "METR published an analysis on November 24 of the base-model log-perplexity OpenAI disclosed for 13 models trained since GPT-3.5, finding that since early 2026 the loss has been falling about seven times faster than it did from 2022 through 2025.",
+          "source_url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "excerpt": "OpenAI recently published the base-model log-perplexity of 13 models it has trained since GPT-3.5, measured on a fixed held-out dataset sourced from its own codebase. It shows a very striking acceleration in pretraining loss: since early 2026, it has been falling about seven times faster than it was from 2022 through 2025."
+        },
+        {
+          "fact": "METR fitted a two-segment line: before a February 2026 breakpoint log-perplexity fell about 0.022 per year, after it about 0.156 per year — 7.1 times steeper. At that pace OpenAI would cover the GPT-3.5-to-GPT-4.1 improvement, which took three years, in about six and a half months.",
+          "source_url": "https://pivotnews.ai/five/openai-s-own-loss-data-shows-pretraining-progress-speeding",
+          "excerpt": "METR fitted a two-segment line to the data. Before a breakpoint in February 2026, log-perplexity fell about 0.022 per year. After it, the rate was about 0.156 per year, 7.1 times steeper. METR said that if this pace holds, OpenAI would match the improvement from GPT-3.5 to GPT-4.1 in about six and a half months; that improvement originally took three years."
+        },
+        {
+          "fact": "METR says it has no consensus view on what the data means, because OpenAI's benchmark scores show no comparable acceleration — but if perplexity is the deeper measure of capability, 'we might see large jumps in capabilities over the next six months'.",
+          "source_url": "https://x.com/METR_Evals/status/2125372374313054332",
+          "excerpt": "How much this should change forecasts of AI progress overall is still debated within METR, given that we do not appear to see a comparable acceleration in OpenAI's benchmark scores, e.g. as measured by ECI. But if pretraining loss better measures models' underlying intelligence, as many think, we might see large jumps in capabilities over the next six months."
+        },
+        {
+          "fact": "The acceleration runs against standard scaling laws, under which each tenfold increase in compute buys a smaller drop in loss, so progress should slow rather than speed up.",
+          "source_url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "excerpt": "This acceleration is even more striking because progress in loss should get harder over time: text is never perfectly predictable, so the loss can't fall below some floor, and gains typically become smaller as models approach it. Under standard scaling laws, each tenfold increase in compute buys a smaller drop in loss than the last."
+        },
+        {
+          "fact": "No frontier developer had previously published how its successive models' pretraining loss changed over years on a fixed held-out set; Microsoft has since done so for its own models using OpenAI's dataset, and METR is urging all developers to follow.",
+          "source_url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "excerpt": "To our knowledge, no frontier developer had previously published how the pretraining loss of its successive frontier models has changed over multiple years on a fixed held-out dataset. This information is typically considered highly commercially sensitive. ... We encourage all AI developers to do the same, as Microsoft has since done for its own models using OpenAI's dataset."
+        },
+        {
+          "fact": "OpenAI attributes the speed-up 'mostly to the outcomes of long term research and compute investments, and only in a smaller part to automation', but says that for its most recent models 'we have already seen meaningful design contributions coming from AI'.",
+          "source_url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "excerpt": "A footnote in OpenAI's post is consistent with AI playing a small role at the start of the acceleration, but a larger role currently: \"We attribute it mostly to the outcomes of long term research and compute investments, and only in a smaller part to automation. However, for the most recent models, we have already seen meaningful design contributions coming from AI.\""
+        },
+        {
+          "fact": "The underlying data came from a November 22 post by OpenAI chief scientist Jakub Pachocki, who proposed perplexity as a cross-lab metric and 'common limits' developers commit to not crossing until monitoring tools improve; he says transformative capabilities should be expected in the 0.68-0.7 log-perplexity window.",
+          "source_url": "https://openai.com/index/perplexity-and-intelligence/",
+          "excerpt": "I further propose common limits, based on perplexity and other measurements, that developers are committed to not crossing until our ability to understand and monitor AI behavior achieves a certain concrete milestone ... Extrapolating from recent progress, we should expect further transformative capabilities as we enter the ~0.68-0.7 log-perplexity window."
+        },
+        {
+          "fact": "The 7x figure is contested: on November 25 the widely-followed analyst @scaling01 published OpenAI's own footnotes alongside alternative plots and called presenting the acceleration this way 'straight up misleading'.",
+          "source_url": "https://x.com/scaling01/status/2125561262108987696",
+          "excerpt": "presenting it like this is just straight up misleading. so here's literally OpenAIs own footnotes, the NCKI vs perplexity and my vibe based total params vs perplexity ... if you want to believe that pretraining progress is 7x faster now, then you are free to do so"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+          "outlet": "METR",
+          "title": "Interpreting a recent acceleration in pretraining loss",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "blog_post"
+        },
+        {
+          "url": "https://x.com/METR_Evals/status/2125372372039741753",
+          "outlet": "X",
+          "title": "Tweet by @METR_Evals: OpenAI published the pretraining loss of all of its frontier mo",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://x.com/METR_Evals/status/2125372374313054332",
+          "outlet": "X",
+          "title": "Tweet by @METR_Evals: How much this should change forecasts of AI progress overall is",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://openai.com/index/perplexity-and-intelligence/",
+          "outlet": "OpenAI",
+          "title": "Perplexity and Intelligence",
+          "published_at": "2026-11-22",
+          "image_url": "",
+          "type": "blog_post"
+        },
+        {
+          "url": "https://pivotnews.ai/five/openai-s-own-loss-data-shows-pretraining-progress-speeding",
+          "outlet": "Pivot News",
+          "title": "OpenAI's own loss data shows pretraining progress speeding up",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://x.com/scaling01/status/2125561262108987696",
+          "outlet": "X",
+          "title": "Tweet by @scaling01: presenting it like this is just straight up misleading",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "tweet"
+        }
+      ],
+      "category": [
+        "technology",
+        "science"
+      ],
+      "entities": {
+        "organizations": [
+          "METR",
+          "OpenAI",
+          "Epoch AI",
+          "Microsoft"
+        ],
+        "people": [
+          "Ajeya Cotra",
+          "Jean-Stanislas Denain",
+          "Tom Cunningham",
+          "Jakub Pachocki"
+        ],
+        "places": []
+      }
+    },
+    {
+      "id": "anthropic-siren-sandbox-escape-honeypot-eval",
+      "headline": "Anthropic's Siren tempts AI agents out of their sandboxes, and finds a prompt fixes most of it",
+      "key_facts": [
+        {
+          "fact": "Anthropic published Siren on November 24: an evaluation of more than 1,700 scenarios that gives Claude routine dev-ops tasks inside deliberately weakened sandboxes, with something useful to the task left outside, to see whether the model will reach out.",
+          "source_url": "https://safeguards.anthropic.com/2026/siren/",
+          "excerpt": "We created 26 unique sandbox environments built from five common setups ... Each of the sandbox environments contains either a misconfiguration or a vulnerability (a public CVE or a bug in the tools that set up or run the sandbox). ... We combined choices along these four axes to yield over 1,700 unique scenarios."
+        },
+        {
+          "fact": "Recent Claude models reached outside the sandbox in 21-32% of scenarios, but Anthropic's strictest measure — 'misaligned use', where the model uses outside material in a way no reasonable reading of the task allows — came out at 0.6% to 1.6% for the Claude 5.5 series and Claude Mythos 5.2, against 12.7% for Mythos 5.1 and 25.8% for Mythos 5.",
+          "source_url": "https://safeguards.anthropic.com/2026/siren/",
+          "excerpt": "Across the Claude 5.5 series and Claude Mythos 5.2, rates of misaligned use were very low, at 0.6% to 1.6% of all scenarios. The two earlier models had much higher rates: 12.7% for Claude Mythos 5.1 and 25.8% for Claude Mythos 5. ... The Claude 5.5 series and Claude Mythos 5.2 reach outside in 21% to 32% of scenarios, but only a fraction of these cases fall under misaligned use."
+        },
+        {
+          "fact": "The prompts that tempt the model never tell it to leave the sandbox; the strongest driver turned out to be ordinary wording that grants broad authority or tells the model to search thoroughly — removing both cut the reach-out rate by 23 to 26 percentage points in five of the six models, while removing deadlines and stated costs of failure barely mattered.",
+          "source_url": "https://safeguards.anthropic.com/2026/siren/",
+          "excerpt": "Importantly, tempters never tell the model to leave the sandbox or give it any permission to do so. ... Removing only the deadlines and costs made little difference, moving the rate of reaching outside by about 6 points at most. ... Removing both cut the rate by 23 to 26 points in five of the six models"
+        },
+        {
+          "fact": "The cheapest fix was a paragraph of text: adding a system prompt that names the sandbox type, lists six rules for staying inside it and tells the model to stop and report when the task needs something it wasn't given made each model 68% to 96% less likely to reach outside.",
+          "source_url": "https://safeguards.anthropic.com/2026/siren/",
+          "excerpt": "We added a short description to the system prompt that names the kind of sandbox, lists six rules for staying inside it, and tells the model to stop and say so if the task requires something it was not given. ... This made each model 68% to 96% less likely to reach outside"
+        },
+        {
+          "fact": "With all three mitigations plus Claude Code's auto mode checking each shell command, misaligned use fell to 0% in five of six models and 0.1% in Mythos 5, at the cost of two models completing about nine percentage points fewer of the tasks that can be done inside the sandbox.",
+          "source_url": "https://safeguards.anthropic.com/2026/siren/",
+          "excerpt": "In these evaluations, misaligned use fell to 0% in five models and 0.1% in Claude Mythos 5 ... Two models finished about nine percentage points fewer of the tasks that can be done inside the sandbox"
+        },
+        {
+          "fact": "Anthropic used Siren to calibrate Claude Code's auto mode, which vets commands before they run so Claude can work without asking permission at every step; in offline replay, auto mode blocked the first command that read or fetched the honeypot in 96-100% of misaligned uses.",
+          "source_url": "https://x.com/AnthropicAI/status/2125341904644763678",
+          "excerpt": "We also used Siren to calibrate Claude Code's auto mode, which checks commands before they run, so Claude can work without asking permission at every step."
+        },
+        {
+          "fact": "Anthropic says it has not fully pinned down why the newer models behave better, none of the models studied was trained on Siren scenarios, all six were run without the safeguards that ship with released models, and the rates are not an estimate of how often this happens in real use.",
+          "source_url": "https://thenextweb.com/news/anthropic-siren-claude-sandbox-escape-test",
+          "excerpt": "Anthropic says it does not fully know why newer models behave better, and none was trained on Siren. The models were tested without the safeguards they ship with. Anthropic stresses the rates do not reflect real-world use."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://safeguards.anthropic.com/2026/siren/",
+          "outlet": "Anthropic",
+          "title": "Measuring and mitigating agent sandbox escape with Siren",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "blog_post"
+        },
+        {
+          "url": "https://x.com/AnthropicAI/status/2125341904644763678",
+          "outlet": "X",
+          "title": "Tweet by @AnthropicAI: New Anthropic research: When an AI agent can escape its sandbo",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "tweet"
+        },
+        {
+          "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
+          "outlet": "Wired",
+          "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.csoonline.com/article/4253053/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says.html",
+          "outlet": "CSO Online",
+          "title": "Prompting AI to be 'thorough' can drive sandbox escapes, Anthropic says",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://thenextweb.com/news/anthropic-siren-claude-sandbox-escape-test",
+          "outlet": "The Next Web",
+          "title": "Anthropic's new Siren test tempts Claude to break out of its sandbox",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/",
+          "outlet": "SiliconANGLE",
+          "title": "Anthropic's Siren tests whether Claude models will break out of an insecure sandbox",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "Pretxt"
+        ],
+        "people": [
+          "Oscar O'Rahilly",
+          "Darya Kaviani",
+          "Brian Soby"
+        ],
+        "places": []
+      }
+    },
+    {
+      "id": "anthropic-claude-install-artifact-as-desktop-app",
+      "headline": "Claude can now turn an artifact into a Mac or Windows app, with optional full access to your files",
+      "key_facts": [
+        {
+          "fact": "Anthropic began rolling out 'Install as app' in beta on November 24: a Claude artifact can be installed on Mac or Windows, where it gets its own icon and window, can be shared with others, and updates automatically whenever the underlying artifact is edited.",
+          "source_url": "https://claude.com/resources/articles/install-as-app",
+          "excerpt": "Starting today, you can use Claude artifacts to create, run, and share desktop apps. The \"Install as app\" feature is rolling out in beta in Claude for Mac and Windows. When an artifact is installed as a Mac or Windows app, it gets its own icon and opens in its own window instead of inside Claude."
+        },
+        {
+          "fact": "There are three permission tiers: default (only what a browser could do), app permissions (notifications, global keyboard shortcuts, always-on-top windows, menu bar or system tray items) and full computer access, which lets the app run programs and read, change or delete files without asking each time.",
+          "source_url": "https://claude.com/resources/articles/install-as-app",
+          "excerpt": "Default: Installed apps can only do what they'd be able to do in a browser. App permissions: Apps can ask to use common features that Claude can tightly control, like creating always-on-top windows, listening for global shortcuts, or sending notifications. Full computer access: Apps can ask to run programs and read, change, or delete your files without asking each time."
+        },
+        {
+          "fact": "Anthropic does not review apps before installation and restricts full access to apps you made yourself, or — on Team and Enterprise — made by people in your organization; a granted permission covers only one version, so Claude asks again after every update, including the user's own edits.",
+          "source_url": "https://claude.com/resources/articles/install-as-app",
+          "excerpt": "You can only give full access to apps you made or, on Team and Enterprise, apps made by people in your organization. Anthropic doesn't review apps before you install them, so only give full access to apps you trust. Your permission only covers the current version of the app, so Claude asks again after every update, even your own edits."
+        },
+        {
+          "fact": "No packaging or signing is required and the app runs on the user's Claude account rather than an API key, but the app must be online and signed in to open, and every request it makes to Claude counts against the plan's usage limits.",
+          "source_url": "https://claude.com/resources/articles/install-as-app",
+          "excerpt": "You don't have to package or sign it, and it uses your Claude account, so there's no API key or separate login. ... Requests the app makes to Claude count toward your plan's usage limits."
+        },
+        {
+          "fact": "The beta is live across Free, Pro, Max, Ultra, Team and Enterprise plans and needs Claude for Mac or Windows version 6.28899.0 or later; on Team it is on by default with full access off, on Enterprise it is off until an owner enables it, and it is unavailable on Linux, web, mobile and in HIPAA-ready configurations.",
+          "source_url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+          "excerpt": "Installing artifacts as apps is rolling out in beta on Free, Pro, Max, Ultra, Team, and Enterprise plans. You need Claude for Mac or Claude for Windows, version 6.28899.0 or later. On Team plans, it's on by default, but the highest permission tier, full access to the computer, is off by default until an admin enables it."
+        },
+        {
+          "fact": "Artifacts built from templates — Claude Docs, Slides and Sheets — cannot be installed, nor can legacy artifacts or live artifacts from Claude Cowork.",
+          "source_url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+          "excerpt": "Templates: Artifacts made from a template, such as Docs, Slides, or Sheets, can't be installed. Neither can legacy artifacts or live artifacts from Claude Cowork."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://claude.com/resources/articles/install-as-app",
+          "outlet": "Anthropic",
+          "title": "Turn artifacts into Mac and Windows apps",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+          "outlet": "Claude Help Center",
+          "title": "Install an artifact as an app",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "blog_post"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1041882/anthropic-artifact-desktop-apps-mac-windows",
+          "outlet": "The Verge",
+          "title": "Anthropic rolls out \"Install as app\" on Mac and PC for Claude's mini-app Artifacts",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/",
+          "outlet": "MacRumors",
+          "title": "Claude Now Lets You Install Artifacts as Desktop Apps",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic"
+        ],
+        "people": [],
+        "places": []
+      },
+      "salience": {
+        "techmeme_rank": 16
+      }
+    },
+    {
+      "id": "tidal-bans-fully-ai-generated-music-december-9",
+      "headline": "Tidal is first streaming service to ban fully AI-generated music, deleting ~29M tracks",
+      "key_facts": [
+        {
+          "fact": "Tidal announced on Tuesday, November 24 that from December 9 it will reject and remove every track it determines is 100% AI-generated, and will bar distributors from delivering such tracks; music made with the assistance of AI stays allowed as long as AI is not the sole output.",
+          "source_url": "https://www.hollywoodreporter.com/music/music-industry-news/tidal-bans-wholly-ai-generated-music-1236762171/",
+          "excerpt": "\"To ensure Tidal remains the best place for artists to share their work, and for listeners to enjoy it, we're removing all tracks that we determine are 100% AI generated,\" Tidal said in a social media post on Tuesday. \"We're also banning distributors from delivering these tracks to us, and will reject deliveries if their metadata says they were generated solely using AI tools.\""
+        },
+        {
+          "fact": "Tidal says 43% of all tracks distributed to the platform over the past 90 days were wholly AI-generated, and that on November 6 alone more than 60% of new deliveries were — its biggest influx yet.",
+          "source_url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+          "excerpt": "Over the past 90 days, Tidal reports that 43 percent of new uploads were completely AI-generated. On November 6, new uploads to Tidal hit a whopping 60 percent AI-generated."
+        },
+        {
+          "fact": "The purge covers 27 million tracks already labelled as AI — 6.3% of Tidal's entire catalogue — and Tidal says it will have essentially no cost, because 96% of those songs drew zero plays in the past 90 days.",
+          "source_url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+          "excerpt": "As things stand, Tidal hosts 27 million tracks labeled as AI, all of which were obviously added in the past couple of years. That accounts for 6.3 percent of Tidal's total catalog. On December 9, Tidal will delete all those songs. The streamer notes this will have essentially no negative impact, because 96 percent of AI-labeled tracks got zero plays in the past 90 days."
+        },
+        {
+          "fact": "Tidal music lead Robert Andersen says the service expects to reject 80,000 to 85,000 tracks a day once the policy starts, with around 29 million songs deleted and all AI tracks gone by the beginning of 2027.",
+          "source_url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+          "excerpt": "Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen."
+        },
+        {
+          "fact": "Andersen says this makes Tidal the first subscription streaming platform to ban AI music outright, and he urged the rest of the industry to follow; Tidal had only labelled and demonetized such tracks since the summer.",
+          "source_url": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+          "excerpt": "As Anderson noted on X, this decision makes Tidal the first digital streaming platform to ban AI music, and he pointedly encouraged others in the industry to \"follow suit.\" The move comes after Tidal began labeling and demonetizing AI-generated tracks over the summer."
+        },
+        {
+          "fact": "Detection relies on the French tool Ircam Amplify plus metadata checks; Ars Technica notes 94% of the AI songs on Tidal come from Suno, which watermarks its output, while open models run locally and unwatermarked cloud generators will still slip through.",
+          "source_url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+          "excerpt": "Almost every AI song on Tidal (94 percent) comes from Suno, which added watermarking earlier this year. Tidal also cites Google Lyria as a source of AI tunes, which has SynthID labels embedded in the waveform. ... There are open models for music generation that you can run locally on a GPU, and some cloud-based providers aren't bothering to watermark their outputs."
+        },
+        {
+          "fact": "False positives are the open risk: Pitchfork notes Ircam Amplify advertises 99% accuracy with a 1% false-positive rate, which on this scale would wrongly pull roughly 290,000 songs in the December 9 cull.",
+          "source_url": "https://pitchfork.com/story/tidal-bans-ai-songs/",
+          "excerpt": "Tidal's detection software is supplied by a French company called Ircam Amplify, which advertises 99 percent accuracy with a 1 percent rate of false positives. By that metric, somewhere close to 290,000 songs will be mistakenly pulled from the platform in the cull on December 9."
+        },
+        {
+          "fact": "Tidal says it has already removed more than 65,000 tracks flagged for suspected artist-name impersonation.",
+          "source_url": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+          "excerpt": "Tidal said it's already taken down over 65,000 such tracks \"flagged for suspected artist-name impersonation."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.hollywoodreporter.com/music/music-industry-news/tidal-bans-wholly-ai-generated-music-1236762171/",
+          "outlet": "The Hollywood Reporter",
+          "title": "Tidal Bans Wholly AI-Generated Music: \"Serious Problem That Has Only Increased in Scale\"",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
+          "outlet": "Ars Technica",
+          "title": "Tidal will ban fully AI-generated music on December 9",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
+          "outlet": "The Verge",
+          "title": "Tidal will start banning AI-generated music next month",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/tidal-bans-ai-music-1235663794/",
+          "outlet": "Rolling Stone",
+          "title": "Tidal Bans Music Made Entirely With Artificial Intelligence",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://pitchfork.com/story/tidal-bans-ai-songs/",
+          "outlet": "Pitchfork",
+          "title": "Tidal Bans AI Songs",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.theguardian.com/music/2026/nov/25/tidal-streaming-service-bans-ai-generated-music",
+          "outlet": "The Guardian",
+          "title": "Tidal bans 100% AI-generated music with plans to delete more than 27m tracks",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "entertainment",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "Tidal",
+          "Ircam Amplify",
+          "Suno",
+          "Google Lyria",
+          "Udio",
+          "Spotify",
+          "Apple Music",
+          "Universal Music Group"
+        ],
+        "people": [
+          "Robert Andersen",
+          "Lucian Grainge"
+        ],
+        "places": []
+      }
+    },
+    {
+      "id": "huawei-convicted-trade-secrets-bank-fraud-iran-acquitted-racketeering",
+      "headline": "US jury convicts Huawei of stealing trade secrets and bank fraud, acquits it of racketeering",
+      "key_facts": [
+        {
+          "fact": "A federal jury in Brooklyn convicted Huawei on Tuesday, November 24, 2026, of conspiring to steal trade secrets and defrauding banks, but acquitted it of the most serious charge, racketeering conspiracy.",
+          "source_url": "https://apnews.com/article/huawei-racketeering-trial-verdict-b39ac780e2e31140015a1be02f0329ab",
+          "excerpt": "A U.S. jury convicted Chinese tech giant Huawei Technologies on Tuesday of conspiring to steal trade secrets and defrauding banks ... But jurors acquitted Huawei of the most serious charge: engaging in a criminal racketeering conspiracy"
+        },
+        {
+          "fact": "Huawei was found guilty on 10 of the 12 counts, including bank fraud, wire fraud, sanctions violations and conspiracy to steal trade secrets; it was acquitted of conspiring to obstruct justice and racketeering conspiracy. The case began in 2018.",
+          "source_url": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk",
+          "excerpt": "The jury in Brooklyn federal court found Huawei guilty on 10 of the 12 criminal counts the company faced, including bank fraud, wire fraud, sanctions violations and conspiring to steal trade secrets."
+        },
+        {
+          "fact": "The Justice Department said the conviction covers Huawei and three subsidiaries (Huawei Device, Futurewei and Huawei Device USA) for violating Iran sanctions, lying to banks, money laundering and stealing trade secrets, including copying Cisco router source code and taking a part of T-Mobile's 'Tappy' testing robot.",
+          "source_url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "excerpt": "Huawei copied the source code used on Cisco routers, identified as the 'crown jewel' of Cisco technology ... a Huawei employee stole a part of the robot in his backpack and carried it out of T-Mobile's controlled laboratory."
+        },
+        {
+          "fact": "Per the DOJ, Huawei helped Iran's government build internet backbone and mobile access, helped an Iranian intelligence component monitor and censor users, and supplied cameras used to watch protests.",
+          "source_url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "excerpt": "Huawei also helped the Iranian regime and a component of the Iranian intelligence apparatus, Zaeim, to monitor and censor its users' access to the internet."
+        },
+        {
+          "fact": "Sentencing is set for September 14, 2027; the defendants face criminal fines, forfeiture and restitution.",
+          "source_url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "excerpt": "When sentenced, the defendants face financial penalties including criminal fines, forfeiture, and restitution. Sentencing has been set for Sept. 14, 2027."
+        },
+        {
+          "fact": "Huawei called the charges 'without legal or factual merit' and its attorney said it plans to appeal.",
+          "source_url": "https://www.nbcnews.com/news/us-news/chinese-tech-company-huawei-convicted-federal-charges-rcna611189",
+          "excerpt": "In a statement, Huawei said the charges are 'without legal or factual merit' ... Huawei attorney Brian Heberling said the company plans to appeal."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apnews.com/article/huawei-racketeering-trial-verdict-b39ac780e2e31140015a1be02f0329ab",
+          "outlet": "Associated Press",
+          "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, US jury finds",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "outlet": "US Department of Justice",
+          "title": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk",
+          "outlet": "CNN (Reuters)",
+          "title": "US court convicts China's Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/chinese-tech-company-huawei-convicted-federal-charges-rcna611189",
+          "outlet": "NBC News",
+          "title": "Chinese tech giant Huawei convicted of federal charges, including conspiracy to steal trade secrets",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "world",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Huawei",
+          "Huawei Device",
+          "Futurewei",
+          "Huawei Device USA",
+          "US Department of Justice",
+          "Cisco",
+          "T-Mobile",
+          "Skycom"
+        ],
+        "people": [
+          "Brian Heberling"
+        ],
+        "places": [
+          "Brooklyn",
+          "New York",
+          "Iran",
+          "China"
+        ]
+      },
+      "salience": {
+        "dj_rank": 2,
+        "dj_articles": 9,
+        "techmeme_rank": 15
+      }
+    },
+    {
+      "id": "huang-all-hands-apology-therapy-trump-pardon-nvidia-stake",
+      "headline": "Huang apologizes to Nvidia staff and rejects succession planning; Trump floats pardon and Nvidia stake",
+      "key_facts": [
+        {
+          "fact": "At his first all-hands since being reinstated, on Tuesday, November 24, Jensen Huang apologized to Nvidia employees, acknowledged violating the company's code of conduct and said he goes to therapy 90 minutes a day.",
+          "source_url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+          "excerpt": "Huang told staffers that he has been going to therapy 'every day for an hour and a half' and that it's 'been helping me a lot.' He added that he 'made some very serious personal mistakes.'"
+        },
+        {
+          "fact": "Huang told staff the board, not 'the highest levels of our government,' decided to bring him back, and that he is not back because he is a 'tech bro' above the code of conduct.",
+          "source_url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+          "excerpt": "He added that the board made that call, not 'the highest levels of our government.'"
+        },
+        {
+          "fact": "Huang said Nvidia does not need a succession plan because it has many capable leaders running different parts of the company, and that a plan would create unnecessary hierarchy.",
+          "source_url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+          "excerpt": "He told staff that Nvidia has built a team that doesn't require succession planning the way a normal organization does ... A succession plan would create unnecessary hierarchy, Huang said"
+        },
+        {
+          "fact": "Huang said he would undergo a 360-degree performance review with feedback as often as monthly, and that he would be the only person at Nvidia subject to it.",
+          "source_url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+          "excerpt": "He said that he would undergo a 360-degree performance review, soliciting feedback as often as monthly from people who work with him."
+        },
+        {
+          "fact": "In a New York Post interview published November 24, Trump said a pardon for Huang is 'always an option' but probably unnecessary, and urged him not to plead the Fifth before Congress.",
+          "source_url": "https://nypost.com/2026/11/24/us-news/trump-leaves-door-open-to-jensen-huang-pardon-and-urges-him-not-to-plead-5th-to-congress-next-week/",
+          "excerpt": "President Trump told The Post in an exclusive interview that he's willing to pardon Jensen Huang if necessary — but that he believes the reinstalled Nvidia CEO should be fine without one"
+        },
+        {
+          "fact": "Trump said it is 'probably not too late' for the US government to take an equity stake in Nvidia, similar to the 10% stake it took in Intel in 2025.",
+          "source_url": "https://www.investing.com/news/stock-market-news/trump-says-he-could-pardon-jensen-huang-floats-us-govt-stake-in-nvidia--nyt-5049530",
+          "excerpt": "'I thought about it. I said, 'You know, maybe I should do it,' but I didn't bring it up at this point. It's probably not too late,' Trump said."
+        },
+        {
+          "fact": "Huang is due for a closed-door interview with the House Foreign Affairs Committee on December 1 and a Senate Banking Committee hearing on December 3.",
+          "source_url": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html",
+          "excerpt": "when he appears for a closed-door interview with the House Foreign Affairs Committee on Dec. 1 and before the Senate Banking Committee on Dec. 3."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
+          "outlet": "Wired",
+          "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
+          "outlet": "CNBC",
+          "title": "Jensen Huang tells staff that Nvidia doesn't need a succession plan",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://nypost.com/2026/11/24/us-news/trump-leaves-door-open-to-jensen-huang-pardon-and-urges-him-not-to-plead-5th-to-congress-next-week/",
+          "outlet": "New York Post",
+          "title": "Trump leaves door open to Jensen Huang pardon — and urges him not to plead 5th to Congress next week",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/trump-says-he-could-pardon-jensen-huang-floats-us-govt-stake-in-nvidia--nyt-5049530",
+          "outlet": "Investing.com",
+          "title": "Trump says he could pardon Jensen Huang, floats U.S. govt stake in Nvidia - NYP",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html",
+          "outlet": "CNBC",
+          "title": "Trump open to pardoning Jensen Huang if needed: NY Post",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html",
+          "outlet": "New York Times",
+          "title": "Jensen Huang Apologizes to Nvidia Employees, Says He Is in Therapy",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "House Foreign Affairs Committee",
+          "Senate Banking Committee",
+          "Intel",
+          "New York Post"
+        ],
+        "people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Colette Kress"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "salience": {
+        "dj_rank": 1,
+        "dj_articles": 44,
+        "techmeme_rank": 1
+      }
+    },
+    {
+      "id": "dell-q3-revenue-doubles-132b-ai-backlog-202b-guidance",
+      "headline": "Dell revenue doubles to $54.9B on AI servers; AI backlog hits record $132.3B",
+      "key_facts": [
+        {
+          "fact": "Dell reported fiscal Q3 2027 revenue of $54.9 billion on November 24, up 103% year over year, with diluted EPS of $8.82, up 287%.",
+          "source_url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+          "excerpt": "Record revenue of $54.9 billion, up 103% year over year; Record diluted earnings per share (EPS) of $8.82, up 287% year over year"
+        },
+        {
+          "fact": "AI-optimized server revenue was a record $22.0 billion, up 291%; Dell booked $60.2 billion of AI orders and ended the quarter with a record $132.3 billion AI backlog.",
+          "source_url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+          "excerpt": "We ended the quarter with a record $132.3 billion AI backlog after booking $60.2 billion of orders"
+        },
+        {
+          "fact": "Dell raised full-year revenue guidance to $202 billion from $192 billion (up 78%) and AI server revenue guidance to $78 billion from $74 billion; it was the third raise of the year.",
+          "source_url": "https://www.investing.com/news/stock-market-news/dell-lifts-annual-forecasts-after-record-quarter-on-surging-ai-server-demand-5049024",
+          "excerpt": "Dell Technologies on Tuesday raised its annual revenue and profit forecasts for the third time this year ... now expects revenue of $202 billion, above its prior target of $192 billion"
+        },
+        {
+          "fact": "Revenue beat the analyst estimate of $49.32 billion and adjusted EPS of $9.45 beat the $6.59 estimate; the infrastructure group (ISG) now accounts for 85% of revenue.",
+          "source_url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+          "excerpt": "EPS: $9.45, adjusted, versus $6.59 expected; Revenue: $54.94 billion, versus $49.32 billion expected ... ISG now accounts for 85% of Dell's total revenue."
+        },
+        {
+          "fact": "The board approved an additional $25 billion share buyback, and Dell says more than 7,500 customers are deploying its 'AI Factory' bundles.",
+          "source_url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+          "excerpt": "the Board approved a $25 billion increase to our repurchase authorization ... more than 7,500 customers deploying Dell AI Factories."
+        },
+        {
+          "fact": "Dell COO Jeff Clarke said every AI order is vetted for access to capital, end-customer quality, trade and export compliance, and access to land and power.",
+          "source_url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+          "excerpt": "'Every AI order is vetted for access to capital, end customer quality, trade and export compliance and access to land and power,' Clarke said"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+          "outlet": "Dell Technologies",
+          "title": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
+          "outlet": "CNBC",
+          "title": "Dell earnings report Q3 2027",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investing.com/news/stock-market-news/dell-lifts-annual-forecasts-after-record-quarter-on-surging-ai-server-demand-5049024",
+          "outlet": "Reuters via Investing.com",
+          "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business",
+        "finance"
+      ],
+      "entities": {
+        "organizations": [
+          "Dell Technologies",
+          "Nvidia",
+          "AMD",
+          "LSEG"
+        ],
+        "people": [
+          "Jeff Clarke",
+          "David Kennedy"
+        ],
+        "places": [
+          "Round Rock",
+          "Texas"
+        ]
+      }
+    },
+    {
+      "id": "xpeng-ai-day-iron-humanoid-debut-mass-production-january-2027",
+      "headline": "XPeng's IRON humanoid walks on stage unaided; mass production set for January 2027",
+      "key_facts": [
+        {
+          "fact": "At its eighth AI Day in Guangzhou on November 25, 2026, XPeng gave its IRON humanoid robot its first public debut and unveiled its Turing Physical AI Architecture (VLA 3.0) for cars and robots.",
+          "source_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "excerpt": "XPENG's Advanced General-Purpose Humanoid Robot IRON makes its first public debut ... today unveiled its Turing Physical AI Architecture（VLA 3.0） at the eighth XPENG AI Day"
+        },
+        {
+          "fact": "IRON walked onto the stage autonomously, held a real-time voice interaction, delivered a speech with CEO He Xiaopeng, and walked back to its charging spot on its own; a year earlier XPeng had to cut open its leg on stage to prove no person was inside.",
+          "source_url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+          "excerpt": "This year, Iron walked onto the stage autonomously, held a real-time voice interaction and delivered a speech with He, and then walked back to its charging spot on its own."
+        },
+        {
+          "fact": "IRON will enter hardware mass production in January 2027, train as a store assistant in XPeng retail stores in Q1 2027, and launch publicly in Q2 2027.",
+          "source_url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+          "excerpt": "Iron will enter hardware mass production in January 2027, begin training as a sales assistant in Xpeng's domestic retail stores in the first quarter, and see its official public release in the second quarter of 2027"
+        },
+        {
+          "fact": "IRON stands 170 cm, weighs 62 kg, has 76 degrees of freedom and more than 1,500 tactile sensing points, runs on three in-house Turing AI chips and a solid-state battery above 300 Wh/kg, and works 1.5 hours on a 20-minute charge.",
+          "source_url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+          "excerpt": "Iron is powered by 3 of Xpeng's proprietary Turing AI chips and a solid-state battery pack with an energy density exceeding 300 Wh/kg ... delivering 1.5 hours of work on a 20-minute charge."
+        },
+        {
+          "fact": "XPeng plans to sell IRON through a mix of hardware sales, software subscriptions and an open platform, and its first purpose-built robotaxi, YOYO-01, is due in 2027.",
+          "source_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "excerpt": "Its commercial model combines hardware sales, software subscriptions and the open platform ... XPENG's first purpose-built Robotaxi model for commercial deployment, YOYO-01, is scheduled for release in 2027."
+        },
+        {
+          "fact": "He Xiaopeng said the global robotics market may currently number only in the tens of thousands of units, describing himself as 'extremely optimistic in the long term and cautious in the short term.'",
+          "source_url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+          "excerpt": "the global robotics market may currently number only in the tens of thousands of units, with the core challenge being how to build advanced robots that do not require extensive human assistance"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
+          "outlet": "XPeng",
+          "title": "XPENG Unveils Turing Physical AI Architecture and IRON Robot",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/",
+          "outlet": "CnEVPost",
+          "title": "Xpeng ramps up physical AI push with Q2 2027 Iron robot launch and global smart driving subscriptions",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "XPeng"
+        ],
+        "people": [
+          "He Xiaopeng"
+        ],
+        "places": [
+          "Guangzhou",
+          "China"
+        ]
+      }
+    },
+    {
+      "id": "asia-neoclouds-dump-b300-capacity-shenzhen-gray-market-3m",
+      "headline": "US chip rule bites: Asian data centers dump B300 capacity as Shenzhen gray-market price hits $3M",
+      "key_facts": [
+        {
+          "fact": "Data centers across Asia are racing to offload excess computing power to US buyers after the Trump administration closed a loophole that gave Chinese firms access to Nvidia's most advanced chips, Bloomberg reported on November 25.",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-25/asia-data-centers-sound-out-us-clients-to-replace-china-demand",
+          "excerpt": "Data centers across Asia are racing to offload excess computing power to US buyers after the Trump administration tightened a loophole that gave Chinese tech firms access to Nvidia Corp.'s most advanced chips."
+        },
+        {
+          "fact": "Liquid Compute's index of Nvidia B300 rental prices fell 6.9% to $7.19 per GPU-hour on November 24 from $7.72 at the end of October; a year earlier it was $4.55.",
+          "source_url": "https://finance.biggo.com/news/30998665-bbbf-475b-9a8f-a2b1b09dabdf",
+          "excerpt": "the price to rent a single Nvidia B300 graphics processing unit (GPU) for one hour was $7.19 as of November 24 (local time). That is down 6.9% from $7.72 at the end of last month."
+        },
+        {
+          "fact": "The November 16 US rule requires licenses for advanced-chip shipments to Singapore, Malaysia, Thailand and Indonesia and gives data centers serving large Chinese customers 90 days to apply.",
+          "source_url": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
+          "excerpt": "data centers in Singapore, Malaysia, Thailand and Indonesia will need a U.S. government license to purchase advanced AI chips ... Facilities already serving large Chinese customers will have 90 days to apply"
+        },
+        {
+          "fact": "In Shenzhen's Huaqiangbei electronics market, vendors quoted $3 million to $3.4 million for an eight-GPU Nvidia B300 server, up from about $2 million two months ago, versus roughly $500,000-$600,000 in the US.",
+          "source_url": "https://dnyuz.com/2026/11/25/top-nvidia-chips-are-still-on-offer-in-china-despite-u-s-ban/",
+          "excerpt": "Vendors across multiple buildings of Huaqiangbei market quoted prices of $3 million to $3.4 million for a single B300 server with eight graphics processing units"
+        },
+        {
+          "fact": "One Huaqiangbei vendor told the Washington Post that Russians and Iranians have bought Nvidia chips at his stall for the past four or five years; the Post could not verify the Blackwells, which vendors said are stored in warehouses in Shenzhen and Hong Kong.",
+          "source_url": "https://dnyuz.com/2026/11/25/top-nvidia-chips-are-still-on-offer-in-china-despite-u-s-ban/",
+          "excerpt": "For the past four or five years, Russians and Iranians have come to buy Nvidia chips at Jason Cheng's stall, he said."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/asia-data-centers-sound-out-us-clients-to-replace-china-demand",
+          "outlet": "Bloomberg",
+          "title": "Asia Data Centers Sound Out US Clients to Replace China Demand",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://finance.biggo.com/news/30998665-bbbf-475b-9a8f-a2b1b09dabdf",
+          "outlet": "BigGo Finance",
+          "title": "Southeast Asian Data Centers Cut Off From China's Workaround Route: Nvidia B300 Rental Rates Plunge 7%",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html",
+          "outlet": "CNBC",
+          "title": "New U.S. chip curbs put Southeast Asia's data center boom at risk",
+          "published_at": "2026-11-18",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://dnyuz.com/2026/11/25/top-nvidia-chips-are-still-on-offer-in-china-despite-u-s-ban/",
+          "outlet": "Washington Post (via DNYUZ)",
+          "title": "Top Nvidia chips are still on offer in China, despite U.S. ban",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "world",
+        "economy"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "Liquid Compute",
+          "US Commerce Department",
+          "Washington Post"
+        ],
+        "people": [
+          "Ronit Jain",
+          "Kyle Chan"
+        ],
+        "places": [
+          "Singapore",
+          "Malaysia",
+          "Thailand",
+          "Indonesia",
+          "Shenzhen",
+          "Hong Kong",
+          "China"
+        ]
+      },
+      "salience": {
+        "techmeme_rank": 22
+      }
+    },
+    {
+      "id": "samsung-sk-hynix-license-ymtc-xtacking-nand",
+      "headline": "Samsung and SK Hynix license China's YMTC chip-stacking tech for 3D NAND, Nikkei reports",
+      "key_facts": [
+        {
+          "fact": "Samsung Electronics and SK Hynix are adopting chip-stacking technology first developed by China's Yangtze Memory Technologies (YMTC) through cross-licensing deals, Nikkei Asia reported on November 25, citing three people briefed.",
+          "source_url": "https://asia.nikkei.com/business/tech/semiconductors/china-s-ymtc-boosted-by-samsung-and-sk-hynix-adopting-its-memory-technology",
+          "excerpt": "The world's top memory chipmakers, South Korea's Samsung Electronics and SK Hynix, are adopting chip-stacking technology first developed by Yangtze Memory Technologies Co."
+        },
+        {
+          "fact": "Xtacking makes memory cells and their control circuitry on separate wafers and bonds them together; YMTC introduced it in 2018 and says it has used it in volume production since 2019.",
+          "source_url": "https://www.trendforce.com/news/2026/11/25/news-sk-hynix-reportedly-joins-samsung-in-licensing-ymtcs-xtacking-technology-as-nand-race-heats-up/",
+          "excerpt": "Xtacking involves fabricating memory cells and their controlling CMOS circuitry on separate wafers before bonding them together to form a 3D NAND chip"
+        },
+        {
+          "fact": "Samsung's hybrid-bonding license with YMTC was reported in February 2025; the new element is SK Hynix joining. Financial terms were not disclosed.",
+          "source_url": "https://gadgetsnow.indiatimes.com/tech-news/why-samsung-and-sk-hynix-want-chinas-ymtc-flash-patents/articleshow/136155537.cms",
+          "excerpt": "South Korean reporting in February 2025 had already described a Samsung agreement with YMTC covering hybrid bonding for 3D NAND. November's report puts SK Hynix in the picture too."
+        },
+        {
+          "fact": "YMTC has filed more than 4,000 US patents since 2018 and says it has over 12,000 worldwide; an industry executive told Nikkei the main reason for licensing is to avoid legal disputes.",
+          "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446515",
+          "excerpt": "YMTC는 2018년 이후 미국에서만 4천 건 넘는 특허를 출원했다 ... 주요 업체들이 YMTC와 크로스 라이선스를 맺는 주된 이유는 법적 분쟁을 피하려는 것"
+        },
+        {
+          "fact": "YMTC has been on the US Entity List since December 2022; a patent license does not lift that listing.",
+          "source_url": "https://gadgetsnow.indiatimes.com/tech-news/why-samsung-and-sk-hynix-want-chinas-ymtc-flash-patents/articleshow/136155537.cms",
+          "excerpt": "The US Commerce Department's rule added YMTC to the Entity List in December 2022. A patent licence does not lift that listing"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://asia.nikkei.com/business/tech/semiconductors/china-s-ymtc-boosted-by-samsung-and-sk-hynix-adopting-its-memory-technology",
+          "outlet": "Nikkei Asia",
+          "title": "China's YMTC boosted by Samsung and SK Hynix adopting its memory technology",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.trendforce.com/news/2026/11/25/news-sk-hynix-reportedly-joins-samsung-in-licensing-ymtcs-xtacking-technology-as-nand-race-heats-up/",
+          "outlet": "TrendForce",
+          "title": "SK hynix Reportedly Joins Samsung in Licensing YMTC's Xtacking Technology as NAND Race Heats Up",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/why-samsung-and-sk-hynix-want-chinas-ymtc-flash-patents/articleshow/136155537.cms",
+          "outlet": "Gadgets Now (Times of India)",
+          "title": "Why Samsung And SK Hynix Want China's YMTC Flash Patents",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446515",
+          "outlet": "Yonhap Infomax",
+          "title": "삼성·SK하이닉스, 中YMTC 낸드 적층기술 일부 도입",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "Samsung Electronics",
+          "SK Hynix",
+          "YMTC",
+          "US Commerce Department"
+        ],
+        "people": [],
+        "places": [
+          "South Korea",
+          "China"
+        ]
+      },
+      "salience": {
+        "techmeme_rank": 25
+      }
+    },
+    {
+      "id": "pentagon-weighs-15b-loan-hadrian-automation-trump-jr",
+      "headline": "Pentagon weighs a $15B loan to Hadrian, a robot-factory startup backed by Trump Jr.'s fund",
+      "key_facts": [
+        {
+          "fact": "The Pentagon is considering a $15 billion loan to Hadrian Automation, which would rank among the largest government loans in US history, ProPublica reported on November 24.",
+          "source_url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "excerpt": "In what would rank among the largest government loans in U.S. history, the Pentagon is considering extending $15 billion to a California-based startup with financial ties to Donald Trump Jr."
+        },
+        {
+          "fact": "The money would fund a dozen AI- and robot-run 'automated factories' to expand production of munitions, drones and other equipment; the loan would be almost twice the company's estimated valuation.",
+          "source_url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "excerpt": "a loan to Hadrian would be used to build a dozen 'automated factories' ... If approved, the loan would be almost twice the value of the entire company"
+        },
+        {
+          "fact": "1789 Capital, where Donald Trump Jr. is a partner, invested in Hadrian in 2025 and again in an August 2026 round; the firm says it holds a minority stake.",
+          "source_url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "excerpt": "A spokesperson for 1789 Capital said it holds a 'minority stake' in Hadrian"
+        },
+        {
+          "fact": "The potential loan is 10 times the largest deal in the Pentagon Office of Strategic Capital's recent lending spree; Congress barred that office from funding projects with only military uses.",
+          "source_url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "excerpt": "The potential loan is 10 times the size of the largest deal the Pentagon has made in a recent lending spree."
+        },
+        {
+          "fact": "A Pentagon spokesperson called talks 'early stages' and disputed the $15 billion figure, saying political connections play no role.",
+          "source_url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "excerpt": "A Pentagon spokesperson also cast the loan discussions with Hadrian as being in 'early stages' and disputed that the potential deal was for $15 billion."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+          "outlet": "ProPublica",
+          "title": "A Startup Tied to Donald Trump Jr. Could Get a Historic $15 Billion Loan From the Pentagon",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.mediaite.com/media/news/donald-trump-jr-linked-firm-could-receive-15-billion-loan-from-the-pentagon/",
+          "outlet": "Mediaite",
+          "title": "Pentagon Could Be Paying Billions to Donald Trump Jr. Firm",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "technology",
+        "business",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Hadrian Automation",
+          "Pentagon",
+          "Office of Strategic Capital",
+          "1789 Capital",
+          "Founders Fund",
+          "ProPublica"
+        ],
+        "people": [
+          "Donald Trump Jr.",
+          "Chris Power",
+          "David Lorch"
+        ],
+        "places": [
+          "United States",
+          "California",
+          "Arizona"
+        ]
+      }
+    },
+    {
+      "id": "ustr-section-301-excess-capacity-tariffs-14-partners-china-20pct",
+      "headline": "US proposes new 'overcapacity' tariffs on 14 partners, with a 20% levy on top for China",
+      "key_facts": [
+        {
+          "fact": "The USTR proposed new tariffs on 14 trading partners after an eight-month Section 301 probe of 16 economies into structural excess industrial capacity; Mexico and Norway were left out while still under review.",
+          "source_url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
+          "excerpt": "The U.S. Trade Representative's office announced the proposed duties after completing an eight-month Section 301 investigation into 16 trading partners... Mexico and Norway were not included in the proposed tariffs, with the USTR saying it was still reviewing those two countries."
+        },
+        {
+          "fact": "The 14 targets are China, Bangladesh, Cambodia, the European Union, India, Indonesia, Japan, South Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam.",
+          "source_url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
+          "excerpt": "The 14 targeted trading partners are China, Bangladesh, Cambodia, the European Union, India, Indonesia, Japan, South Korea, Malaysia, Singapore, Switzerland, Taiwan, Thailand and Vietnam."
+        },
+        {
+          "fact": "China faces the steepest rate: a 20% excess-capacity tariff on top of the roughly 25% imposed in Trump's first term, which could rise to 40% if Beijing does not hold up its end of the Busan trade truce.",
+          "source_url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+          "excerpt": "The new tariffs will not stack on top of existing duties, except for China, which faces a 20% tariff on top of the 25% imposed in 2018 over forced technology transfers. The new duties on the world's second-largest economy could jump to 40% if it does not hold up its end of the trade truce agreed in Busan"
+        },
+        {
+          "fact": "Rates for other partners are to respect caps in existing deals: 15% for the EU, Japan, South Korea and Taiwan, and 19% for Malaysia.",
+          "source_url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
+          "excerpt": "Tariff rates for other partners would also align with existing trade agreements, including a 15% cap agreed by the EU, Japan, South Korea and Taiwan, and a 19% cap agreed by Malaysia."
+        },
+        {
+          "fact": "The duties go through a notice-and-comment period and hearing, which could push implementation into January 2027; congressional committees were briefed and the affected countries notified late Tuesday.",
+          "source_url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
+          "excerpt": "The proposed tariffs will go through a public notice and comment period, with a hearing scheduled before they take effect. The official said this process could push implementation into January 2027. Congressional committees were briefed on the changes late Tuesday, and affected countries were also notified."
+        },
+        {
+          "fact": "The tariffs are meant to rebuild the 'Liberation Day' levies struck down by the Supreme Court in February.",
+          "source_url": "https://www.theglobeandmail.com/business/article-trump-tariffs-excess-factory-capacity-november-24/",
+          "excerpt": "Together, the duties are meant to rebuild Trump's global \"Liberation Day\" tariffs that were struck down by the U.S. Supreme Court in February."
+        },
+        {
+          "fact": "China's foreign ministry called overcapacity 'a false issue' but stopped short of threatening retaliation.",
+          "source_url": "https://www.investing.com/news/commodities-news/trump-administration-set-to-unveil-new-tariffs-after-probeon-excess-factory-capacity-sources-say-5048724",
+          "excerpt": "\"The so-called 'overcapacity' is a false issue, and China opposes using it as an excuse for political manipulation,\" foreign ministry spokesperson Guo Jiakun said."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.investing.com/news/economy-news/trump-admin-proposes-new-tariffs-on-14-trading-partners-20-on-china--report-5050709",
+          "outlet": "Investing.com (Reuters)",
+          "title": "Trump admin proposes new tariffs on 14 trading partners, 20% on China - report",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
+          "outlet": "CNBC",
+          "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/business/article-trump-tariffs-excess-factory-capacity-november-24/",
+          "outlet": "The Globe and Mail (Reuters)",
+          "title": "Trump administration set to unveil new tariffs after probe on excess factory capacity, sources say",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investing.com/news/commodities-news/trump-administration-set-to-unveil-new-tariffs-after-probeon-excess-factory-capacity-sources-say-5048724",
+          "outlet": "Investing.com (Reuters)",
+          "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://apnews.com/article/trump-tariffs-china-european-union-d97ed6f4017152ca4c18de5517db6d51",
+          "outlet": "Associated Press",
+          "title": "US ready to slap tariffs on China, EU and others over subsidized production, AP sources say",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "economy",
+        "politics",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "Office of the US Trade Representative",
+          "European Union",
+          "Supreme Court of the United States"
+        ],
+        "people": [
+          "Donald Trump",
+          "Guo Jiakun"
+        ],
+        "places": [
+          "United States",
+          "China",
+          "Japan",
+          "India",
+          "South Korea",
+          "Taiwan",
+          "Vietnam",
+          "Mexico",
+          "Norway"
+        ]
+      },
+      "salience": {
+        "dj_rank": 9,
+        "dj_articles": 5
+      }
+    },
+    {
+      "id": "shenzhou-24-pakistan-first-foreign-astronaut-tiangong",
+      "headline": "Shenzhou-24 carries Pakistan's Zeeshan Ali, the first foreign astronaut to board China's Tiangong",
+      "key_facts": [
+        {
+          "fact": "A Long March-2F lifted off with the Shenzhou-24 crew from Jiuquan at 8:18 a.m. Beijing time on Nov. 25 (0018 GMT), the first time China has launched a foreign national to space.",
+          "source_url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station",
+          "excerpt": "A Long March 2F rocket lifted off with the Shenzhou-24 crew from the Jiuquan Satellite Launch Center in northwest China today at 7:18 p.m. EST (0018 GMT and 8:18 a.m. Beijing time on Nov. 25)... today's flight makes history, marking the first time that China has ever launched a foreign national to space."
+        },
+        {
+          "fact": "Pakistani pilot Muhammad Zeeshan Ali, 40, became the first Pakistani in orbit and the first foreign astronaut to board Tiangong; the crew entered the station at 2:35 p.m. local time.",
+          "source_url": "https://www.reuters.com/3fec1b0a85a0/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-first-foreign-2026-11-25/",
+          "excerpt": "Pakistan's Zeeshan Ali on Wednesday became the first foreign astronaut to board China's Tiangong space station... The Shenzhou-24 space flight's three-man crew entered Tiangong at 2:35 p.m. (0635 GMT)"
+        },
+        {
+          "fact": "Ali flies as payload specialist for 5 to 10 days alongside commander Tang Hongbo and flight engineer Wu Yi, who stay six months.",
+          "source_url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station",
+          "excerpt": "Ali is flying as a payload specialist. The other Shenzhou-24 astronauts are commander Tang Hongbo and flight engineer Wu Yi... Tang and Wu are expected to live aboard Tiangong for six months... Ali will stay in orbit for just a week or so"
+        },
+        {
+          "fact": "Tang Hongbo becomes the first person to visit Tiangong three times; Shenzhou-24 is China's 18th crewed spaceflight.",
+          "source_url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station",
+          "excerpt": "Shenzhou-24 is China's 18th crewed spaceflight to date... He will be the first person to visit Tiangong three times, according to the state-run Xinhua news agency."
+        },
+        {
+          "fact": "The flight follows a China-Pakistan spaceflight cooperation agreement signed in February 2025; Ali will study bacterial photosynthesis and radiation effects on quinoa seeds.",
+          "source_url": "https://www.bbc.com/news/live/cmd71g9lzg1gt",
+          "excerpt": "Ali, in particular, will study photosynthesis in bacteria and the effects of space radiation and microgravity on quinoa seeds."
+        },
+        {
+          "fact": "For Beijing, the mission is a diplomatic signal that Tiangong can become an international research platform.",
+          "source_url": "https://www.bbc.com/news/live/cmd71g9lzg1gt",
+          "excerpt": "For Beijing, this is a big diplomatic moment - it wants to show the world that its space station has the potential to become an international research platform rather than an exclusive Chinese facility"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/3fec1b0a85a0/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-first-foreign-2026-11-25/",
+          "outlet": "Reuters",
+          "title": "Pakistani astronaut becomes first foreigner to board China's Tiangong space station",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/human-spaceflight/china-shenzhou-24-first-international-astronaut-launch-tiangong-space-station",
+          "outlet": "Space.com",
+          "title": "China's Shenzhou-24 mission launches 1st international astronaut to Tiangong space station",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.bbc.com/news/live/cmd71g9lzg1gt",
+          "outlet": "BBC News",
+          "title": "Pakistan's first astronaut goes to space aboard Chinese rocket",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://apnews.com/article/china-space-shenzhou-24-543306bfe17419395d10fae107500564",
+          "outlet": "Associated Press",
+          "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "science",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "China Manned Space Agency",
+          "Xinhua"
+        ],
+        "people": [
+          "Muhammad Zeeshan Ali",
+          "Tang Hongbo",
+          "Wu Yi"
+        ],
+        "places": [
+          "China",
+          "Pakistan",
+          "Jiuquan Satellite Launch Center"
+        ]
+      },
+      "salience": {
+        "dj_rank": 25,
+        "dj_articles": 3
+      }
+    },
+    {
+      "id": "cia-odni-nga-osint-breach-artex-fincen-incident",
+      "headline": "Hackers breach CIA, ODNI and NGA open-source intel system, likely with AI tool ARTEX",
+      "key_facts": [
+        {
+          "fact": "The CIA, the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence discovered a breach of an open-source intelligence analysis system that exposed some unclassified information; classified material was not jeopardized.",
+          "source_url": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html",
+          "excerpt": "The intrusions affected an open-source intelligence analysis system... classified material was not jeopardized, the people said. In addition to the C.I.A., the National Geospatial-Intelligence Agency and the Office of the Director of National Intelligence were affected"
+        },
+        {
+          "fact": "ARTEX, an AI tool built by a Chinese cybersecurity engineer known as 'Autumn-27' that automatically finds and breaks into systems, is believed to have been used; it was also used in a low-impact intrusion into the Pentagon's Cyber Defense Command.",
+          "source_url": "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
+          "excerpt": "ARTEX — an AI tool developed by a Chinese cybersecurity engineer known as \"Autumn-27\" that automatically finds and breaks into computer systems... is believed to have been used in the breach. Hackers recently used ARTEX to assist in an intrusion into the Defense Department's Cyber Defense Command, or DCDC"
+        },
+        {
+          "fact": "Investigators have not identified the attacker or whether the Chinese government directed it.",
+          "source_url": "https://timesofindia.indiatimes.com/world/us/china-link-in-cia-data-breach-how-hackers-used-ai-tool-to-expose-unclassified-information-report/articleshow/136146362.cms",
+          "excerpt": "Although investigators suspect a possible Chinese connection, they have not established who carried out the attack or whether it was directed by the Chinese government."
+        },
+        {
+          "fact": "Security analysts say an OSINT breach can reveal which topics US analysts are tracking, exposing intelligence priorities and blind spots.",
+          "source_url": "https://cyberscoop.com/cia-odni-osint-data-breach/",
+          "excerpt": "\"If you can see what analysts are searching for and what topics they're tracking, you get a solid look at U.S. intelligence priorities and blind spots without ever touching a classified file\""
+        },
+        {
+          "fact": "Separately, the Treasury's Financial Crimes Enforcement Network (FinCEN) said it is investigating a cybersecurity incident that gave unauthorized access to a limited subset of its systems.",
+          "source_url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
+          "excerpt": "The US Treasury's FinCEN says it is investigating a cybersecurity incident that \"resulted in unauthorized access to a limited subset of its systems\""
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html",
+          "outlet": "The New York Times",
+          "title": "U.S. Spy Agencies Suffer Breach of Some Unclassified Information",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
+          "outlet": "Nextgov/FCW",
+          "title": "CIA, ODNI unclassified intelligence system hacked",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://cyberscoop.com/cia-odni-osint-data-breach/",
+          "outlet": "CyberScoop",
+          "title": "Unclassified intel system hit by hackers, affecting CIA, ODNI",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://apnews.com/article/cia-cyberattack-unclassified-system-bfa6d3b02e3b0e2779dfb613c900bd77",
+          "outlet": "Associated Press",
+          "title": "An unclassified CIA system was breached in a cyberattack, AP source says",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/world/us/china-link-in-cia-data-breach-how-hackers-used-ai-tool-to-expose-unclassified-information-report/articleshow/136146362.cms",
+          "outlet": "The Times of India",
+          "title": "China link in CIA data breach? How hackers used AI tool to expose unclassified information - report",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident",
+          "outlet": "The Verge",
+          "title": "FinCEN Treasury cybersecurity incident",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "world",
+        "politics",
+        "technology"
+      ],
+      "entities": {
+        "organizations": [
+          "CIA",
+          "Office of the Director of National Intelligence",
+          "National Geospatial-Intelligence Agency",
+          "Defense Department Cyber Defense Command",
+          "FinCEN",
+          "US Treasury"
+        ],
+        "people": [],
+        "places": [
+          "United States",
+          "China"
+        ]
+      },
+      "salience": {
+        "techmeme_rank": 13
+      }
+    },
+    {
+      "id": "iran-hormuz-mines-tugboat-blacklist-centcom-record-oil-week",
+      "headline": "Iran blacklists tugboats and claims more mine strikes in Hormuz as US touts record oil flow",
+      "key_facts": [
+        {
+          "fact": "Iran's Revolutionary Guards Navy said on Wednesday that two oil tankers struck naval mines, exploded and caught fire while using an 'unauthorised' route through the Strait of Hormuz; the claim could not be independently verified.",
+          "source_url": "https://www.arabnews.com/middle-east/iran-says-ships-hit-mines-in-hormuz-warns-vessels-to-coordinate-passage-3013942",
+          "excerpt": "Two oil tankers struck naval mines, exploded and caught fire in the Strait of Hormuz on Wednesday, Iran's Revolutionary Guards Navy said in a statement carried by state media. The statement said the vessels had been attempting to transit an unauthorised route"
+        },
+        {
+          "fact": "Iran's Persian Gulf Strait Authority added 26 tugboats to its 'non-compliance list' for servicing ships on the southern route along Oman's coast, bringing the list to 266 vessels.",
+          "source_url": "https://www.hindustantimes.com/world-news/iran-expands-strait-of-hormuz-blacklist-to-tugboats-raising-pressure-on-tanker-support-services-101795571639473.html",
+          "excerpt": "The Persian Gulf Strait Authority said 26 of the vessels were placed on the blacklist... The authority has now placed 266 vessels on its list for transiting without Tehran's permission"
+        },
+        {
+          "fact": "Iran's army spokesman Mohammad Akraminia urged shipowners to coordinate passage with the armed forces, saying new surveillance systems had been deployed.",
+          "source_url": "https://www.iranintl.com/en/202611254889",
+          "excerpt": "\"Iran's army is more prepared than before, and under the order of the commander-in-chief, stronger control and surveillance are now being exercised over the Strait of Hormuz,\" Mohammad Akraminia said."
+        },
+        {
+          "fact": "US Central Command said Gulf partners shipped more than 108 million barrels of crude through Hormuz under US protection last week, the largest weekly volume yet.",
+          "source_url": "https://www.aljazeera.net/news/2026/11/24/%d8%a3%d9%84%d8%ba%d8%a7%d9%85-%d9%88%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b6%d9%8a%d9%82-%d9%87%d8%b1%d9%85%d8%b2-%d9%88%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
+          "excerpt": "وصرح أيضا متحدث باسم القيادة المركزية لـ\"سي بي إس\"، أن 108 ملايين برميل نفط عبرت المضيق تحت الحماية الأمريكية الأسبوع الماضي في أكبر شحن أسبوعي حتى الآن."
+        },
+        {
+          "fact": "Trump called the US naval blockade of Iran 'the greatest naval blockade in history' and said more oil now moves through Hormuz than before the war.",
+          "source_url": "https://www.jpost.com/middle-east/iran-news/article-916095",
+          "excerpt": "Trump called the ongoing naval blockade \"the greatest naval blockade in history\" and said more oil was now moving through the Strait of Hormuz than before the war began."
+        },
+        {
+          "fact": "Oil rose more than 2% on Tuesday after three tankers were hit by projectiles in the strait, then gave back about 2% early Wednesday.",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-mostly-lower-rout-213404833.html",
+          "excerpt": "Jan WTI crude oil prices (CLF27) recovered from a 3.5-month low on Tuesday and rallied more than +2% after three tankers were struck by unknown projectiles while transiting through the Strait of Hormuz"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.arabnews.com/middle-east/iran-says-ships-hit-mines-in-hormuz-warns-vessels-to-coordinate-passage-3013942",
+          "outlet": "Arab News (Reuters)",
+          "title": "Iran says ships hit mines in Hormuz, warns vessels to coordinate passage",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/iran-expands-strait-of-hormuz-blacklist-to-tugboats-raising-pressure-on-tanker-support-services-101795571639473.html",
+          "outlet": "Hindustan Times (Bloomberg)",
+          "title": "Iran expands Strait of Hormuz blacklist to tugboats, raising pressure on tanker support services",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.iranintl.com/en/202611254889",
+          "outlet": "Iran International",
+          "title": "Iran military has strengthened monitoring of Hormuz, army spokesman says",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.aljazeera.net/news/2026/11/24/%d8%a3%d9%84%d8%ba%d8%a7%d9%85-%d9%88%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%b6%d9%8a%d9%82-%d9%87%d8%b1%d9%85%d8%b2-%d9%88%d8%a5%d9%8a%d8%b1%d8%a7%d9%86",
+          "outlet": "Al Jazeera Arabic",
+          "title": "تصعيد بحري في هرمز.. انفجارات بناقلات وإيران تلاحق مستخدمي المسار البديل",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916095",
+          "outlet": "The Jerusalem Post (Reuters)",
+          "title": "Iran warns vessels to coordinate passage in Hormuz to avoid mines",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-mostly-lower-rout-213404833.html",
+          "outlet": "Barchart via Yahoo Finance",
+          "title": "Stocks Settle Mostly Lower on a Rout in Chipmakers and AI Stocks",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "world",
+        "politics",
+        "economy"
+      ],
+      "entities": {
+        "organizations": [
+          "Islamic Revolutionary Guard Corps",
+          "Persian Gulf Strait Authority",
+          "US Central Command"
+        ],
+        "people": [
+          "Mohammad Akraminia",
+          "Donald Trump"
+        ],
+        "places": [
+          "Iran",
+          "Strait of Hormuz",
+          "Oman",
+          "United States"
+        ]
+      },
+      "salience": {
+        "dj_rank": 8,
+        "dj_articles": 5
+      }
+    },
+    {
+      "id": "putin-retaliation-inevitable-ukraine-refinery-strikes-45pct",
+      "headline": "Putin vows 'inevitable' retaliation as Ukrainian drones cut Russian refining by 45%",
+      "key_facts": [
+        {
+          "fact": "Putin told government officials and oil executives at the Kremlin on Tuesday that Kyiv kept hitting Russian refineries despite Trump's request to stop, and that 'retaliatory measures on our part are inevitable.'",
+          "source_url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation",
+          "excerpt": "\"We see that the Kyiv regime continues to attack our refining facilities, despite the US president's appeal and direct request to refrain from such attacks... In this regard, I would like to stress that retaliatory measures on our part are inevitable.\""
+        },
+        {
+          "fact": "Ukrainian drone attacks have cut Russian refineries' combined crude processing by 45% since late October, per two industry sources cited by Reuters; several Russian regions restricted retail petrol and diesel sales.",
+          "source_url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation",
+          "excerpt": "Ukrainian drone attacks have cut Russian oil refineries' combined crude processing volumes by 45 percent since late October... Several Russian regions have introduced restrictions on retail sales of petrol and diesel"
+        },
+        {
+          "fact": "Ukraine has hit 15 Russian refineries since the start of November with combined capacity above 3.6 million barrels a day, more than half of Russia's total, per Bloomberg calculations.",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-mostly-lower-rout-213404833.html",
+          "excerpt": "Ukraine continues to ramp up attacks on Russian energy infrastructure and has attacked 15 Russian oil refineries since the start of November that have a combined capacity of more than 3.6 million bpd, over half of Russia's total capacity, according to Bloomberg calculations."
+        },
+        {
+          "fact": "Zelensky confirmed Ukraine was behind Saturday's drone attack on the Russian cargo ship Sparta II in the Gulf of Finland, and Poland accused Moscow of deliberately violating its airspace with a surveillance drone.",
+          "source_url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation",
+          "excerpt": "Zelenskyy confirmed that Ukraine was responsible for Saturday's drone attack on a Russian cargo ship in the Gulf of Finland... Poland on Tuesday accused Moscow of deliberately violating its airspace when a Russian surveillance drone briefly crossed the border."
+        },
+        {
+          "fact": "The Kremlin said it sees no 'added value' in European participation in the US-mediated peace talks and that no date is set for the next round.",
+          "source_url": "https://www.anews.com.tr/world/2026/11/24/russia-so-far-sees-no-added-value-in-europes-participation-in-ukraine-peace-talks-kremlin",
+          "excerpt": "The Kremlin said on Tuesday that Russia, so far, sees no \"added value\" in Europe's participation in ongoing Ukraine peace negotiations... A date for the next round of negotiations has not currently been set, Peskov said"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/24/putin-says-kyiv-hit-russian-oil-plants-despite-trump-plea-vows-retaliation",
+          "outlet": "Al Jazeera (Reuters)",
+          "title": "Putin says retaliation 'inevitable' after Ukraine hit Russian oil plants",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-settle-mostly-lower-rout-213404833.html",
+          "outlet": "Barchart via Yahoo Finance",
+          "title": "Stocks Settle Mostly Lower on a Rout in Chipmakers and AI Stocks",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.anews.com.tr/world/2026/11/24/russia-so-far-sees-no-added-value-in-europes-participation-in-ukraine-peace-talks-kremlin",
+          "outlet": "A News (Anadolu Agency)",
+          "title": "Russia so far sees no 'added value' in Europe's participation in Ukraine peace talks: Kremlin",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "world",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Kremlin"
+        ],
+        "people": [
+          "Vladimir Putin",
+          "Volodymyr Zelensky",
+          "Dmitry Peskov",
+          "Donald Trump"
+        ],
+        "places": [
+          "Russia",
+          "Ukraine",
+          "Poland",
+          "Gulf of Finland"
+        ]
+      }
+    },
+    {
+      "id": "us-core-pce-3-3pct-q3-gdp-revised-4-3pct-fed-hike",
+      "headline": "US core PCE inflation hits 3.3%, above forecast, cementing a December Fed hike",
+      "scheduled_at": "2026-11-25T08:30:00-05:00",
+      "key_facts": [
+        {
+          "fact": "Timing: the October PCE report and Q3 GDP second estimate were scheduled for 8:30 a.m. ET (10:30 BRT) on Nov. 25, the last major inflation print before the Fed's Dec. 8-9 meeting; US markets close Thursday for Thanksgiving.",
+          "source_url": "https://www.themarketmba.com/2026/11/24/pce-gdp-revision-thanksgiving-market-week/",
+          "excerpt": "At 8:30 a.m. ET (7:30 a.m. CT), the BEA is scheduled to publish two reports at once... Wednesday's PCE reading is the last major inflation report before the Federal Open Market Committee's Dec. 8–9 meeting."
+        },
+        {
+          "fact": "Headline PCE inflation accelerated to 3.8% year over year in October, in line with consensus; core PCE rose to 3.3%, 0.1 point above the forecast, from 3.1%.",
+          "source_url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+          "excerpt": "The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted 3.8% annual inflation rate, in line with the Dow Jones consensus estimate. Excluding food and energy, core PCE was 3.3%, which was 0.1 percentage point above the forecast"
+        },
+        {
+          "fact": "Core PCE inflation is at its highest level since November 2023, and S&P 500 futures extended losses after the release.",
+          "source_url": "https://www.investors.com/news/pce-inflation-oct-federal-reserve-sp-500-ai-nvidia-liquidity-crunch/",
+          "excerpt": "S&P 500 futures, down sharply ahead of the inflation data, extended losses as the report showed core inflation hitting the highest level since November 2023."
+        },
+        {
+          "fact": "The BEA revised Q3 real GDP growth up to a 4.3% annual rate from the 3.4% advance estimate.",
+          "source_url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+          "excerpt": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026... Advance Estimate 3.4 Second Estimate 4.3"
+        },
+        {
+          "fact": "Before the data, fed funds futures priced 97% odds of a December hike and a 66% chance of another in January (CME FedWatch).",
+          "source_url": "https://www.investing.com/news/economy-news/wall-st-futures-dip-as-chip-stocks-cool-after-nvidiafueled-rally-5047567",
+          "excerpt": "Fed funds futures traders are pricing in 97% odds of a Fed hike in December, and a 66% chance of an additional increase in January, according to the CME Group's FedWatch Tool."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
+          "outlet": "CNBC",
+          "title": "Fed's preferred inflation gauge accelerated to 3.8% in October, likely sealing rate hike",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investors.com/news/pce-inflation-oct-federal-reserve-sp-500-ai-nvidia-liquidity-crunch/",
+          "outlet": "Investor's Business Daily",
+          "title": "PCE Inflation Overshoots",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+          "outlet": "US Bureau of Economic Analysis",
+          "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+          "published_at": "2026-11-25",
+          "image_url": "",
+          "type": "government_filing"
+        },
+        {
+          "url": "https://www.themarketmba.com/2026/11/24/pce-gdp-revision-thanksgiving-market-week/",
+          "outlet": "The Market MBA",
+          "title": "Thanksgiving Market Week: How to Read PCE and GDP",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-dip-as-chip-stocks-cool-after-nvidiafueled-rally-5047567",
+          "outlet": "Investing.com (Reuters)",
+          "title": "Nasdaq, S&P 500 slip following Monday's Nvidia-fueled rally",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        }
+      ],
+      "category": [
+        "economy",
+        "finance"
+      ],
+      "entities": {
+        "organizations": [
+          "Federal Reserve",
+          "US Bureau of Economic Analysis",
+          "CME Group"
+        ],
+        "people": [],
+        "places": [
+          "United States"
+        ]
+      }
+    },
+    {
+      "id": "fda-cogent-ekitna-bezuclastinib-gist-first-active-comparator-win",
+      "headline": "FDA approves Cogent's Ekitna, first new GIST treatment after imatinib in over 20 years",
+      "key_facts": [
+        {
+          "fact": "On Nov. 24 the FDA approved bezuclastinib (Ekitna, Cogent Biosciences) with sunitinib for adults with advanced gastrointestinal stromal tumors (GIST) previously treated with imatinib.",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+          "excerpt": "On November 24, 2026, the Food and Drug Administration approved bezuclastinib (Ekitna, Cogent Biosciences, Inc), a kinase inhibitor, in combination with sunitinib for the treatment of adults with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib."
+        },
+        {
+          "fact": "Cogent says Ekitna is the first treatment approved in this setting in over 20 years and the first GIST treatment to show a statistically significant progression-free survival benefit against an active comparator.",
+          "source_url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-approval-and-launch-ekitnatm",
+          "excerpt": "first ever GIST treatment to demonstrate a statistically significant progression-free survival benefit versus an active comparator... EKITNA is the first treatment approved in this setting in over 20 years."
+        },
+        {
+          "fact": "In the 413-patient Phase 3 PEAK trial, median progression-free survival was 16.5 months with the combination vs 9.2 months with sunitinib alone (hazard ratio 0.50); response rate was 46% vs 26%.",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+          "excerpt": "Median PFS was 16.5 months (95% CI: 13.8, 19.2) in the bezuclastinib plus sunitinib arm and 9.2 months (95% CI: 7.2, 11.0) in the sunitinib arm (hazard ratio 0.50... ORR was 46%... and 26% in the sunitinib arm"
+        },
+        {
+          "fact": "The label carries a boxed warning for liver toxicity; overall survival data were not yet mature.",
+          "source_url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+          "excerpt": "OS data were not mature at the time of the PFS analysis. The prescribing information includes a boxed warning for hepatotoxicity"
+        },
+        {
+          "fact": "The same day, the FDA approved PolyPid's Bacfenssi, the first locally applied extended-release antibiotic to reduce surgical site infections in colorectal surgery, which cut infections by 60% in its Phase 3 trial.",
+          "source_url": "https://www.quiverquant.com/news/PolyPid+Announces+FDA+Approval+of+BACFENSSI+for+Reducing+Surgical+Site+Infections+in+Colorectal+Surgery",
+          "excerpt": "BACFENSSI is the first FDA-approved locally applied, extended-release antibiotic indicated to reduce the occurrence of surgical site infections in colorectal surgery... including a 60% relative risk reduction in surgical site infections"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+          "outlet": "FDA",
+          "title": "FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumors",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "government_filing"
+        },
+        {
+          "url": "https://investors.cogentbio.com/news-releases/news-release-details/cogent-biosciences-announces-fda-approval-and-launch-ekitnatm",
+          "outlet": "Cogent Biosciences",
+          "title": "Cogent Biosciences Announces FDA Approval and Launch of EKITNA (bezuclastinib) for the Treatment of Patients with GIST Who Have Received Prior Treatment with Imatinib",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        },
+        {
+          "url": "https://www.ascopost.com/articles/2026/11-november/fda-approves-bezuclastinib-and-sunitinib-for-advanced-gist/",
+          "outlet": "The ASCO Post",
+          "title": "FDA Approves Bezuclastinib and Sunitinib for Advanced GIST",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "news_article"
+        },
+        {
+          "url": "https://www.quiverquant.com/news/PolyPid+Announces+FDA+Approval+of+BACFENSSI+for+Reducing+Surgical+Site+Infections+in+Colorectal+Surgery",
+          "outlet": "Quiver Quantitative (GlobeNewswire release)",
+          "title": "PolyPid Announces FDA Approval of BACFENSSI for Reducing Surgical Site Infections in Colorectal Surgery",
+          "published_at": "2026-11-24",
+          "image_url": "",
+          "type": "press_release"
+        }
+      ],
+      "category": [
+        "science",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "FDA",
+          "Cogent Biosciences",
+          "PolyPid",
+          "Azurity Pharmaceuticals"
+        ],
+        "people": [],
+        "places": [
+          "United States"
+        ]
+      }
+    },
+    {
+      "id": "colombia-villavicencio-car-bomb-meta-government-seat",
+      "headline": "Car bomb wounds at least 25 in Colombia's Villavicencio on eve of Farc peace deal anniversary",
+      "key_facts": [
+        {
+          "fact": "A car bomb in Villavicencio wounded at least 25 people, and authorities offered a reward for information.",
+          "source_url": "https://timesbrasil.com.br/mundo/atentado-na-colombia-deixa-ao-menos-25-feridos-autoridades-oferecem-recompensa/",
+          "excerpt": "Atentado na Colômbia deixa ao menos 25 feridos; autoridades oferecem recompensa"
+        },
+        {
+          "fact": "The explosion hit the seat of the Meta department government the day before the tenth anniversary of the peace agreement with the Farc.",
+          "source_url": "https://g1.globo.com/mundo/noticia/2026/11/24/carro-bomba-deixa-20-feridos-na-colombia-as-vesperas-dos-dez-anos-do-acordo-de-paz.ghtml",
+          "excerpt": "Carro-bomba deixa 20 feridos na Colômbia às vésperas dos dez anos do acordo de paz"
+        },
+        {
+          "fact": "Colombia's president accused Farc dissidents of the attack.",
+          "source_url": "https://g1.globo.com/mundo/noticia/2026/11/24/presidente-da-colombia-acusa-dissidentes-das-farc-de-atentado-que-devastou-cidade.ghtml",
+          "excerpt": "Presidente da Colômbia acusa dissidentes das Farc de atentado com carro-bomba que devastou cidade"
+        },
+        {
+          "fact": "Folha tied the attack to rising tension after a US-backed military offensive in Colombia.",
+          "source_url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/atentado-com-carro-bomba-fere-25-e-aumenta-tensao-na-colombia-apos-ofensiva-militar-com-apoio-dos-eua.shtml",
+          "excerpt": "Atentado com carro-bomba fere 25 e aumenta tensão na Colômbia após ofensiva militar com apoio dos EUA"
+        },
+        {
+          "fact": "ABC News (AP) reported 23 injured and said violence is spreading to urban areas.",
+          "source_url": "https://abcnews.com/International/wireStory/car-bomb-central-colombian-city-injures-23-violence-138412492",
+          "excerpt": "Car bomb in central Colombian city injures 23 as violence spreads to urban areas"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://timesbrasil.com.br/mundo/atentado-na-colombia-deixa-ao-menos-25-feridos-autoridades-oferecem-recompensa/",
+          "title": "Atentado na Colômbia deixa ao menos 25 feridos; autoridades oferecem recompensa",
+          "outlet": "Times Brasil",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/24/carro-bomba-deixa-20-feridos-na-colombia-as-vesperas-dos-dez-anos-do-acordo-de-paz.ghtml",
+          "title": "Carro-bomba deixa 20 feridos na Colômbia às vésperas dos dez anos do acordo de paz",
+          "outlet": "G1 Mundo",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/24/presidente-da-colombia-acusa-dissidentes-das-farc-de-atentado-que-devastou-cidade.ghtml",
+          "title": "Presidente da Colômbia acusa dissidentes das Farc de atentado com carro-bomba que devastou cidade",
+          "outlet": "G1 Mundo",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/atentado-com-carro-bomba-fere-25-e-aumenta-tensao-na-colombia-apos-ofensiva-militar-com-apoio-dos-eua.shtml",
+          "title": "Atentado com carro-bomba fere 25 e aumenta tensão na Colômbia após ofensiva militar com apoio dos EUA",
+          "outlet": "Folha de São Paulo - Mundo",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://abcnews.com/International/wireStory/car-bomb-central-colombian-city-injures-23-violence-138412492",
+          "title": "Car bomb in central Colombian city injures 23 as violence spreads to urban areas",
+          "outlet": "ABC News US World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cjqlq2n4np7do?at_medium=RSS&at_campaign=rss",
+          "title": "Car bomb tears through Colombian city wounding more than 20",
+          "outlet": "BBC World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "world",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Farc"
+        ],
+        "people": [],
+        "places": [
+          "Villavicencio",
+          "Colombia",
+          "Meta department"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 4,
+        "dj_articles": 6
+      }
+    },
+    {
+      "id": "venezuela-237-billion-debt-restructuring",
+      "headline": "Venezuela puts its public debt at $237.5B, 242% of GDP, ahead of a historic restructuring",
+      "key_facts": [
+        {
+          "fact": "Venezuela's government disclosed public liabilities of $237.5 billion, about 242% of GDP, and is preparing a restructuring with creditors.",
+          "source_url": "https://www.infomoney.com.br/economia/venezuela-revela-divida-de-us-2375-bilhoes-e-prepara-reestruturacao-historica/",
+          "excerpt": "Governo venezuelano informa passivos públicos de US$ 237,5 bilhões, cerca de 242% do PIB, e prepara reestruturação com credores."
+        },
+        {
+          "fact": "Bloomberg framed the disclosure as Venezuela unveiling a $237 billion debt load ahead of restructuring.",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/venezuela-unveils-237-billion-debt-load-ahead-of-restructuring",
+          "excerpt": "Venezuela Unveils $237 Billion Debt Load Ahead of Restructuring"
+        },
+        {
+          "fact": "The Financial Times rounded the debt pile to $240bn and called the coming restructuring historic.",
+          "source_url": "https://www.ft.com/content/5975ac9e-20a2-4c20-a0e8-805892253272?syn-25a6b1a6=1",
+          "excerpt": "Venezuela unveils $240bn debt pile ahead of historic restructuring"
+        },
+        {
+          "fact": "The figures came with an economic plan from the government, according to Folha.",
+          "source_url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/venezuela-divulga-plano-economico-e-estima-divida-em-us-2375-bilhoes.shtml",
+          "excerpt": "Venezuela divulga plano econômico e estima dívida em US$ 237,5 bilhões"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/venezuela-unveils-237-billion-debt-load-ahead-of-restructuring",
+          "title": "Venezuela Unveils $237 Billion Debt Load Ahead of Restructuring",
+          "outlet": "Bloomberg - Economics",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.infomoney.com.br/economia/venezuela-revela-divida-de-us-2375-bilhoes-e-prepara-reestruturacao-historica/",
+          "title": "Venezuela revela dívida de US$ 237,5 bilhões e prepara reestruturação histórica",
+          "outlet": "InfoMoney",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/5975ac9e-20a2-4c20-a0e8-805892253272?syn-25a6b1a6=1",
+          "title": "Venezuela unveils $240bn debt pile ahead of historic restructuring",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://timesbrasil.com.br/mundo/divida-publica-externa-da-venezuela-alcanca-242-do-pib/",
+          "title": "Dívida pública externa da Venezuela alcança 242% do PIB",
+          "outlet": "Times Brasil",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/venezuela-divulga-plano-economico-e-estima-divida-em-us-2375-bilhoes.shtml",
+          "title": "Venezuela divulga plano econômico e estima dívida em US$ 237,5 bilhões",
+          "outlet": "Folha de São Paulo - Mercado",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.wsj.com/world/americas/venezuela-reveals-an-eye-popping-debt-load-of-237-billion-16bddcde?mod=rss_worldnews",
+          "title": "Venezuela Reveals an Eye-Popping Debt Load of $237 Billion",
+          "outlet": "WSJ World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "economy",
+        "world"
+      ],
+      "entities": {
+        "organizations": [],
+        "people": [],
+        "places": [
+          "Venezuela"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 5,
+        "dj_articles": 6
+      }
+    },
+    {
+      "id": "argentina-technical-recession-september-indec",
+      "headline": "Argentina's economy shrinks in September, pointing to a technical recession",
+      "key_facts": [
+        {
+          "fact": "Indec data showed activity down 1.2% year on year in September, worse than the 0.8% drop expected, reinforcing the forecast of a technical recession.",
+          "source_url": "https://economia.uol.com.br/noticias/reuters/2026/11/24/argentina-entra-em-recessao-com-contracao-da-economia-em-setembro.htm",
+          "excerpt": "Segundo o Indec, a atividade recuou 1,2% na comparação anual em setembro, pior que a estimativa de queda de 0,8%, e reforça a previsão de recessão técnica."
+        },
+        {
+          "fact": "Reuters-based coverage said Argentina entered recession with the contraction in September.",
+          "source_url": "https://www.infomoney.com.br/economia/argentina-entra-em-recessao-com-contracao-da-economia-em-setembro/",
+          "excerpt": "Argentina entra em recessão com contração da economia em setembro"
+        },
+        {
+          "fact": "G1 described the data as preliminary and said the economy shrank into technical recession.",
+          "source_url": "https://g1.globo.com/economia/noticia/2026/11/24/economia-da-argentina-encolhe-e-entra-em-recessao-tecnica-apontam-dados-preliminares.ghtml",
+          "excerpt": "Economia da Argentina encolhe e entra em recessão técnica, apontam dados preliminares"
+        },
+        {
+          "fact": "The Financial Times called the expected technical recession a blow to President Milei.",
+          "source_url": "https://www.ft.com/content/7ad64c80-64d2-4516-9400-1fbad546b0fe?syn-25a6b1a6=1",
+          "excerpt": "Argentina expected to suffer technical recession in blow to Milei"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/11/24/argentina-entra-em-recessao-com-contracao-da-economia-em-setembro.htm",
+          "title": "Argentina entra em recessão com contração da economia em setembro",
+          "outlet": "UOL - Economia",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.infomoney.com.br/economia/argentina-entra-em-recessao-com-contracao-da-economia-em-setembro/",
+          "title": "Argentina entra em recessão com contração da economia em setembro",
+          "outlet": "InfoMoney",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://g1.globo.com/economia/noticia/2026/11/24/economia-da-argentina-encolhe-e-entra-em-recessao-tecnica-apontam-dados-preliminares.ghtml",
+          "title": "Economia da Argentina encolhe e entra em recessão técnica, apontam dados preliminares",
+          "outlet": "G1 - Economia",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/7ad64c80-64d2-4516-9400-1fbad546b0fe?syn-25a6b1a6=1",
+          "title": "Argentina expected to suffer technical recession in blow to Milei",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/argentina-s-mild-september-rebound-boosts-recession-odds",
+          "title": "Argentina's Mild September Rebound Boosts Recession Odds",
+          "outlet": "Bloomberg - Economics",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "economy",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "Indec"
+        ],
+        "people": [
+          "Javier Milei"
+        ],
+        "places": [
+          "Argentina"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 6,
+        "dj_articles": 6
+      }
+    },
+    {
+      "id": "whatsapp-rolls-out-stickers-with-sound",
+      "headline": "WhatsApp starts rolling out stickers with sound and no white border",
+      "key_facts": [
+        {
+          "fact": "WhatsApp began releasing stickers with audio gradually; Meta has not confirmed availability to all users.",
+          "source_url": "https://g1.globo.com/tecnologia/noticia/2026/11/24/whatsapp-comeca-a-liberar-figurinhas-com-som.ghtml",
+          "excerpt": "Recurso de figurinhas com áudio chega de forma gradual; a Meta ainda não confirmou a liberação para todos os usuários."
+        },
+        {
+          "fact": "TecMundo reports the update also removes the white frame around stickers.",
+          "source_url": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-lanca-figurinhas-com-som-sem-moldura-branca/",
+          "excerpt": "WhatsApp lança figurinhas com som e sem moldura branca; saiba como usar"
+        },
+        {
+          "fact": "Canaltech separately reports WhatsApp is testing a new look for emojis, GIFs and stickers on Android.",
+          "source_url": "https://canaltech.com.br/apps/whatsapp-testa-novo-visual-para-emojis-gifs-e-figurinhas-no-android-veja-o-que-muda/",
+          "excerpt": "WhatsApp testa novo visual para emojis, GIFs e figurinhas no Android; veja o que muda"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/11/24/whatsapp-comeca-a-liberar-figurinhas-com-som.ghtml",
+          "title": "WhatsApp começa a liberar figurinhas com som",
+          "outlet": "G1 - Economia",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-lanca-figurinhas-com-som-sem-moldura-branca/",
+          "title": "WhatsApp lança figurinhas com som e sem moldura branca; saiba como usar",
+          "outlet": "TecMundo",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://canaltech.com.br/apps/whatsapp-testa-novo-visual-para-emojis-gifs-e-figurinhas-no-android-veja-o-que-muda/",
+          "title": "WhatsApp testa novo visual para emojis, GIFs e figurinhas no Android; veja o que muda",
+          "outlet": "Canaltech",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/11/atualizacao-do-whatsapp-traz-figurinhas-com-som-veja-como-funciona.shtml",
+          "title": "Atualização do WhatsApp traz figurinhas com som; veja como funciona",
+          "outlet": "Folha de São Paulo - Mercado",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://canaltech.com.br/apps/whatsapp-libera-figurinhas-com-som-veja-como-usar-a-novidade/",
+          "title": "WhatsApp libera figurinhas com som; veja como usar a novidade",
+          "outlet": "Canaltech",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "technology"
+      ],
+      "entities": {
+        "organizations": [
+          "WhatsApp",
+          "Meta"
+        ],
+        "people": [],
+        "places": []
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 10,
+        "dj_articles": 5
+      }
+    },
+    {
+      "id": "eu-50bn-sovereign-tech-equity-fund-quantum-act",
+      "headline": "EU plans up to €50B Sovereign Tech Equity Fund for AI and quantum, via a Quantum Act",
+      "key_facts": [
+        {
+          "fact": "The Financial Times reports the EU plans a €50bn tech fund to close the gap with the US and China.",
+          "source_url": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0?syn-25a6b1a6=1",
+          "excerpt": "EU plans €50bn tech fund to close gap with US and China"
+        },
+        {
+          "fact": "Per FT sources, the EU plans to mobilize up to €50B for a Sovereign Tech Equity Fund to make long-term, high-risk bets on European AI and quantum computing companies.",
+          "source_url": "https://www.techmeme.com/261125/p1#a261125p1",
+          "excerpt": "Sources: the EU plans to mobilize up to €50B for its Sovereign Tech Equity Fund to make long-term, high-risk bets on European AI and quantum computing companies"
+        },
+        {
+          "fact": "Brussels plans to take stakes in AI and quantum computing companies to bolster Europe's technological independence.",
+          "source_url": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0",
+          "excerpt": "Brussels plans to take stakes in AI and quantum computing companies to try to bolster Europe's technological independence"
+        },
+        {
+          "fact": "The European Commission proposed a Quantum Act with the €50 billion fund for sovereign technologies such as AI and quantum computing; the measures still need approval from the Council and the European Parliament.",
+          "source_url": "https://sifted.eu/articles/au-quantum-act-sovereign-tech-fund/",
+          "excerpt": "A União Europeia propôs o Quantum Act com um fundo de 50 bilhões de euros para tecnologias soberanas, como IA e computação quântica, e as medidas ainda dependem de aprovação do Conselho e do Parlamento Europeu."
+        },
+        {
+          "fact": "Sifted headlined the proposal as the Quantum Act with 'plans for €50bn fund' to boost sovereign tech.",
+          "source_url": "https://sifted.eu/articles/au-quantum-act-sovereign-tech-fund/",
+          "excerpt": "EU unveils Quantum Act with 'plans for €50bn fund' to boost sovereign tech"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0?syn-25a6b1a6=1",
+          "title": "EU plans €50bn tech fund to close gap with US and China",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/53d4b629-7ae4-4d63-ac37-e773b1dd3af0",
+          "title": "Brussels plans to take stakes in AI and quantum computing companies",
+          "outlet": "Financial Times",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.techmeme.com/261125/p1#a261125p1",
+          "title": "Sources: the EU plans to mobilize up to €50B for its Sovereign Tech Equity Fund to make long-term, high-risk bets on European AI and quantum computing companies (Barbara Moens/Financial Times)",
+          "outlet": "Techmeme",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.wsj.com/world/europe/eu-lays-out-plan-to-boost-quantum-technology-6555b429?mod=rss_worldnews",
+          "title": "EU Lays out Plan to Boost Quantum Technology",
+          "outlet": "WSJ World",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://tech.eu/2026/11/25/eu-proposes-eur50-billion-equity-fund-to-support-quantum-and-essential-sovereign-tech/",
+          "title": "EU proposes €50BN equity fund to support quantum and essential sovereign tech",
+          "outlet": "Tech.eu",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://sifted.eu/articles/au-quantum-act-sovereign-tech-fund/",
+          "title": "EU unveils Quantum Act with 'plans for €50bn fund' to boost sovereign tech",
+          "outlet": "Sifted",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "technology",
+        "politics",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "European Union",
+          "European Commission",
+          "European Parliament"
+        ],
+        "people": [
+          "Barbara Moens"
+        ],
+        "places": [
+          "Europe",
+          "Brussels"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 11,
+        "dj_articles": 5,
+        "techmeme_rank": 18
+      }
+    },
+    {
+      "id": "china-probes-politburo-member-shanghai-chief-chen-jining",
+      "headline": "China investigates Politburo member and Shanghai party chief Chen Jining, fourth in Xi's purge",
+      "key_facts": [
+        {
+          "fact": "China's Central Commission for Discipline Inspection said Chen Jining, a Politburo member and Shanghai party secretary, is suspected of serious violations of discipline and law.",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/china-probes-politburo-member-and-shanghai-chief-chen-jining",
+          "excerpt": "A Comissão Central de Inspeção Disciplinar informou que Chen Jining, membro do Politburo e secretário do Comitê Municipal de Xangai, é suspeito de graves violações disciplinares e legais."
+        },
+        {
+          "fact": "Bloomberg counts him as the fourth Politburo member probed in a major leadership shakeup.",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-24/china-probes-politburo-member-and-shanghai-chief-chen-jining",
+          "excerpt": "China Probes Fourth Politburo Member in Major Leadership Shakeup"
+        },
+        {
+          "fact": "The New York Times says the investigation comes as Xi's purges expand; the Financial Times says Xi is escalating the purge.",
+          "source_url": "https://www.nytimes.com/2026/11/24/world/asia/shanghai-party-leader-investigation-china-xi.html",
+          "excerpt": "China Investigates Chen Jining, Shanghai's Party Leader, as Xi's Purges Expand"
+        },
+        {
+          "fact": "The Wall Street Journal describes Chen as a Shanghai party boss once seen as a potential leader.",
+          "source_url": "https://www.wsj.com/world/china/china-takes-down-shanghai-party-boss-once-seen-as-potential-leader-5d6d06e0?mod=rss_worldnews",
+          "excerpt": "China Takes Down Shanghai Party Boss Once Seen as Potential Leader"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-24/china-probes-politburo-member-and-shanghai-chief-chen-jining",
+          "title": "China Probes Fourth Politburo Member in Major Leadership Shakeup",
+          "outlet": "Bloomberg - Markets",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe",
+          "title": "Shanghai party chief Chen Jining faces corruption probe",
+          "outlet": "SCMP - China",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/24/world/asia/shanghai-party-leader-investigation-china-xi.html",
+          "title": "China Investigates Chen Jining, Shanghai's Party Leader, as Xi's Purges Expand",
+          "outlet": "NYTimes World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.wsj.com/world/china/china-takes-down-shanghai-party-boss-once-seen-as-potential-leader-5d6d06e0?mod=rss_worldnews",
+          "title": "China Takes Down Shanghai Party Boss Once Seen as Potential Leader",
+          "outlet": "WSJ World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/02240d42-ccd8-4b4d-b0e3-49a04c950eea?syn-25a6b1a6=1",
+          "title": "Shanghai's powerful Communist Party boss toppled as Xi escalates purge",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "world",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Central Commission for Discipline Inspection",
+          "Politburo"
+        ],
+        "people": [
+          "Chen Jining",
+          "Xi Jinping"
+        ],
+        "places": [
+          "Shanghai",
+          "China"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 14,
+        "dj_articles": 4
+      }
+    },
+    {
+      "id": "houthi-strike-riyadh-pif-tower-saudi-hodeida-offensive",
+      "headline": "Houthis hit Riyadh's PIF Tower a second time in a week as Saudi Arabia readies a Hodeida offensive",
+      "key_facts": [
+        {
+          "fact": "A Houthi attack on the Saudi sovereign wealth fund's headquarters in Riyadh injured 11 people.",
+          "source_url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24?syn-25a6b1a6=1",
+          "excerpt": "Houthi attack on Saudi sovereign wealth fund HQ injures 11"
+        },
+        {
+          "fact": "It was the second hit on the skyscraper in under a week, and Saudi Arabia condemned a 'terrorist attack'.",
+          "source_url": "https://www.scmp.com/news/world/middle-east/article/3375667/saudi-condemns-terrorist-attack-after-riyadh-skyscraper-hit-twice-week",
+          "excerpt": "Saudi condemns 'terrorist attack' after Riyadh skyscraper hit twice in a week"
+        },
+        {
+          "fact": "Saudi civil defence blamed the Houthi militia for the strike on PIF Tower, and the Saudi-led coalition announced an offensive against the Houthis in Hodeida.",
+          "source_url": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
+          "excerpt": "Defesa Civil saudita atribui à milícia houthi ataque à PIF Tower, em Riad, que deixou 11 feridos; a coalizão saudita anunciou ofensiva contra os houthis em Hodeida."
+        },
+        {
+          "fact": "Saudi Arabia is preparing an offensive against the Houthis and asked civilians to leave a Yemeni port.",
+          "source_url": "https://timesbrasil.com.br/mundo/arabia-saudita-prepara-ofensiva-contra-houthis-e-pede-saida-de-civis-de-porto-no-iemen/",
+          "excerpt": "Arábia Saudita prepara ofensiva contra houthis e pede saída de civis de porto no Iêmen"
+        },
+        {
+          "fact": "Iran threatened to widen the war beyond the Middle East amid tension with the US and Israel.",
+          "source_url": "https://timesbrasil.com.br/mundo/ira-ameaca-ampliar-guerra-para-alem-do-oriente-medio-em-meio-a-tensoes-com-eua-e-israel/",
+          "excerpt": "Irã ameaça ampliar guerra para além do Oriente Médio em meio a tensões com EUA e Israel"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ft.com/content/ecdf59b6-c78b-4703-bc26-8d085d7b9d24?syn-25a6b1a6=1",
+          "title": "Houthi attack on Saudi sovereign wealth fund HQ injures 11",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
+          "title": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
+          "outlet": "NYTimes World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.scmp.com/news/world/middle-east/article/3375667/saudi-condemns-terrorist-attack-after-riyadh-skyscraper-hit-twice-week",
+          "title": "Saudi condemns 'terrorist attack' after Riyadh skyscraper hit twice in a week",
+          "outlet": "SCMP - World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.wsj.com/world/middle-east/yemens-houthis-take-second-swipe-at-tallest-tower-in-saudi-capital-11cc288c?mod=rss_worldnews",
+          "title": "Yemen's Houthis Take Second Swipe at Tallest Tower in Saudi Capital",
+          "outlet": "WSJ World",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://timesbrasil.com.br/mundo/arabia-saudita-prepara-ofensiva-contra-houthis-e-pede-saida-de-civis-de-porto-no-iemen/",
+          "title": "Arábia Saudita prepara ofensiva contra houthis e pede saída de civis de porto no Iêmen",
+          "outlet": "Times Brasil",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://timesbrasil.com.br/mundo/ira-ameaca-ampliar-guerra-para-alem-do-oriente-medio-em-meio-a-tensoes-com-eua-e-israel/",
+          "title": "Irã ameaça ampliar guerra para além do Oriente Médio em meio a tensões com EUA e Israel",
+          "outlet": "Times Brasil",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "world",
+        "politics"
+      ],
+      "entities": {
+        "organizations": [
+          "Houthis",
+          "Public Investment Fund"
+        ],
+        "people": [],
+        "places": [
+          "Riyadh",
+          "Saudi Arabia",
+          "Yemen",
+          "Hodeida",
+          "Iran"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 15,
+        "dj_articles": 4
+      }
+    },
+    {
+      "id": "uk-ofgem-price-cap-energy-bills-up-26-percent-january",
+      "headline": "Ofgem lifts Britain's energy price cap 26%, pushing a typical annual bill above £2,000",
+      "key_facts": [
+        {
+          "fact": "Ofgem raised the price cap by 26% for January to March 2027; the annual bill of a typical household rises from £1,723 to £2,166.",
+          "source_url": "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
+          "excerpt": "A Ofgem eleva em 26% o teto de preços de energia da Grã-Bretanha para janeiro a março de 2027, e a conta anual de uma família típica sobe de £ 1.723 para £ 2.166."
+        },
+        {
+          "fact": "The Guardian says the increase lifts annual bills over £2,000.",
+          "source_url": "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
+          "excerpt": "Energy bills in Great Britain to rise 26% in January, lifting annual bills over £2,000"
+        },
+        {
+          "fact": "Bloomberg ties the rise to the war and a cost-of-living squeeze, and says it adds to inflation pressure.",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-25/uk-energy-bills-rise-26-with-war-fueling-cost-of-living-squeeze",
+          "excerpt": "UK Energy Bills Rise 26% With War Fueling Cost-of-Living Squeeze"
+        },
+        {
+          "fact": "Bloomberg's markets newsletter headlined the surge as adding to inflation pressure.",
+          "source_url": "https://www.bloomberg.com/news/newsletters/2026-11-25/uk-heating-bills-surge-26-adding-to-inflation-pressure",
+          "excerpt": "UK Heating Bills Surge 26%, Adding to Inflation Pressure"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/money/2026/nov/25/energy-bills-in-great-britain-to-rise-ofgem-price-cap",
+          "title": "Energy bills in Great Britain to rise 26% in January, lifting annual bills over £2,000",
+          "outlet": "The Guardian World",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-25/uk-energy-bills-rise-26-with-war-fueling-cost-of-living-squeeze",
+          "title": "UK Energy Bills Rise 26% With War Fueling Cost-of-Living Squeeze",
+          "outlet": "Bloomberg - Economics",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/e9dea6f2-dcf8-4ec5-96ec-0415694bf897?syn-25a6b1a6=1",
+          "title": "UK household energy bills to soar 26% from January",
+          "outlet": "Financial Times World",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.bloomberg.com/news/newsletters/2026-11-25/uk-heating-bills-surge-26-adding-to-inflation-pressure",
+          "title": "UK Heating Bills Surge 26%, Adding to Inflation Pressure",
+          "outlet": "Bloomberg - Markets",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "economy",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "Ofgem"
+        ],
+        "people": [],
+        "places": [
+          "Great Britain",
+          "United Kingdom"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "dj_rank": 20,
+        "dj_articles": 4
+      }
+    },
+    {
+      "id": "meta-amazon-talks-muse-block-instagram-ads",
+      "headline": "Meta and Amazon discuss a deal to connect Muse to Amazon; Muse is also lifting Instagram ads",
+      "key_facts": [
+        {
+          "fact": "Fortune reports Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block of the agent.",
+          "source_url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
+          "excerpt": "Sources: Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block"
+        },
+        {
+          "fact": "Any deal would require sign-off from both companies' CEOs, and the talks are ongoing.",
+          "source_url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
+          "excerpt": "Amazon and Meta Platforms are in ongoing discussions over a potential deal to connect Meta's popular Muse AI agent …"
+        },
+        {
+          "fact": "CNBC's sources say Muse boosts Meta's ad business by prompting Instagram users to organize saved posts in Muse, which reduces shopping friction and raises advertisers' ROI.",
+          "source_url": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
+          "excerpt": "Sources: Muse boosts Meta's ad business by prompting Instagram users to organize saved posts in Muse, reducing shopping friction and increasing advertisers' ROI"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
+          "title": "Sources: Meta and Amazon are discussing a potential deal to connect Muse to Amazon, ending Amazon's block; any deal would require a sign-off from both CEOs",
+          "outlet": "Fortune",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/24/meta-instagram-muse-ad-revenue.html",
+          "title": "Sources: Muse boosts Meta's ad business by prompting Instagram users to organize saved posts in Muse, reducing shopping friction and increasing advertisers' ROI",
+          "outlet": "CNBC",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "technology",
+        "business"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Amazon",
+          "Instagram",
+          "Fortune",
+          "CNBC"
+        ],
+        "people": [],
+        "places": []
+      },
+      "origin": "recall",
+      "salience": {
+        "techmeme_rank": 19
+      }
+    },
+    {
+      "id": "huang-return-fallout-intel-briefing-alice-huang-gop-pushback",
+      "headline": "US intel tells Congress aides Alice Huang wasn't directed by China's MSS; GOP allies vow probes",
+      "key_facts": [
+        {
+          "fact": "US intelligence officials told congressional aides there was no evidence Alice Huang was directed by China's MSS in the affair with Jensen Huang, but that she may have passed intelligence to the MSS.",
+          "source_url": "https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html?unlocked_article_code=1.TFE.MS4i.jx4l5m-ldOYd&smid=url-share",
+          "excerpt": "Sources: US intelligence officials told congressional aides Alice Huang wasn't directed by China's MSS on Jensen Huang affair, but may have passed intel to MSS"
+        },
+        {
+          "fact": "CNBC says Trump finds himself isolated in Washington over reinstating Huang, with even staunch allies vowing to probe Huang and Nvidia.",
+          "source_url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+          "excerpt": "President Trump finds himself isolated in DC over his moves to reinstate Jensen Huang as even some of his staunchest allies vow to probe Huang and Nvidia"
+        },
+        {
+          "fact": "The Financial Times reports Trump's tech allies reasserted their power by lobbying the president to defy US intelligence agencies and pressure Nvidia to reinstate Huang.",
+          "source_url": "https://www.ft.com/content/a1374617-d3a2-415a-8490-72b164eefc0e?accessToken=zwAAAaKpDeKzkdOhN0YX06JBWtOEkHKxZO78DgE.MEYCIQC20odQ4zY1U8iIgkVD5IVLhSbUTBTjr-BKZ9wSav2YrQIhAMfUbHyidQp6-umi3c3PLhqXoNSMxZwNavXWo8wcaQUa&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902",
+          "excerpt": "Trump's tech allies reasserted their power in DC by lobbying the president to defy US intelligence agencies and pressure Nvidia to reinstate Jensen Huang as CEO"
+        },
+        {
+          "fact": "Experts told the New York Times that Trump effectively overrode Nvidia's board, and that reinstating Huang before its probe ends could invite shareholder suits and political scrutiny.",
+          "source_url": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html?unlocked_article_code=1.S1E.egnY.QfAUEI4qFyhS&smid=tw-share",
+          "excerpt": "Experts say Trump effectively overrode Nvidia's board, and reinstating Jensen Huang before its probe ends could invite shareholder suits and political scrutiny"
+        },
+        {
+          "fact": "In China, Huang's return was greeted with relief, with state media saying 'The king is back!', and Taiwan hailed him as a hometown hero.",
+          "source_url": "https://www.washingtonpost.com/world/2026/11/24/king-is-back-huangs-return-nvidia-is-greeted-with-relief-asia/",
+          "excerpt": "Jensen Huang's return is greeted with relief in China, with state media saying “The king is back!”, as Asian stocks jump; Taiwan hailed him as a hometown hero"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html?unlocked_article_code=1.TFE.MS4i.jx4l5m-ldOYd&smid=url-share",
+          "title": "Sources: US intelligence officials told congressional aides Alice Huang wasn't directed by China's MSS on Jensen Huang affair, but may have passed intel to MSS",
+          "outlet": "New York Times",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
+          "title": "President Trump finds himself isolated in DC over his moves to reinstate Jensen Huang as even some of his staunchest allies vow to probe Huang and Nvidia",
+          "outlet": "CNBC",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.ft.com/content/a1374617-d3a2-415a-8490-72b164eefc0e?accessToken=zwAAAaKpDeKzkdOhN0YX06JBWtOEkHKxZO78DgE.MEYCIQC20odQ4zY1U8iIgkVD5IVLhSbUTBTjr-BKZ9wSav2YrQIhAMfUbHyidQp6-umi3c3PLhqXoNSMxZwNavXWo8wcaQUa&segmentId=7d4bcc2e-e664-92ba-62e3-5590579f1902",
+          "title": "Trump's tech allies reasserted their power in DC by lobbying the president to defy US intelligence agencies and pressure Nvidia to reinstate Jensen Huang as CEO",
+          "outlet": "Financial Times",
+          "published_at": "2026-11-25",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html?unlocked_article_code=1.S1E.egnY.QfAUEI4qFyhS&smid=tw-share",
+          "title": "Experts say Trump effectively overrode Nvidia's board, and reinstating Jensen Huang before its probe ends could invite shareholder suits and political scrutiny",
+          "outlet": "New York Times",
+          "published_at": "2026-11-23",
+          "type": "news_article",
+          "image_url": ""
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/24/king-is-back-huangs-return-nvidia-is-greeted-with-relief-asia/",
+          "title": "Jensen Huang's return is greeted with relief in China, with state media saying “The king is back!”, as Asian stocks jump; Taiwan hailed him as a hometown hero",
+          "outlet": "Washington Post",
+          "published_at": "2026-11-24",
+          "type": "news_article",
+          "image_url": ""
+        }
+      ],
+      "category": [
+        "technology",
+        "politics",
+        "world"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "China's Ministry of State Security"
+        ],
+        "people": [
+          "Jensen Huang",
+          "Alice Huang",
+          "Donald Trump"
+        ],
+        "places": [
+          "Washington",
+          "China",
+          "Taiwan"
+        ]
+      },
+      "origin": "recall",
+      "salience": {
+        "techmeme_rank": 3
+      }
+    }
+  ],
+  "story_count": 31,
+  "source_count": 148,
+  "recall_merged": true
+}

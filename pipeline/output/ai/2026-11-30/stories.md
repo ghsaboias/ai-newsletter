@@ -1,0 +1,90 @@
+# Fora da edição de 2026-11-30
+
+## Pesquisadas, fora da edição (7)
+- Indian vibe-coding startup Rocket shuts down after a $500M-valuation round collapses (Techmeme #23)
+- Internal OpenAI document: about 15% of ChatGPT chats seek life advice, NYT reports
+- SK hynix plans to break ground this year on first US DRAM fab at Intel's Ohio site, report says
+- Zelensky offers ceasefire along current front line; Trump calls it 'progress'
+- Pakistan sends troops to Saudi Arabia, the first deployment under the Mecca defense pact
+- Beijing announces Kim Jong-un will make a state visit to China at Xi Jinping's invitation (DJ 11 artigos) · via recall
+- International tribunal rejects Argentina's bid to halt the Sea Lion oil project off the Falklands (DJ 8 artigos) · via recall
+
+## Mais cobertas na janela, recusadas no recall (10 de 29)
+- Hackers invadem Cloud One, principal plataforma de nuvem da Força Aérea dos EUA (DJ 13 artigos): already in the previous edition, nothing new (Cloud One breach ran 11/27)
+- Explosão perto de escola no Afeganistão mata ao menos 10 estudantes e fere 110 (DJ 8 artigos): out of scope (accident, local explosion in Afghanistan)
+- Suprema Corte do Canadá mantém lei de Quebec contra símbolos religiosos (DJ 7 artigos): out of scope (Canadian domestic law on religious symbols, no tech or geopolitical angle)
+- Ataque israelense mata dois vigias ligados à MSF em Gaza (DJ 6 artigos): minor (two clinic guards killed in Gaza, ongoing-conflict incident with no new geopolitical development; below top 10)
+- SAP avalia cortar 10 mil vagas, 9% da força de trabalho global (DJ 6 artigos): already in the previous edition, nothing new (SAP 10,000 job cuts ran 11/27)
+- Chips Blackwell da Nvidia restritos são encontrados em data center em Xangai (DJ 5 artigos): already in the previous edition, nothing new (Blackwell rack in Shanghai)
+- Petróleo Brent sobe e fecha a US$ 96,57 após ataques na Arábia Saudita e no Irã (DJ 5 artigos): older event, no in-window development (Brent close and Jazan strike were 11/26-27, ran in previous edition)
+- Tempestades nos EUA deixam quase 1 milhão sem luz no feriado de Ação de Graças (DJ 5 artigos): out of scope (weather, Thanksgiving storms)
+- Terremoto de magnitude 5 atinge litoral da Califórnia perto de Los Angeles (DJ 5 artigos): out of scope (earthquake, no injuries)
+- Zelensky critica Trump por chamar Putin de amigo e compara a Hitler (DJ 5 artigos): already in the previous edition, nothing new (Zelensky BBC interview)
+
+## Consideradas e recusadas pelos pesquisadores
+- [ai] Aschenbrenner's leaked Situational Awareness Q3 letter goes viral; Musk, Gavin Baker react: No in-window event: the letter is dated Nov 24 and WSJ reported its 65% Q3 loss on Nov 25; the weekend X debate is reaction, not news.
+- [ai] Mercor in talks with Chinese AI labs, plans an Asia office in 2027 (The Information): In window, but the source is a single paywalled report of exploratory talks, and Mercor says China is under 1% of revenue. Slot taken by the NYT/OpenAI usage data.
+- [ai] AWS re:Invent CEO keynote with Matt Garman and Sam Altman: Agenda falls outside the horizon: Tue Dec 1 8:30 a.m. PT is 13:30 BRT, after the 10:00 BRT cutoff. Mentioned as a fact in the AWS Quick story.
+- [ai] Riverlane raises $140M Series D at $1.2B+ valuation for quantum error correction: Quantum computing hardware financing belongs to hw.
+- [ai] Jensen Huang to testify before Congress on Alice Huang and Nvidia China sales: Chips/Nvidia China belong to hw; the hearings are Tuesday and Thursday anyway, past the horizon.
+- [ai] Amazon prepares to sell its AI chips directly by 2027 (Bloomberg feature): Silicon belongs to hw; this is a feature with no in-window event.
+- [ai] Nvidia asks neoclouds for customer lists before allocating chips (The Information): Chips/compute allocation belong to hw.
+- [ai] Microchip Technology to spin off data-center unit PMC Solutions ahead of IPO: Chipmaker corporate action belongs to hw.
+- [ai] SpaceX and Tesla close in on a merger (WSJ): Non-AI company M&A belongs to world (or hw).
+- [ai] SpaceX denies WaPo report that Iran used Starlink against US forces: Military/geopolitics belongs to world.
+- [ai] Rubio memo tells diplomats to defend the CLOUD Act: Diplomacy/government data policy belongs to world, not a platform-policy action by a tech company.
+- [ai] UAE fintech Ziina raises $52M: Fintech funding belongs to world.
+- [ai] Embo emerges with $110M seed (a16z) for robot world models: Robotics belongs to hw; also announced around Nov 27-28 on the window's edge.
+- [ai] Marlowe raises $277M seed at $1.15B for non-Nvidia inference data centers: Data-center infrastructure financing belongs to hw; announced Nov 24, before the window.
+- [ai] Epochal (ex-xAI co-founders) launches with $100M for a time-stamped web data platform: Only aggregator coverage (SignalDesk) with no primary or tier-1 confirmation of an in-window announcement date.
+- [ai] Weekly open-weight model releases: ERNIE 5.5 Flash Preview, GLM-5.4, Xing4.1, Ling 3.2, Verre: Released Nov 23-26, before the window, or minor (Verre preview fine-tune). GigaChat 4 was already covered.
+- [ai] Ant Group open-sources LingSante-3.1-flash 560B medical model (Nov 28): Minor open-weight release, tracker coverage only, nothing first-of-its-kind.
+- [ai] UK court sentences The Com leader Beau-Jack Mensforth to 14.5 years: Criminal case about child exploitation, not a platform/security story about a tech company. Low signal for this beat.
+- [ai] Japan overtakes US in cyberattacks per capita amid AI-assisted attacks (FT analysis): Analysis piece with no dated in-window event.
+- [ai] Neuralink profile: ~30 implants, 40K applications (LIFE): Feature with no in-window event; brain-computer interface hardware belongs to hw/world.
+- [ai] Global crackdown on Meta smart glasses (Wired roundup): Roundup of earlier restrictions, no new in-window event.
+- [ai] Substack and Beehiiv growth slows (WSJ): Trend feature, no dated event.
+- [ai] AI firms take 8%+ of new Manhattan office leasing (NYT): Real-estate trend feature, no event.
+- [ai] Abilene AI data-center boom drains construction labor (CNBC): Feature; data-center buildout belongs to hw.
+- [ai] AI software spending lifts UK business investment (FT): Macro belongs to world; analysis, not an event.
+- [hw] Nuvacore, from ex-Apple/Nuvia chip veterans, finalizing $200M+ Series A at $2.2B led by Coatue with Arm investing: Axios embargo lifted 2026-11-30 13:00:04 UTC, seconds after the window closed (10:00 BRT); falls into the next edition's window
+- [hw] SambaNova raises $1B at $11B valuation (AK&M, Nov 30): Rehash: the Series F first close was announced July 8, 2026; no in-window event
+- [hw] XPeng IRON humanoid mass production from January 2027, one unit every 2.5 minutes: Announced at XPeng AI Day on Nov 25, before the window
+- [hw] Samsung names Hwang Sang-joon head of memory in executive reshuffle: Announced Nov 20; the Nov 29 HYPEXPLACE copy is a rehash
+- [hw] GS breaks ground on 2.4 GW Donghae AI data center (Nov 28): Already previewed as an agenda item in the Nov 27 edition; the ceremony added no new figures
+- [hw] Dutch PM Jetten to confront Trump over MATCH Act at G20; EU weighs blocking statute: Incremental to the Nov 27 edition's Dutch-government-vs-MATCH-Act story; no new decision
+- [hw] Korea's President Lee defends state chip support after USTR Section 301 tariff threat (15% up to 25%): Trade/tariff policy is owned by world; Lee's remark is a defense of existing policy, not a new decision, and the USTR report (Nov 25) predates the window
+- [hw] Abilene, Texas data center boom drains construction labor (CNBC): Feature story with no in-window event
+- [hw] SpaceX-Tesla merger talks advance (WSJ): Space/automotive conglomerate M&A not chip/robotics/compute financing; world owns
+- [hw] Neuralink profile: $1.3B raised, ~30 implants (LIFE): Profile feature, no in-window event; health/biotech owned by world
+- [hw] Imvision Innovation raises over RMB 1B Series C for on-device AI chips: Minor regional raise sourced only via TechNode feed of PEdaily; slot priority to bigger stories
+- [hw] Qisuan Guangqi photonic computing startup raises ~$75M angel round: Minor raise, Dealroom aggregator only
+- [hw] Staera Semiconductor emerges from stealth with $4.6M pre-seed for on-chip optical links: Too small
+- [hw] Unitree unveils Embodied Avatar V3.0 Guardian teleoperation rig (80 ms latency): Announced Nov 27 with unverified vendor claims and no pricing or availability; minor product update
+- [hw] TSMC roadmap at OIP Munich: N2U, A16 for AI chips, A14 in 2028: Roadmap shown at an event whose date I could not pin inside the window; A14 PDK 0.9 already reported
+- [hw] Samsung and SK hynix push long-term memory contracts as NAND prices set to fall: Market analysis piece, no discrete in-window event
+- [hw] Asian chip stocks rally Nov 30: TSMC +4.59%, SK hynix doubles buyback order: Market move; world owns markets
+- [hw] Whitmer backs Saline Township AI data center as DTE commits 1.4 GW: Single aggregator source; settlement and DTE contract appear to predate the window, so likely a rehash
+- [hw] GridAI closes Pronghorn Wyoming gas deal for AI data center power: Deal closed Nov 22, before the window
+- [hw] AWS re:Invent CEO keynote with Sam Altman (Dec 1, 8:30 a.m. PT): Starts 13:30 BRT, after the agenda horizon; mentioned inside the Amazon Trainium story
+- [world] SpaceX and Tesla near the largest merger ever (WSJ): Hardware-company M&A (rockets, EVs, robots) belongs to hw per the financing row; also a talks-stage report, deal targeted for Thursday's Tesla meeting, outside the agenda horizon.
+- [world] Jensen Huang to testify to House panels Tuesday and Senate Banking Thursday over Alice Huang and China chip sales: Nvidia/China chip sales belong to hw (chips and export controls).
+- [world] Microchip Technology to spin off its data-center unit PMC Solutions ahead of an IPO: Chipmaker financing belongs to hw.
+- [world] Riverlane raises $140M Series D at $1.2B+ valuation: Quantum hardware company financing belongs to hw.
+- [world] Anthropic cryptanalysis result and Cryptography Incident Review Group launch: AI-lab capability story belongs to ai.
+- [world] Meta agrees DSA commitments to overhaul reporting and appeals on Facebook/Instagram in the EU: Big Tech platform policy belongs to ai.
+- [world] Google expands SMS verification for automated account suspensions: Big Tech platform policy belongs to ai.
+- [world] Rubio memo tells US diplomats to defend the CLOUD Act against foreign concerns: World-owned but thin (Reuters plus The Independent only); slot went to Pakistan's Saudi deployment and Korea tariff fight.
+- [world] UAE fintech Ziina raises $52M at $500M+ valuation: World-owned non-tech funding, but a routine regional round with nothing first-of-its-kind.
+- [world] Democrats target GRAT tax loophole used by Musk, Huang and others for $20B of shares: FT analysis of a legislative plan, no dated in-window event beyond the article.
+- [world] Vertex povetacicept FDA decision for IgA nephropathy (PDUFA Nov 30): FDA extended the date to Feb 28, 2027 on Nov 24-25, before the window; no in-window event.
+- [world] FDA approves BridgeBio's Welgemda, first limb-girdle muscular dystrophy treatment: Approval dated Nov 23, before the window.
+- [world] FDA approves AbbVie's Rinvoq as first systemic treatment for vitiligo: Only found via an Indian trade aggregator dated Nov 28 with no primary/tier-1 confirmation of an in-window approval date; likely pre-window.
+- [world] Merck's oral PCSK9 Lipfendra (enlicitide) cuts LDL up to 65%: Approval predates the window; Nov 28 item is a university review article.
+- [world] Falcon 9 launches Northrop Grumman Cygnus NG-25 to the ISS; berthing Dec 1: Routine resupply flight with nothing first-of-its-kind.
+- [world] SpaceX launches USSF-380 Space Data Network satellites from Vandenberg: Seventh flight of a routine series; nothing new.
+- [world] Rocket Lab's record 19th Electron orbital launch of the year: Launched Nov 27 00:15 UTC (Nov 26 21:15 BRT), before the window; cadence record only.
+- [world] Iran rial falls past 3 million to the dollar: Incremental record low in an ongoing slide; less salient than the Starlink and Pakistan stories in the same war.
+- [world] Russia to build two more units at Iran's Bushehr nuclear plant: Single live-blog line citing Tasnim via Al Jazeera; no primary or tier-1 article found.
+- [world] Abilene AI data-center boom strains local construction labor (CNBC): Feature article with no in-window event; data-center infra leans hw.
+- [world] Japan overtakes the US in cyberattacks per capita (FT analysis): Analysis piece, no dated event; cybersecurity belongs to ai.

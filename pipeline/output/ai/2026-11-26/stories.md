@@ -1,0 +1,84 @@
+# Fora da edição de 2026-11-26
+
+## Pesquisadas, fora da edição (3)
+- ElevenLabs in early talks to raise at a $33B valuation as its ARR reaches $700M
+- Aschenbrenner's Situational Awareness fund lost 65% in Q3, still up 88.5% for the year through September (Techmeme #16) · via recall
+- Amodei rejects 'surrendering free will' to AI and calls rival CEOs' positioning 'vibes-based' (Techmeme #17) · via recall
+
+## Mais cobertas na janela, recusadas no recall (10 de 30)
+- Exército dos EUA detona 68 barris de azida de chumbo em Iowa nesta quarta (DJ 11 artigos): out of scope (US Army munitions disposal in Iowa, local safety story, no tech or geopolitical angle)
+- Austrália aprova lei que prevê multas bilionárias para big techs (DJ 9 artigos): already in the previous edition, nothing new
+- Incêndio após caminhão-tanque tombar no Cairo deixa ao menos 30 mortos (DJ 8 artigos): out of scope (accident)
+- OpenAI publica preprint que fixa expoente da multiplicação de matrizes em 9/4 (DJ 8 artigos): already in the previous edition, nothing new
+- EUA propõem tarifas de até 20% sobre China e mais 14 parceiros comerciais (DJ 7 artigos): already in the previous edition (USTR tariff proposal); in-window reactions are in the added follow-up story
+- Mais dois petroleiros bateram em minas em Ormuz, diz Guarda Revolucionária (DJ 7 artigos): already in the previous edition, nothing new
+- EUA não veem prova de que MSS chinês direcionou Alice Huang a iniciar o caso (DJ 6 artigos): already in the previous edition, nothing new
+- Hackers invadem sistema de inteligência aberta da CIA, ODNI e NGA (DJ 6 artigos): already in the previous edition, nothing new
+- Nvidia reconduz Jensen Huang a CEO 11 dias após renúncia (DJ 6 artigos): older event (reinstatement Nov 23), no in-window development beyond the Huang stories already kept
+- Tidal vai banir músicas 100% geradas por IA a partir de 9 de dezembro (DJ 6 artigos): already in the previous edition, nothing new
+
+## Consideradas e recusadas pelos pesquisadores
+- [ai] Google Research's Cogentic posts six Gemini 4-written math papers incl. unconditional factoring: Commit at 10:11 UTC Nov 25, ~3h before the window opened; folded as context into the Aaronson cryptography story instead of a standalone slot
+- [ai] OpenAI and Anthropic post VP ≠ VNP proofs: Posted Nov 23, before the window
+- [ai] Dario Amodei rejects 'surrendering free will' to AI, accuses rival CEOs of vibes-based positioning: In-window and widely covered but a rhetorical spat with no new capability or policy; slot went to Anthropic's Rust migration and the AGs/Character.AI story
+- [ai] NY Gov. Hochul signs five-year ban on AI chatbot toys: Not a first: California signed a four-year ban in September; lower novelty than the Character.AI data auction fight
+- [ai] OpenAI merges ChatGPT Chat and Work tabs with shared usage meter for some Pro users: Small test rollout to a few Pro users; minor
+- [ai] OpenAI tests Private Inference within OpenAI Private Intelligence (Altman post): Limited test with a small group of customers, few details; minor
+- [ai] Apple removes MiniMax's Talkie from the App Store worldwide over sexual content: Removal reported as happening last week and TBIJ investigation dated Nov 24; no clear in-window event
+- [ai] Dragos says unidentified parties accessed confidential data submitted to MiniMax: Only Reuters (blocked) and an aggregator in the scan; couldn't confirm details from a fetchable tier-1 source; slot taken by 1Password and ARTEX security stories
+- [ai] WhatsApp rolls out scheduled messages in individual and group chats: Routine consumer feature; WhatsApp feature already ran in previous edition (sound stickers)
+- [ai] Baidu open-sources ERNIE 5.5 Flash Preview under Apache 2.0: Model introduced via cloud two weeks earlier; preview open-weighting with no first-ever element
+- [ai] Cognition launches SWE-2.1 coding model on Kimi K3: Routine incremental model update; announced around Nov 24-25 boundary
+- [ai] JetBrains Mellum2.1 Instruct, KRAFTON Raon-1 mini, Ant Ling-3.2-air, SenseNova-RoboRSI-27B open models: Routine small open-model releases with nothing first-ever
+- [ai] Thariq Shihipar joins OpenAI from Anthropic: Single hire; low signal
+- [ai] Every raises $17.5M Series A at $110M valuation: Small round for an AI media/consulting company; minor
+- [ai] Situational Awareness hedge fund lost 65% in Q3: Hedge fund performance is finance/markets — world cluster
+- [ai] a16z in talks to raise ~$20B across new funds: VC fundraise, not an AI-lab round — world cluster
+- [ai] Amazon loses court challenge to CPSC recall order for FBA products: Minor regulatory ruling; lower salience than chosen platform stories
+- [ai] Nvidia/Jensen Huang reinstatement fallout (DPA, DOJ, Rubio), Nvidia halts SE Asia shipments, B300 glut, Chinese-owned California buyers: Chips/export controls and Nvidia — hw cluster
+- [ai] FCC authorizes SpaceX Starmind 1M-satellite space data center constellation: Space / compute infrastructure — world/hw cluster
+- [ai] Neuralink gets FDA approval for LINK pivotal ALS trial: Health/medical devices — world cluster
+- [ai] Musk pledges two SpaceX shares per US child: Space company / philanthropy — world cluster
+- [ai] Memory chip shortage war rooms; ASML CEO argues against China cutoff; Bridge Data Centres loan stall: Semiconductors and data-center financing — hw cluster
+- [ai] Nasdaq rebounds from 4.7% intraday drop; S&P software vs semis YTD: Markets — world cluster
+- [ai] Agenda search: AI events before 2026-11-27 10:00 BRT: Found only minor conferences and meetups (Economist AI Innovation Asia, Frontria symposium); nothing high-profile in the beat
+- [hw] FCC authorizes SpaceX 'Starmind' constellation of up to 1M satellites for space data centers: Space story; the boundary table assigns space to world. Deferred to world despite the data-center angle.
+- [hw] Neuralink gets FDA approval for LINK pivotal BCI trial in ALS patients: Medical device and health regulation belong to world.
+- [hw] Z.ai's GLM-5.5 delayed by US chip curbs and distillation crackdown (Reuters): Model release and capabilities belong to ai.
+- [hw] CNBC: thousands of B300s hit the market after US curbs on remote access: Already covered on 2026-11-25 (Asian neoclouds dumping B300 capacity). Folded the new development into the Nvidia SE Asia halt and loan-freeze stories.
+- [hw] Rubio not involved in Huang reinstatement and angry at his return (CBS): Palace-intrigue detail. The stronger in-window Huang developments (DPA scoop, DOJ no-probe) took the slot.
+- [hw] WSJ: memory shortage drives procurement war rooms, some chip prices up 10x: Trend feature with no dated in-window event.
+- [hw] Nasdaq 100 recovers from a 4.7% drop; Nvidia down 3.9%: Markets belong to world. The Nvidia close is used as a fact in the Huang story.
+- [hw] TSMC files for $22.6B 2nm fab in Brazos County, Texas: JETI filing on Nov 23-24, before the window. Later coverage (Tom's Hardware Nov 26) only repackages it.
+- [hw] Iluvatar CoreX raises $850M in Hong Kong share placement: The placement happened in July 2026. The AKM item from Nov 26 is a rehash.
+- [hw] Simplexity Robotics raises $100M led by Ant Group at $1.6B valuation: Reported Nov 22-24 (Bloomberg, DealStreetAsia), before the window.
+- [hw] Axelera AI in talks to raise $400M: Bloomberg report on Nov 23-24, before the window. Talks only.
+- [hw] Applied Digital signs 150 MW, 18-year hyperscaler lease ($5.4B): Announced Nov 23, before the window.
+- [hw] Avicena raises $100M Series C for microLED optical interconnects: Announced Nov 24, before the window.
+- [hw] XPeng IRON humanoid debut, mass production January 2027: Already covered on 2026-11-25. The Nov 26 GlobeNewswire release adds only a 2.5-minute line rate and the 2,250 TOPS spec.
+- [hw] EngineAI pledges at least 1B yuan with industry funds for developer partners: Minor developer-ecosystem fund (Global Times). Low signal for the reader.
+- [hw] Xingsi Semiconductor gets CSRC filing approval for Hong Kong IPO: The CSRC notice is dated Nov 20, before the window. Small satellite-baseband chip IPO prep.
+- [hw] TSMC holds 75% of pure foundry market in Q3 2026, Samsung 6%: Market-share data compilation, not a dated event. Secondary sourcing.
+- [hw] 8-inch foundries hit full utilization on AI data-center power-chip demand (ETNews): Trend report with no specific in-window event.
+- [hw] Agenda: Amkor/Cadence/NXP/SK hynix earnings on a chip calendar: The siliconanalytica calendar mixes past dates (Q3 earnings already released). No high-profile hw event confirmed for Nov 26-27 10:00 BRT. US markets are closed for Thanksgiving.
+- [world] Hegseth and Pentagon officials discussed using the Defense Production Act to pressure Nvidia's board to reinstate Jensen Huang (WaPo): Part of the Nvidia/Huang reinstatement saga; Nvidia story owned by hw; previous edition already ran Huang fallout
+- [world] Rubio not involved in Huang reinstatement; DOJ did no formal probe; no evidence MSS directed Alice Huang: Nvidia/Huang saga, hw owner; previous edition covered the intel briefing
+- [world] CBS: Nvidia sells top chips to Chinese-owned California firms; Nvidia halts AI server shipments to four Southeast Asian countries (FT): Semiconductor export controls, owned by hw
+- [world] US chip curbs stall billions in data center loans tied to ByteDance, Alibaba, Tencent: Data-center financing / export controls, owned by hw
+- [world] ASML CEO argues against cutting China off: ASML/export controls, owned by hw
+- [world] Z.ai GLM-5.5 delayed by US rules and distillation curbs: AI model story, owned by ai
+- [world] 1Password breach via employee GitHub account; Microsoft says China/NK groups use ARTEX: Security breaches at tech/internet companies, owned by ai
+- [world] NY Gov. Hochul signs 5-year ban on AI chatbot toys; 42 AGs oppose Character.AI data auction: AI-app/platform policy, owned by ai
+- [world] ElevenLabs early talks at $33B; a16z raising ~$20B; Every raises $17.5M: AI/VC funding, owned by ai
+- [world] Iran tightens Hormuz control; LNG carrier explosion and Hong Kong-flagged tanker under fire (Nov 25): Continuation of the Hormuz mine campaign the previous edition covered; no step-change, slot went to North Korea/UK defense stories
+- [world] Russian ballistic missiles hit Kyiv shopping center, 7 injured; 10 killed across Ukraine: Recurring overnight strike with no first-ever element; Ukraine-war slot used for North Korea's aid suspension
+- [world] Russia and Ukraine exchange war dead (250 for 22): Routine repatriation; minor
+- [world] Witkoff/Kushner meet Putin in Moscow after Abu Dhabi talks: Ilkha/Vestinger articles dated Nov 26 repackage the Nov 12 Kremlin meeting and Oct 21 St Petersburg trip; no in-window meeting found
+- [world] FDA approves Rinvoq as first systemic pill for nonsegmental vitiligo: Approval announced Nov 23, before the window
+- [world] FDA approves PolyPid's Bacfenssi for surgical site infections; Lupin/Cipla generic approvals: Minor, low reader salience
+- [world] Roche's Wilserdly (giredestrant) approved for early breast cancer: Approved Monday Nov 23, before window
+- [world] Isar Aerospace Spectrum Flight 3 window opens Nov 26 20:00 UTC: No confirmed launch date; window runs to Feb 2027 and trackers list it TBC/December, so it fails the agenda confirmation test
+- [world] Rocket Lab Electron launches 14th StriX satellite Nov 27 00:05 UTC: Routine commercial launch, nothing first-of-kind
+- [world] Fed Beige Book: 8 of 12 districts report growth; Dec hike 98% priced: Folded into the markets story rather than its own slot
+- [world] Shein's slow India start under Reliance (Sensor Tower): Analysis piece, no in-window event
+- [world] Amazon loses court challenge to CPSC recall order: Big Tech platform regulation, owned by ai; minor
