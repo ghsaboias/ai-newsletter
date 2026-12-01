@@ -627,15 +627,19 @@ def pushed_text(day_dir, pushed_at):
         return os.path.exists(path) and datetime.datetime.fromtimestamp(os.path.getmtime(path), datetime.timezone.utc) <= grace
 
     text = open(final, encoding="utf-8").read()
+    title = text.split("\n", 1)[0]  # the push step sets the title prefix
+    body = open(raw, encoding="utf-8").read().split("\n", 1)
+    raw_text = title + "\n" + (body[1] if len(body) > 1 else "")
     if before_push(final):
         return text, "edition-final.md + paywall-teaser.md as pushed"
     if before_push(raw):
-        title = text.split("\n", 1)[0]  # the push step sets the title prefix
-        body = open(raw, encoding="utf-8").read().split("\n", 1)
-        return title + "\n" + (body[1] if len(body) > 1 else ""), \
-            "edition.md + paywall-teaser.md (edition-final.md was rewritten after the push)"
-    return text, ("edition-final.md + paywall-teaser.md; both local copies are newer than the push, "
-                  "so edits copied back into them don't show here")
+        return raw_text, "edition.md + paywall-teaser.md (edition-final.md was rewritten after the push)"
+    # file times don't tell (the copies came through git): the copy-backs all went
+    # to edition-final.md, so where the two differ edition.md is the pushed text
+    if norm(raw_text) == norm(text):
+        return text, "edition-final.md + paywall-teaser.md (file times inconclusive; edition.md matches it)"
+    return raw_text, ("edition.md + paywall-teaser.md (file times inconclusive; it differs from "
+                      "edition-final.md, where review sessions copied edits back)")
 
 
 def generator_rev(before):
