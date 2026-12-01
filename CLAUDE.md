@@ -9,6 +9,7 @@ newsletters/
   ai/                          # AI & Tech newsletter (default)
     config.sh                  # clusters, byline, tools, title prefix
     prompts/RESEARCH.md        # research brief (injected into the researcher agents)
+    edits/<date>.md            # raw log of the review's edits, pushed → sent (edit-log.py)
   ma/                          # M&A newsletter (dormant)
 .claude/agents/                # the in-session pipeline:
                                #   researcher-{ai,hw,world}, recall-triage, generator,

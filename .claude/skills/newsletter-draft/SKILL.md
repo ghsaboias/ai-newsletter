@@ -198,6 +198,9 @@ editor are what the agents learn from. If a post can't be pulled it falls back t
 python3 /Users/guilherme/ai-newsletter/pipeline/tools/prev-editions.py <DATE>
 # prints the PREV list, most recent first, one 'YYYY-MM-DD: path' per line,
 # or '(nenhuma)' — paste into the prompts below
+python3 /Users/guilherme/ai-newsletter/pipeline/tools/edit-log.py
+# logs the edits to every sent edition that has no log yet, in
+# newsletters/ai/edits/; a failure here is not a reason to halt
 ```
 
 ```
