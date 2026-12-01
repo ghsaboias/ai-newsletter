@@ -1773,3 +1773,13 @@ https://www.youtube.com/watch?v=TbKkN1cesTo
 **Taking On Apple & Building a Cult Following | Carl Pei, Nothing**
 Carl Pei, cofundador e CEO da Nothing e cofundador da OnePlus, relata sua trajetória na indústria de hardware ao longo de quase duas décadas. Pei detalha as táticas não convencionais de marketing de guerrilha, os desafios de fabricação na cadeia de suprimentos asiática, a disciplina operacional extrema necessária para manter uma startup de dispositivos físicos viva e a estratégia para competir em um mercado dominado por gigantes como Apple e Samsung
 https://www.youtube.com/watch?v=pm3fH88zpMQ
+
+## 2026-12-01
+
+**OpenAI, Anthropic, and the Race to Build a Lasting Advantage**
+Martin Casado, sócio-geral da gestora de venture capital Andreessen Horowitz (a16z), e Andrey Fradkin, professor de economia na Boston University e pesquisador visitante em Stanford (com passagens por empresas como Airbnb, Amazon e Meta), discutem o vocabulário de defensibilidade e efeitos de rede. O objetivo do diálogo é confrontar o rigor teórico dos modelos econômicos formais com a realidade prática de investimento e operação em startups de tecnologia, especialmente no contexto de inteligência artificial
+https://www.youtube.com/watch?v=F-mPAkW9QoE
+
+**Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair**
+Dr. David Sinclair, geneticista e professor de genética na Harvard Medical School, autor do livro Lifespan e cofundador da Life Biosciences, discute avanços no tratamento do envelhecimento biológico, os resultados preliminares dos primeiros testes clínicos em humanos de reprogramação epigenética, o desenvolvimento de pequenas moléculas orais (SL-100), a convergência entre biotecnologia e inteligência artificial e a necessidade de reformulação no financiamento da pesquisa científica. Participam da conversa Peter H. Diamandis (fundador do XPRIZE e da Fountain Life), Dave Blundin (fundador da Link Ventures), Salim Ismail (fundador da OpenExO) e Dr. Alexander Wissner-Gross (cientista da computação e fundador da Reified)
+https://www.youtube.com/watch?v=svdww-tW3Ys
