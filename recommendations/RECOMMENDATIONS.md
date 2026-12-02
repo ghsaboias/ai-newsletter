@@ -1783,3 +1783,13 @@ https://www.youtube.com/watch?v=F-mPAkW9QoE
 **Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair**
 Dr. David Sinclair, geneticista e professor de genética na Harvard Medical School, autor do livro Lifespan e cofundador da Life Biosciences, discute avanços no tratamento do envelhecimento biológico, os resultados preliminares dos primeiros testes clínicos em humanos de reprogramação epigenética, o desenvolvimento de pequenas moléculas orais (SL-100), a convergência entre biotecnologia e inteligência artificial e a necessidade de reformulação no financiamento da pesquisa científica. Participam da conversa Peter H. Diamandis (fundador do XPRIZE e da Fountain Life), Dave Blundin (fundador da Link Ventures), Salim Ismail (fundador da OpenExO) e Dr. Alexander Wissner-Gross (cientista da computação e fundador da Reified)
 https://www.youtube.com/watch?v=svdww-tW3Ys
+
+## 2026-12-02
+
+**Anthropic Hits the Brakes, SpaceX Gets 1 Million Satellites, and AI’s Encryption Scare | EP #318**
+Discussão entre Peter H. Diamandis (fundador da XPRIZE e Singularity University), Salim Ismail (fundador da Open ExO), Dave Blundin (GP da Link Ventures), Dr. Alexander Wissner-Gross (AWG, cientista da computação e fundador da Reified) e Emad Mostaque (fundador da Intelligent Internet e ex-CEO da Stability AI) sobre as recentes quebras de paradigmas em criptografia por IA, a proposta de desaceleração da Anthropic, a aprovação do projeto Starmind da SpaceX para 1 milhão de satélites e novas fronteiras na física e biologia computacional
+https://www.youtube.com/watch?v=k4hlccDXyIM
+
+**What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas**
+Alex Imas e Tyler Cowen avaliam a aceleração das capacidades de inteligência artificial a partir de relatórios recentes do setor (como o relatório da METR) e declarações da comunidade de segurança de IA (incluindo Paul Christiano)
+https://www.youtube.com/watch?v=g_67TmQ8lGY
