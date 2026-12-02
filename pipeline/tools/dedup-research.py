@@ -81,6 +81,15 @@ def main():
             continue
         k, reason = hit
         loser, winner = (k, st) if richness(st) > richness(k) else (st, k)
+        # Only the dropped copy found the document: the kept story takes it,
+        # with the source rows it points at.
+        if loser.get("primary_source") and not winner.get("primary_source"):
+            winner["primary_source"] = loser["primary_source"]
+            docs = {p.get("url") for p in loser["primary_source"]}
+            have = {s.get("url") for s in winner.get("sources", [])}
+            winner.setdefault("sources", []).extend(
+                s for s in loser.get("sources", [])
+                if s.get("url") in docs and s.get("url") not in have)
         if loser is k:
             kept[kept.index(k)] = st
         dups.append((loser["_cluster"], loser["headline"], winner["_cluster"],

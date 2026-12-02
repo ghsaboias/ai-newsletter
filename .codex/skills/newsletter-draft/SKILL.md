@@ -436,7 +436,7 @@ Não use `nohup`, `&` ou encerre a tarefa com o ingest ainda em andamento.
 
 ```bash
 D=/Users/guilherme/ai-newsletter/pipeline/output/ai/<DATE>
-[ -f "$D/links.json" ] || /Users/guilherme/ai-newsletter/pipeline/ingest.sh <DATE> --execute
+[ -f "$D/links.json" ] || /Users/guilherme/ai-newsletter/pipeline/ingest.sh <DATE> --execute 2>&1 | tee "$D/ingest.log"
 if [ -s "$D/links.json" ] && [ "$(jq 'length' "$D/links.json")" -gt 0 ]; then
   echo "OK ingest: $(jq 'length' "$D/links.json") DJ link mappings"
 else
@@ -447,6 +447,12 @@ fi
 `HALT` → stop. This creates ~1 `auto_created` DJ news page per story **now, before
 review** — the orphan-page risk for any story later cut in review is **accepted**
 (decision (c)).
+
+Ingest also takes each story's `primary_source` (the document research wrote the
+story from) through the platform's own checks and creates the DJ page with it, so
+the page needs no later rewrite. An entry that fails a check is dropped and the
+story is ingested without it; that is not a failure of the run. The
+`📎 primary source dropped (…)` lines of `ingest.log` go in the roll-up.
 
 `ingest.sh --execute` also revalidates every deduped `dailyjournal.news/news/...`
 path in `links.json` via Daily Journal's `/api/revalidate`. If that revalidation
@@ -530,6 +536,7 @@ echo "=== Draft Complete: <DATE> ==="
 [ -f "$D/edition.md" ]         && echo "  Edition:    $(grep -c '^### ' "$D/edition.md") grandes, $(grep -c '^#### ' "$D/edition.md") clusters/leia-também"
 [ -f "$D/sources.json" ]  && echo "  Sources:    $(jq '.source_count' "$D/sources.json") entities, $(jq '.url_count' "$D/sources.json") urls"
 [ -f "$D/links.json" ]    && echo "  Ingest:     $(jq 'length' "$D/links.json") DJ pages (executed)"
+[ -f "$D/ingest.log" ]    && echo "  Primary:    $(grep -c '📎 primary source: ' "$D/ingest.log") documents accepted, $(grep -c '📎 primary source dropped' "$D/ingest.log") dropped" && grep '📎 primary source dropped' "$D/ingest.log"
 [ -f "$D/paywall-meta.json" ] && echo "  Paywall:    $(jq '.teasers|length' "$D/paywall-meta.json") teasers"
 [ -f "$D/substack-draft.json" ]  && echo "  Draft:      $(jq -r '.url' "$D/substack-draft.json")"
 [ -f "$D/repetition.json" ] && echo "  Repetition: $(jq -r '"\(.issues|length) issues (high \([.issues[]|select(.severity=="high")]|length) / med \([.issues[]|select(.severity=="medium")]|length) / low \([.issues[]|select(.severity=="low")]|length))"' "$D/repetition.json") (advisory)"

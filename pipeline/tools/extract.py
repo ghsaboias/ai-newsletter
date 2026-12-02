@@ -2,7 +2,7 @@
 """extract.py — deterministic half of the research→sources.json extract step.
 
   skeleton  — one entity per research.json story: its source URLs with their
-              metadata, category and entities, written to
+              metadata, category, entities and primary source, written to
               sources-skeleton.json with the prose fields empty.
   merge     — combine sources-skeleton.json + sources-prose.json (the
               agent-written prose fields) into the final sources.json,
@@ -76,6 +76,10 @@ def cmd_skeleton(day_dir: Path, date: str) -> int:
             "sources": srcs,
             "_story": title,
         })
+        # The story's document, as research found it: ingest checks it and
+        # creates the news page with it.
+        if story.get("primary_source"):
+            entities[-1]["primary_source"] = story["primary_source"]
 
     out = {
         "date": date,

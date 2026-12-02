@@ -9,7 +9,7 @@
 #   → prints the brief path on stdout; a one-line summary on stderr
 #
 # Content, in order: newsletters/<topic>/prompts/RESEARCH.md with {{DATE}} /
-# {{PREV_DATE}} / {{WINDOW_HOURS}} / {{NEXT_DATE}} substituted, the previous edition's headlines (most recent
+# {{PREV_DATE}} / {{WINDOW_HOURS}} / {{NEXT_DATE}} / {{DJ_DIR}} substituted, the previous edition's headlines (most recent
 # earlier day with research.json, up to 7 days back), the Techmeme scan, and
 # the MINI MODE cap when asked. Idempotent: an existing techmeme.md is reused
 # (same landscape for a re-run); the brief itself is always rewritten.
@@ -62,7 +62,8 @@ fi
 
 {
   sed -e "s/{{DATE}}/$DATE/g" -e "s/{{PREV_DATE}}/$PREV_DATE/g" \
-      -e "s/{{WINDOW_HOURS}}/$WINDOW_HOURS/g" -e "s/{{NEXT_DATE}}/$NEXT_DATE/g" "$PROMPT"
+      -e "s/{{WINDOW_HOURS}}/$WINDOW_HOURS/g" -e "s/{{NEXT_DATE}}/$NEXT_DATE/g" \
+      -e "s|{{DJ_DIR}}|$DJ_DIR|g" "$PROMPT"
   printf '\n---\n\n**Date:** %s\n**Research window:** %s 10:00 BRT → %s 10:00 BRT (%sh)\n**Agenda horizon (next edition):** %s 10:00 BRT\n' "$DATE" "$PREV_DATE" "$DATE" "$WINDOW_HOURS" "$NEXT_DATE"
   printf '\n**Previous edition headlines (%s — skip unless genuinely new development):**\n%s\n' "$PREV_DATE" "$PREV_HEADLINES"
   printf '\n**Pre-research scan** (Techmeme, fetched once for all three clusters — review before searching):\n\n%s\n' "$SCAN"
