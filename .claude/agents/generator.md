@@ -73,4 +73,12 @@ Por: Guilherme Saboia e Vinicius Gushiken
 - Manchete com [trecho principal](url)
 ```
 
-Responda só com uma linha: quantas histórias entraram em cada parte e quantas ficaram de fora, e o motivo de cada história com `salience` que ficou de fora.
+**Os cortes.** Toda história do `research.json` que ficou fora da edição leva um motivo, gravado no caminho de cortes que a task indica:
+
+```json
+{"excluded": [{"id": "<id da história no research.json>", "reason": "<o motivo, uma frase>"}]}
+```
+
+O motivo diz por que a história não vale o tempo do leitor hoje, nos termos da curadoria acima (já contada por outra história da edição, conclusão preliminar, sem fato novo, perdeu a vaga no Leia também para fatos fechados…). É o que o Gui lê ao revisar a seleção, então seja específico. Sem histórias de fora, grave `{"excluded": []}`.
+
+Responda só com uma linha: quantas histórias entraram em cada parte e quantas ficaram de fora.

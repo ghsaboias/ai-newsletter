@@ -207,7 +207,7 @@ python3 /Users/guilherme/ai-newsletter/pipeline/tools/edit-log.py
 Agent({
   description: "edition: research → edition.md",
   subagent_type: "generator",
-  prompt: "Date: <DATE> (<dia da semana>).\nPesquisa do dia (research.json): <DAY_DIR>/research.json\nEdições anteriores, da mais recente para a mais antiga:\n<the PREV list, one 'YYYY-MM-DD: path' per line — or '(nenhuma)'>\nPrincípios editoriais: /Users/guilherme/ai-newsletter/CLAUDE.md (seção \"Editorial Principles\")\nEscreva a edição em: <DAY_DIR>/edition.md"
+  prompt: "Date: <DATE> (<dia da semana>).\nPesquisa do dia (research.json): <DAY_DIR>/research.json\nEdições anteriores, da mais recente para a mais antiga:\n<the PREV list, one 'YYYY-MM-DD: path' per line — or '(nenhuma)'>\nPrincípios editoriais: /Users/guilherme/ai-newsletter/CLAUDE.md (seção \"Editorial Principles\")\nEscreva a edição em: <DAY_DIR>/edition.md\nGrave os motivos dos cortes em: <DAY_DIR>/exclusions.json"
 })
 Agent({                                    # FULL RUN ONLY — gated later at Step 3a
   description: "Extract sources → sources.json",

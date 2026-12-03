@@ -2,7 +2,8 @@
 """story-list.py — the day's stories left out of the edition, for Gui.
 
 Sent with the draft URL so Gui reviews the selection next to the draft: what
-the writer left out of the research, the window's most-covered stories the
+the writer left out of the research (with the writer's reason, from
+exclusions.json), the window's most-covered stories the
 recall check rejected, and what the researchers considered and dropped. Every
 story carries its reason and coverage. Reads only files the run already wrote;
 makes no calls.
@@ -88,10 +89,12 @@ def main():
     # 1. Researched, left out by the writer
     used = {url_story[u]["id"] for i in edition_items(edition) for u in i["urls"] if u in url_story}
     left = [st for st in stories if st["id"] not in used]
+    why = {e.get("id"): e.get("reason", "") for e in (load(d / "exclusions.json") or {}).get("excluded", [])}
     out.append(f"## Pesquisadas, fora da edição ({len(left)})")
     for st in left:
         origin = " · via recall" if st.get("origin") == "recall" else ""
-        out.append(f"- {st['headline']}{coverage(st.get('salience'))}{origin}")
+        reason = f": {why[st['id']]}" if why.get(st["id"]) else ": (sem motivo registrado)"
+        out.append(f"- {st['headline']}{coverage(st.get('salience'))}{origin}{reason}")
     if not left:
         out.append("- (nenhuma)")
 

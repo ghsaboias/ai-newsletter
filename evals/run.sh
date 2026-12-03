@@ -79,7 +79,8 @@ Pesquisa do dia (research.json): $RUN/research.json
 Edições anteriores, da mais recente para a mais antiga:
 ${PREVLIST:-(nenhuma)}
 Princípios editoriais: $REPO/CLAUDE.md (seção \"Editorial Principles\")
-Escreva a edição em: $RUN/edition.md"
+Escreva a edição em: $RUN/edition.md
+Grave os motivos dos cortes em: $RUN/exclusions.json"
 fi
 if [[ "$STAGE" =~ ^(all|edition|score)$ ]] && [ -s "$RUN/edition.md" ]; then
   python3 "$REPO/pipeline/tools/check-links.py" "$RUN/edition.md" "$RUN/research.json" \
