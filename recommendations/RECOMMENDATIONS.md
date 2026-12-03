@@ -1793,3 +1793,13 @@ https://www.youtube.com/watch?v=k4hlccDXyIM
 **What History Tells Us About the AI Revolution | Tyler Cowen & Alex Imas**
 Alex Imas e Tyler Cowen avaliam a aceleração das capacidades de inteligência artificial a partir de relatórios recentes do setor (como o relatório da METR) e declarações da comunidade de segurança de IA (incluindo Paul Christiano)
 https://www.youtube.com/watch?v=g_67TmQ8lGY
+
+## 2026-12-03
+
+**Cyberattacks Used to Take Months. AI Can Do It in Minutes.**
+O cofundador e CTO da Wiz, Ami Luttwak, discute com os sócios-gerais da a16z, Zane Lackey e Sarah Wang, a emergência de ataques cibernéticos agênticos e o fenômeno denominado "Black October", marcado pela aceleração sem precedentes no ciclo de descoberta, exploração e automação de vulnerabilidades por inteligência artificial
+https://www.youtube.com/watch?v=PbD9pVXxsYM
+
+**The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct**
+Noah Shinn, fundador e CEO da Instinct, detalha a tese de produto, o modelo de negócios e a estratégia de distribuição de seu assistente pessoal de IA em conversa com David Senra. Shinn fundou a Instinct há cerca de um ano, após trabalhar na startup de IA corporativa Sierra, e defende uma abordagem radicalmente orientada à experiência do usuário, à inteligência social e ao alinhamento absoluto de confiança
+https://www.youtube.com/watch?v=nhFOmdl9X60
