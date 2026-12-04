@@ -17,6 +17,9 @@ import re
 import urllib.request
 from html.parser import HTMLParser
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from substack_seo import seo_fields  # noqa: E402
+
 # Publication user ID — byline author for all posts
 PUB_USER_ID = 473611573
 
@@ -548,9 +551,14 @@ def post_draft(html_file, sid, pub_host, paywall_meta_file=None, banner_file=Non
     print(f"  Subtitle: {subtitle[:80]}{'...' if len(subtitle) > 80 else ''}")
     print(f"  Nodes:    {len(pm_doc['content'])} top-level ProseMirror nodes")
 
+    seo_title, seo_description = seo_fields(title, subtitle)
+    print(f"  SEO:      {seo_title}")
+
     payload = {
         "draft_title": title,
         "draft_subtitle": subtitle,
+        "search_engine_title": seo_title,
+        "search_engine_description": seo_description,
         "draft_body": draft_body,
         "draft_bylines": [{"id": PUB_USER_ID}],
         "draft_section_id": None,

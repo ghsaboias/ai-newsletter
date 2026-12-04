@@ -201,6 +201,9 @@ python3 /Users/guilherme/ai-newsletter/pipeline/tools/prev-editions.py <DATE>
 python3 /Users/guilherme/ai-newsletter/pipeline/tools/edit-log.py
 # logs the edits to every sent edition that has no log yet, in
 # newsletters/ai/edits/; a failure here is not a reason to halt
+python3 /Users/guilherme/ai-newsletter/pipeline/tools/substack_seo.py sync
+# refreshes the sent posts' search-engine title/description from their final
+# subtitle; a failure here is not a reason to halt
 ```
 
 ```
