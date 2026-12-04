@@ -4,16 +4,17 @@
 Substack keeps two hidden SEO fields per post, search_engine_title (the page's
 <title>) and search_engine_description (<meta name="description">). Left empty,
 search engines see only the date title. seo_fields() builds both from the post's
-title and subtitle, deterministically; substack_post.py sets them on every new
+title and subtitle, deterministically (title: the first headline, with
+" | Daily Journal Tech" when it fits in 60, alone up to 70, else cut to 60); substack_post.py sets them on every new
 draft, and `sync` sets them on the published posts.
 
 The fields are not draft_* fields: a PUT /api/v1/drafts/<id> carrying only them
 changes the live post in place. Nothing here calls publish, so no email goes out.
 
 sync walks the public archive and, per edition, fills a field that is empty or
-that this tool wrote earlier (description starts with DESC_PREFIX) and no longer
-matches the post, e.g. after the subtitle was edited before the send. A value
-someone wrote by hand is never overwritten. Posts that are not editions (no
+that this tool wrote earlier (description starts with DESC_PREFIX, or a title
+ending in SUFFIX) and no longer matches the post, e.g. after the subtitle was
+edited before the send. A value someone wrote by hand is never overwritten. Posts that are not editions (no
 "Bem-vindo(a)" in the title) are skipped.
 
 Usage:
@@ -36,14 +37,18 @@ sys.path.insert(0, HERE)
 
 BRAND = "Daily Journal Tech"
 DESC_PREFIX = "Newsletter de tecnologia e IA em português."
-TITLE_MAX, DESC_MAX = 60, 160
+SUFFIX = f" | {BRAND}"
+TITLE_MAX, TITLE_WHOLE_MAX, DESC_MAX = 60, 70, 160
 MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
           "agosto", "setembro", "outubro", "novembro", "dezembro"]
 ABBR = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 EDITION = re.compile(r"Bem-vindo\(a\) a (?:[\w-]+, )?(\d{1,2})º? de (\w+) de (\d{4})", re.I)
 # Words a cut headline should not end on.
 DANGLING = {"a", "à", "ao", "aos", "as", "o", "os", "e", "de", "da", "das", "do", "dos",
-            "em", "na", "nas", "no", "nos", "por", "para", "com", "que", "um", "uma", "se"}
+            "em", "na", "nas", "no", "nos", "por", "para", "com", "que", "um", "uma", "se",
+            "às", "após", "até", "contra", "desde", "entre", "sem", "sobre", "pelo", "pela",
+            "pelos", "pelas", "seu", "sua", "seus", "suas", "mais", "como"}
+SENTENCE = re.compile(r"(?<=[.?!])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ\"“])")
 BRT = datetime.timezone(datetime.timedelta(hours=-3))
 
 
@@ -61,6 +66,8 @@ def headlines(subtitle):
     if not s:
         return []
     parts = s.split("|") if "|" in s else s.split(";")
+    # older subtitles chain sentences or questions: each one is a headline
+    parts = [q for p in parts for q in SENTENCE.split(p)]
     out = []
     for p in parts:
         p = re.sub(r"^e\s+", "", p.strip()).strip(" .;,")
@@ -90,17 +97,23 @@ def seo_fields(title, subtitle, post_date=None):
         return (f"{BRAND}: newsletter de tecnologia e IA{when}",
                 f"{DESC_PREFIX} Big techs, chips, startups e inteligência artificial, "
                 f"de segunda a sexta.")
-    suffix = f" | {BRAND}"
-    lead_head = cut(heads[0], TITLE_MAX - len(suffix))
-    if lead_head != heads[0] and lead_head.rfind(", ") >= 20:  # end on a clause
-        lead_head = lead_head[:lead_head.rfind(", ")]
-    seo_title = lead_head + suffix
+    # A whole headline beats the brand suffix (Google appends the site name
+    # itself); only a headline past TITLE_WHOLE_MAX is cut.
+    head = heads[0]
+    if len(head) + len(SUFFIX) <= TITLE_MAX:
+        seo_title = head + SUFFIX
+    elif len(head) <= TITLE_WHOLE_MAX:
+        seo_title = head
+    else:
+        seo_title = cut(head, TITLE_MAX)
+        if seo_title.rfind(", ") >= 20:  # end on a clause
+            seo_title = seo_title[:seo_title.rfind(", ")]
 
     lead = f"{DESC_PREFIX} Nesta edição: "
     room = DESC_MAX - len(lead) - 1  # the closing period
     body = ""
     for h in heads:
-        sep = "; " if body else ""
+        sep = (" " if body.endswith(("?", "!")) else "; ") if body else ""
         if len(body) + len(sep) + len(h) <= room:
             body += sep + h
             continue
@@ -109,7 +122,7 @@ def seo_fields(title, subtitle, post_date=None):
         if len(part) >= 15:
             body += sep + part + "…"
         break
-    return seo_title, f"{lead}{body}" + ("" if body.endswith("…") else ".")
+    return seo_title, f"{lead}{body}" + ("" if body.endswith(("…", "?", "!")) else ".")
 
 
 # ---------------------------------------------------------------- sync
@@ -134,30 +147,38 @@ def changes(post):
     if "Bem-vindo(a)" not in (post.get("title") or ""):
         return {}
     want = seo_fields(post["title"], post.get("subtitle"), post.get("post_date"))
-    ours = (post.get("search_engine_description") or "").startswith(DESC_PREFIX)
+    ours_desc = (post.get("search_engine_description") or "").startswith(DESC_PREFIX)
+    ours = {"search_engine_description": ours_desc,
+            "search_engine_title": ours_desc or (post.get("search_engine_title") or "").endswith(SUFFIX)}
     out = {}
     for key, value in zip(("search_engine_title", "search_engine_description"), want):
         have = post.get(key)
-        if have != value and (not have or ours):
+        if have != value and (not have or ours[key]):
             out[key] = value
     return out
 
 
 def cmd_sync(args):
-    from substack_mirror import load_creds, put_draft
+    from substack_mirror import get_draft, load_creds, put_draft
     sid, host = load_creds()
     posts = archive(host)
     if args.id:
         posts = [p for p in posts if str(p["id"]) in args.id]
     n = 0
     for p in posts:
-        ch = changes(p)
+        if not changes(p):
+            continue
+        # The public archive can be minutes stale: decide on the live post.
+        live = get_draft(host, sid, p["id"])
+        time.sleep(args.sleep)
+        ch = changes(dict(p, **{k: live.get(k) for k in (
+            "title", "subtitle", "search_engine_title", "search_engine_description")}))
         if not ch:
             continue
         n += 1
         print(f"{p['post_date'][:10]} {p['id']} {p['title']}")
         for k, v in ch.items():
-            print(f"  {k}: {p.get(k)!r} -> {v!r}")
+            print(f"  {k}: {live.get(k)!r} -> {v!r}")
         if args.dry_run:
             continue
         r = put_draft(host, sid, p["id"], ch)
