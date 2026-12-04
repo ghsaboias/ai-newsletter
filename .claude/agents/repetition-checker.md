@@ -113,7 +113,12 @@ acima).
 **Caracterizações de entidade** (aposições explicativas como "a Cerebras,
 fabricante de chips"): se a aposição se repete, sugira **variar o ângulo** da
 descrição (produto, escala, geografia, fundador) — **nunca remover**. A entidade
-reaparece e leitores novos precisam do contexto. Severidade `low`.
+reaparece e leitores novos precisam do contexto. Severidade `low`. Vale também
+para cargo de pessoa repetido **dentro da mesma edição**: o leitor pula seções, e
+o cargo costuma ser o que explica por que o ato dela importa naquele bullet.
+Sugira reformular o cargo pelo ângulo do bullet, nunca "basta o nome" (em
+04/12/2026, "Tim Scott foi o último parlamentar que faltava aprovar…", sem o
+cargo, deixou o bullet do Congresso incompreensível).
 
 ---
 
