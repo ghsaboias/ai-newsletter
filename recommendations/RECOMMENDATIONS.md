@@ -1803,3 +1803,13 @@ https://www.youtube.com/watch?v=PbD9pVXxsYM
 **The $10B AI Assistant Challenging Meta, OpenAI, and xAI | Noah Shinn, Instinct**
 Noah Shinn, fundador e CEO da Instinct, detalha a tese de produto, o modelo de negócios e a estratégia de distribuição de seu assistente pessoal de IA em conversa com David Senra. Shinn fundou a Instinct há cerca de um ano, após trabalhar na startup de IA corporativa Sierra, e defende uma abordagem radicalmente orientada à experiência do usuário, à inteligência social e ao alinhamento absoluto de confiança
 https://www.youtube.com/watch?v=nhFOmdl9X60
+
+## 2026-12-04
+
+**What Michael Dell Sees That the Market Doesn't**
+Michael Dell, fundador, presidente do conselho e CEO da Dell Technologies, lidera a companhia há 42 anos, desde que a fundou com US$ 1.000 em seu dormitório na Universidade do Texas em Austin até o patamar atual de cerca de US$ 200 bilhões em vendas anuais. Nesta conversa com Patrick O'Shaughnessy, Dell analisa a infraestrutura de inteligência artificial, o choque de produtividade e a reestruturação interna de processos da Dell, a engenharia de operações hipervelozes como o cluster Colossus da xAI, as grandes transações financeiras de sua trajetória (como o fechamento de capital em 2013 e a compra da EMC) e a doação de US$ 6,25 bilhões para o programa Invest America
+https://www.youtube.com/watch?v=eRiXHKfFoM8
+
+**Mr. Amodei, tear down this wall**
+Dwarkesh Patel, apresentador do podcast de tecnologia e inteligência artificial Dwarkesh Podcast, discute o recente ensaio publicado por Dario Amodei (CEO da Anthropic) sobre pacing (ritmo de desenvolvimento) e propõe uma emenda direta às propostas regulatórias e voluntárias de controle da autoevolução recursiva de modelos de inteligência artificial (Recursive Self-Improvement, RSI)
+https://www.youtube.com/watch?v=f-D4266zN_U
